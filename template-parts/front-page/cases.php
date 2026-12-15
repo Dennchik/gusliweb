@@ -17,42 +17,8 @@
 		return $value !== '' ? $value : (string)$defaults[$key];
 	};
 
-	// Карточки: строки повторителя с названием, иначе значения по умолчанию.
-	$cards = [];
-	foreach ((array)($cases_group['items'] ?? []) as $row) {
-		if (empty($row['title'])) {
-			continue;
-		}
-
-		$tags = [];
-		foreach ((array)($row['tags'] ?? []) as $tag) {
-			if (!empty($tag['text'])) {
-				$tags[] = ['text' => $tag['text'], 'accent' => !empty($tag['accent'])];
-			}
-		}
-
-		$cards[] = [
-				'title' => $row['title'],
-				'alt' => $row['alt'] ?? '',
-				'image_id' => (int)($row['image'] ?? 0),
-				'image' => '',
-				'link' => $row['link'] ?? '',
-				'tags' => $tags,
-		];
-	}
-
-	if (function_exists('gw_v2_cases')) {
-		$cards = [];
-		foreach (gw_v2_cases() as $case) {
-			$cards[] = ['title' => $case['title'], 'alt' => $case['title'], 'image_id' => (int) attachment_url_to_postid($case['img']), 'image_url' => $case['img'], 'image' => '', 'link' => $case['link'], 'tags' => $case['tags']];
-		}
-	}
-
-	if (!$cards) {
-		foreach ($defaults['cases'] as $case) {
-			$cards[] = $case + ['image_id' => 0];
-		}
-	}
+	// Карточки: строки повторителя ACF, а если они пустые — значения по умолчанию.
+	$cards = gusli_cases_cards();
 ?>
 <section class="main-content__section">
 	<section class="cases" id="cases">
@@ -76,9 +42,9 @@
 									<div class="case-card__image-wrapper">
 										<?php if ($card['image_id']) : ?>
 											<?php echo wp_get_attachment_image($card['image_id'], 'large', false, ['class' => 'case-card__image', 'alt' => $card['alt'] ?: $card['title']]); ?>
-										<?php else : ?>
+										<?php elseif ($card['img'] !== '') : ?>
 											<img class="case-card__image"
-													src="<?php echo esc_url(!empty($card['image_url']) ? $card['image_url'] : get_template_directory_uri() . $card['image']); ?>"
+													src="<?php echo esc_url($card['img']); ?>"
 													alt="<?php echo esc_attr($card['alt'] ?: $card['title']); ?>">
 										<?php endif; ?>
 									</div>

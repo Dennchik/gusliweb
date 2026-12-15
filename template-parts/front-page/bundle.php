@@ -32,20 +32,27 @@
 			}
 		}
 
+		$levels = [];
+		foreach ((array) ($row['levels'] ?? []) as $level) {
+			if (!empty($level['name'])) {
+				$levels[] = ['name' => $level['name'], 'text' => $level['text'] ?? ''];
+			}
+		}
+
 		$tiers[] = [
 			'name'     => $row['name'],
+			'pick'     => $row['pick'] ?? '',
 			'who'      => $row['who'] ?? '',
 			'price'    => $row['price'] ?? '',
 			'note'     => $row['note'] ?? '',
 			'meta'     => $row['meta'] ?? '',
 			'hot'      => !empty($row['hot']),
 			'features' => $features,
+			'levels'   => $levels,
+			'try'      => $row['try'] ?? '',
 		];
 	}
 	$tiers = $tiers ?: $defaults['tiers'];
-	if (function_exists('gw_v2_tiers')) {
-		$tiers = gw_v2_tiers();
-	}
 
 	// Дополнения: цена хранится числом и уходит в data-price.
 	$addons = [];
@@ -55,9 +62,6 @@
 		}
 	}
 	$addons = $addons ?: $defaults['addons'];
-	if (function_exists('gw_v2_addons')) {
-		$addons = gw_v2_addons();
-	}
 
 	$hot_flag = $bundle_text($bundle, 'hot_flag', $defaults['hot_flag']);
 
@@ -72,7 +76,7 @@
 					<div class="section-bundle__eye-brow"><?php echo esc_html($bundle_text($bundle, 'eyebrow', $defaults['eyebrow'])); ?><b><?php echo esc_html($bundle_text($bundle, 'eyebrow_bold', $defaults['eyebrow_bold'])); ?></b></div>
 					<h2><?php echo wp_kses_post($bundle_text($bundle, 'title', $defaults['title'])); ?></h2>
 					<p><?php echo wp_kses_post($bundle_text($bundle, 'lead', $defaults['lead'])); ?></p>
-					<?php if (function_exists('gw_v2_tiers')) : ?>
+					<?php if (defined('GW_V2_MAX_URL')) : ?>
 						<p class="gw-v2-pick-hint">Не знаете, что выбрать? <button type="button" class="gw-v2-link" data-modal-open>Подберём пакет за 2 минуты</button></p>
 					<?php endif; ?>
 				</div>

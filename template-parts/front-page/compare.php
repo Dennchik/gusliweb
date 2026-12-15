@@ -5,7 +5,7 @@
 	 * Поля ACF: acf-json/group_gusli_hero.json, значения по умолчанию: inc/acf-tasks.php.
 	 */
 
-	$defaults = function_exists('gw_v2_compare') ? gw_v2_compare() : gusli_compare_defaults();
+	$defaults = gusli_compare_defaults();
 
 	// Группа полей секции. Если плагин ACF выключен, страница показывает значения по умолчанию.
 	$compare = function_exists('get_field') ? get_field('compare') : null;

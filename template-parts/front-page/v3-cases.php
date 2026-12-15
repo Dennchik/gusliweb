@@ -3,22 +3,14 @@
  * template-parts/front-page/v3-cases.php — единый блок кейсов (вместо «Примеры решений» + «Задача → решение → результат»).
  * Только реальные кейсы из /cases/, без выдуманных цифр.
  */
-if (!function_exists('gw_v2_cases')) {
+if (!defined('GW_V2_MAX_URL')) {
 	return;
 }
-$gw_pick = [
-	'/cases/buketraket/'      => ['tag' => 'Интернет-витрина · Оренбург', 'task' => 'Выбрать букет за пару кликов, увидеть цену и заказать доставку.', 'done' => 'Каталог с ценами, заказ по фото, Яндекс Карты, MAX и Telegram, Метрика и Bitrix24.'],
-	'/cases/horizon/'         => ['tag' => 'Корпоративный сайт · производство', 'task' => 'Показать фабрику, продукцию, услуги и цены — от заявки до логистики.', 'done' => 'Разделы о производстве, цены, этапы работы и оформление заказа на сайте.'],
-	'/cases/gusli-media/'     => ['tag' => 'Сайт на React · Обнинск', 'task' => 'Быстрый сайт, где клиент разберётся в услугах и ценах каждого направления.', 'done' => 'Многостраничный сайт: услуги, портфолио, тарифы и приём заявок с целями в Метрике.'],
-	'/cases/ada-instruments/' => ['tag' => 'Интернет-магазин · оборудование', 'task' => 'Понятный каталог профессионального оборудования с удобным поиском.', 'done' => 'Каталог по категориям, поиск по сайту и личный кабинет.'],
-];
-$gw_cases = [];
-foreach (gw_v2_cases() as $case) {
-	$path = (string) wp_parse_url($case['link'], PHP_URL_PATH);
-	if (isset($gw_pick[$path])) {
-		$gw_cases[] = $case + $gw_pick[$path];
-	}
-}
+// В блок попадают кейсы с заполненными «Задача» и «Сделали» (поля ACF или дефолты).
+$gw_cases = array_values(array_filter(
+	gusli_cases_cards(),
+	static fn (array $case): bool => $case['task'] !== '' && $case['done'] !== ''
+));
 ?>
 <section class="main-content__section">
 	<section class="cases gw-v3-cases" id="cases">

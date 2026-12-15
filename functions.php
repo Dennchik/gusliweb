@@ -69,7 +69,7 @@
 	require_once get_template_directory() . '/inc/acf-cases-page.php';
 	require_once get_template_directory() . '/inc/acf-case-item.php';
 
-//* Главная v2 (staging): контент, пакеты, редиректы 404 - '/inc/v2-content.php'
+//* Главная v2: константы мессенджеров, редиректы 404, ассеты - '/inc/v2-content.php'
 	require_once get_template_directory() . '/inc/v2-content.php';
 
 //* Дизайн v3: светлая тема, стекло, анимации - '/inc/v3-design.php'
