@@ -10,7 +10,7 @@ if (!defined('GW_V2_MAX_URL')) {
 			<span class="gw-v2-trust__label">Сайты, которые мы запустили в 2026:</span>
 			<ul class="gw-v2-trust__list">
 				<?php foreach (gusli_cases_cards() as $case) : ?>
-					<li><a href="<?php echo esc_url($case['link']); ?>"><?php echo esc_html($case['short']); ?></a></li>
+					<li><a href="<?php echo esc_url($case['link']); ?>"><?php echo esc_html($case['short'] ?: $case['title']); ?></a></li>
 				<?php endforeach; ?>
 			</ul>
 			<a class="gw-v2-trust__all link-underline-center anchor-link" href="#cases"><span>Смотреть кейсы</span></a>

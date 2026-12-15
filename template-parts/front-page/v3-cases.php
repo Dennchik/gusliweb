@@ -6,10 +6,10 @@
 if (!defined('GW_V2_MAX_URL')) {
 	return;
 }
-// В блок попадают кейсы с заполненными «Задача» и «Сделали» (поля ACF или дефолты).
+// В блок попадают кейсы с заполненными «Задача» и «Сделали»; дефолтные кейсы всегда в основе.
 $gw_cases = array_values(array_filter(
 	gusli_cases_cards(),
-	static fn (array $case): bool => $case['task'] !== '' && $case['done'] !== ''
+	static fn (array $case): bool => !empty($case['task']) && !empty($case['done'])
 ));
 ?>
 <section class="main-content__section">

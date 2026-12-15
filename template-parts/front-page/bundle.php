@@ -8,7 +8,9 @@
 	$defaults = gusli_bundle_defaults();
 
 	// Группа полей секции. Если плагин ACF выключен, страница показывает значения по умолчанию.
-	$bundle = function_exists('get_field') ? get_field('bundle') : null;
+	// Имя поля bundle_v2: старые значения, сохранённые под именем bundle, не читаются —
+	// пока новые поля пустые, показываются v2-дефолты.
+	$bundle = function_exists('get_field') ? get_field('bundle_v2') : null;
 	$bundle = is_array($bundle) ? $bundle : [];
 
 	// Текст из поля или значение по умолчанию, если поле пустое.
@@ -108,7 +110,7 @@
 								<button type="button" class="button button--secondary gw-v2-try" data-gw-chat-open><?php echo esc_html($tier['try']); ?></button>
 								<a class="gw-v2-link anchor-link" href="#brief">Обсудить сценарий бота →</a>
 							<?php else : ?>
-								<a class="button button--secondary" data-pick="<?php echo esc_attr($tier['pick'] ?? $tier['name']); ?>">Выбрать «<?php echo esc_html($tier['name']); ?>»</a>
+								<a class="button button--secondary" data-pick="<?php echo esc_attr($tier['pick'] ?: $tier['name']); ?>">Выбрать «<?php echo esc_html($tier['name']); ?>»</a>
 							<?php endif; ?>
 						</article>
 					<?php endforeach; ?>

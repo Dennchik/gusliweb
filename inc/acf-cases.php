@@ -84,29 +84,50 @@
 	}
 
 	/**
-	 * Карточки кейсов: строки повторителя ACF «Кейсы», а если они пустые — значения
-	 * по умолчанию. Общий источник для cases.php, v2-trust.php и v3-cases.php.
+	 * Карточки кейсов — общий источник для cases.php, v2-trust.php и v3-cases.php.
+	 *
+	 * Основа — дефолтные кейсы: они присутствуют всегда, чтобы секции не пустели.
+	 * Строки повторителя ACF «Кейсы» переопределяют дефолты по адресу кейса (ссылка),
+	 * недостающие подполя старых строк дополняются из дефолтов, а кейсы, добавленные
+	 * в админке сверх дефолтов, идут в конец. Значения админа всегда главнее.
 	 *
 	 * Картинка: у строк ACF это ID вложения (поле image), у дефолтов — адрес (img).
 	 * Кейс без заполненных «Задача» и «Сделали» в блок v3-cases не попадает.
 	 */
 	function gusli_cases_cards(): array
 	{
+		$defaults = gusli_cases_defaults()['cases'];
 		$group = function_exists('get_field') ? get_field('cases') : null;
 		$group = is_array($group) ? $group : [];
 
-		$items = [];
+		$path_of = static fn ($link): string => (string) wp_parse_url((string) $link, PHP_URL_PATH);
+
+		$rows_by_path = [];
 		foreach ((array) ($group['items'] ?? []) as $row) {
 			if (!empty($row['title'])) {
-				$items[] = $row;
+				$rows_by_path[$path_of($row['link'] ?? '')] = $row;
 			}
 		}
-		if (!$items) {
-			$items = gusli_cases_defaults()['cases'];
+
+		$items = [];
+		foreach ($defaults as $def) {
+			$path = $path_of($def['link']);
+			if (isset($rows_by_path[$path])) {
+				$items[] = ['row' => $rows_by_path[$path], 'def' => $def];
+				unset($rows_by_path[$path]);
+			} else {
+				$items[] = ['row' => $def, 'def' => $def];
+			}
+		}
+		foreach ($rows_by_path as $row) {
+			$items[] = ['row' => $row, 'def' => []];
 		}
 
 		$cards = [];
-		foreach ($items as $row) {
+		foreach ($items as $item) {
+			$row = $item['row'];
+			$def = $item['def'];
+
 			$tags = [];
 			foreach ((array) ($row['tags'] ?? []) as $tag) {
 				if (!empty($tag['text'])) {
@@ -118,19 +139,21 @@
 			$img = (string) ($row['img'] ?? '');
 			if ($image_id) {
 				$img = (string) wp_get_attachment_image_url($image_id, 'large');
+			} elseif ($img === '') {
+				$img = (string) ($def['img'] ?? '');
 			}
 
 			$cards[] = [
 					'title' => $row['title'],
-					'short' => (string) ($row['short'] ?? ''),
+					'short' => (string) ($row['short'] ?? '') ?: (string) ($def['short'] ?? ''),
 					'alt' => (string) ($row['alt'] ?? '') ?: $row['title'],
 					'link' => (string) ($row['link'] ?? ''),
 					'image_id' => $image_id,
 					'img' => $img,
 					'tags' => $tags,
-					'tag' => (string) ($row['tag'] ?? ''),
-					'task' => (string) ($row['task'] ?? ''),
-					'done' => (string) ($row['done'] ?? ''),
+					'tag' => (string) ($row['tag'] ?? '') ?: (string) ($def['tag'] ?? ''),
+					'task' => (string) ($row['task'] ?? '') ?: (string) ($def['task'] ?? ''),
+					'done' => (string) ($row['done'] ?? '') ?: (string) ($def['done'] ?? ''),
 			];
 		}
 

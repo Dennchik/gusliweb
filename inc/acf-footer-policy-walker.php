@@ -73,6 +73,6 @@ function gusli_footer_policy_fallback(): void
 		echo '<a class="footer__link" href="' . esc_url(gusli_legal_url($slug)) . '">';
 		echo esc_html($title);
 		echo '</a>';
-		echo '</li>\n';
+		echo "</li>\n";
 	}
 }

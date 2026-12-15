@@ -567,7 +567,7 @@
         {
             "key": "field_gusli_bundle",
             "label": "Поля секции (Пакеты)",
-            "name": "bundle",
+            "name": "bundle_v2",
             "type": "group",
             "layout": "block",
             "sub_fields": [
@@ -576,7 +576,7 @@
                     "label": "Надпись над заголовком",
                     "name": "eyebrow",
                     "type": "text",
-                    "placeholder": "Трек A ·",
+                    "placeholder": "Пакеты ·",
                     "wrapper": {
                         "width": "50"
                     }
@@ -586,7 +586,7 @@
                     "label": "Надпись: жирная часть",
                     "name": "eyebrow_bold",
                     "type": "text",
-                    "placeholder": "пакеты",
+                    "placeholder": "фиксированная цена",
                     "wrapper": {
                         "width": "50"
                     }
@@ -596,7 +596,7 @@
                     "label": "Заголовок",
                     "name": "title",
                     "type": "text",
-                    "placeholder": "Три пакета под ограниченный бюджет"
+                    "placeholder": "Три пакета для малого бизнеса"
                 },
                 {
                     "key": "field_gusli_bundle_lead",
@@ -1536,7 +1536,7 @@
                     "type": "repeater",
                     "layout": "table",
                     "button_label": "Добавить столбец",
-                    "instructions": "Названия форматов в шапке. Если пусто, выводятся «Лендинг, Сайт, Сервис, Кастом». Число ячеек в каждой строке должно совпадать с числом столбцов.",
+                    "instructions": "Названия пакетов в шапке. Если пусто, выводятся «Лендинг под рекламу», «Сайт», «Заявки в мессенджер». Число ячеек в каждой строке должно совпадать с числом столбцов.",
                     "sub_fields": [
                         {
                             "key": "field_gusli_compare_column_text",
@@ -1553,7 +1553,7 @@
                     "type": "repeater",
                     "layout": "block",
                     "button_label": "Добавить строку",
-                    "instructions": "Если пусто, выводятся десять строк по умолчанию (стоимость, срок и так далее).",
+                    "instructions": "Если пусто, выводятся одиннадцать строк по умолчанию (стоимость, срок и так далее).",
                     "sub_fields": [
                         {
                             "key": "field_gusli_compare_row_label",
@@ -1942,5 +1942,5 @@
     "description": "Все секции главной страницы. Каждая секция — сворачиваемый блок с её полями.",
     "show_in_rest": 0,
     "instruction_placement": "label",
-    "modified": 1797336000
+    "modified": 1797353000
 }
