@@ -202,360 +202,6 @@
             ]
         },
         {
-            "key": "field_gusli_accordion_fork",
-            "label": "Третья секция (Два трека)",
-            "name": "",
-            "type": "accordion",
-            "open": 0,
-            "multi_expand": 1,
-            "endpoint": 0
-        },
-        {
-            "key": "field_gusli_fork",
-            "label": "Поля секции (Два трека)",
-            "name": "fork",
-            "type": "group",
-            "layout": "block",
-            "sub_fields": [
-                {
-                    "key": "field_gusli_fork_eyebrow",
-                    "label": "Надпись над заголовком",
-                    "name": "eyebrow",
-                    "type": "text",
-                    "placeholder": "Развилка ·",
-                    "wrapper": {
-                        "width": "50"
-                    }
-                },
-                {
-                    "key": "field_gusli_fork_eyebrow_step",
-                    "label": "Надпись: жирная часть",
-                    "name": "eyebrow_step",
-                    "type": "text",
-                    "placeholder": "шаг 1",
-                    "wrapper": {
-                        "width": "50"
-                    }
-                },
-                {
-                    "key": "field_gusli_fork_title",
-                    "label": "Заголовок",
-                    "name": "title",
-                    "type": "text",
-                    "placeholder": "Два трека. Выбираете один — дальше всё предсказуемо"
-                },
-                {
-                    "key": "field_gusli_fork_lead",
-                    "label": "Описание",
-                    "name": "lead",
-                    "type": "textarea",
-                    "rows": 4,
-                    "new_lines": "",
-                    "instructions": "Каждый абзац с новой строки.",
-                    "placeholder": "Если оставить пустым, выводится текст по умолчанию."
-                },
-                {
-                    "key": "field_gusli_fork_scheme",
-                    "label": "Схема пути (SVG)",
-                    "name": "scheme",
-                    "type": "group",
-                    "layout": "block",
-                    "instructions": "Меняются только тексты схемы. Блоки фиксированной ширины, поэтому держите подписи короткими.",
-                    "sub_fields": [
-                        {
-                            "key": "field_gusli_fork_scheme_caption_left",
-                            "label": "Подпись схемы: слева",
-                            "name": "caption_left",
-                            "type": "text",
-                            "placeholder": "Схема · путь от заявки до запуска"
-                        },
-                        {
-                            "key": "field_gusli_fork_scheme_caption_right",
-                            "label": "Подпись схемы: справа",
-                            "name": "caption_right",
-                            "type": "text",
-                            "placeholder": "развилка на шаге 2"
-                        },
-                        {
-                            "key": "field_gusli_fork_scheme_aria",
-                            "label": "Описание схемы для скринридеров",
-                            "name": "aria",
-                            "type": "textarea",
-                            "placeholder": "Схема пути: заявка, бесплатная диагностика, затем развилка на два трека — пакет с фиксированной ценой или кастом со сметой по этапам; оба трека ведут к запуску, код и доступы остаются у клиента",
-                            "rows": 3,
-                            "new_lines": ""
-                        },
-                        {
-                            "key": "field_gusli_fork_scheme_request_title",
-                            "label": "Шаг 1: название",
-                            "name": "request_title",
-                            "type": "text",
-                            "placeholder": "Заявка"
-                        },
-                        {
-                            "key": "field_gusli_fork_scheme_request_sub",
-                            "label": "Шаг 1: пояснение",
-                            "name": "request_sub",
-                            "type": "text",
-                            "placeholder": "бриф, 1 минута"
-                        },
-                        {
-                            "key": "field_gusli_fork_scheme_diag_title",
-                            "label": "Шаг 2: название",
-                            "name": "diag_title",
-                            "type": "text",
-                            "placeholder": "Диагностика"
-                        },
-                        {
-                            "key": "field_gusli_fork_scheme_diag_sub",
-                            "label": "Шаг 2: пояснение",
-                            "name": "diag_sub",
-                            "type": "text",
-                            "placeholder": "40 минут · 0 ₽"
-                        },
-                        {
-                            "key": "field_gusli_fork_scheme_a_label",
-                            "label": "Трек A: подпись",
-                            "name": "a_label",
-                            "type": "text",
-                            "placeholder": "ТРЕК A · ПАКЕТ · ФИКС-ЦЕНА"
-                        },
-                        {
-                            "key": "field_gusli_fork_scheme_a1_title",
-                            "label": "Трек A, шаг 1: название",
-                            "name": "a1_title",
-                            "type": "text",
-                            "placeholder": "Смета и договор"
-                        },
-                        {
-                            "key": "field_gusli_fork_scheme_a1_sub",
-                            "label": "Трек A, шаг 1: пояснение",
-                            "name": "a1_sub",
-                            "type": "text",
-                            "placeholder": "цена и срок зафиксированы"
-                        },
-                        {
-                            "key": "field_gusli_fork_scheme_a2_title",
-                            "label": "Трек A, шаг 2: название",
-                            "name": "a2_title",
-                            "type": "text",
-                            "placeholder": "Производство"
-                        },
-                        {
-                            "key": "field_gusli_fork_scheme_a2_sub",
-                            "label": "Трек A, шаг 2: пояснение",
-                            "name": "a2_sub",
-                            "type": "text",
-                            "placeholder": "7–45 дней"
-                        },
-                        {
-                            "key": "field_gusli_fork_scheme_b_label",
-                            "label": "Трек B: подпись",
-                            "name": "b_label",
-                            "type": "text",
-                            "placeholder": "ТРЕК B · КАСТОМ · СМЕТА ПО ЭТАПАМ"
-                        },
-                        {
-                            "key": "field_gusli_fork_scheme_b1_title",
-                            "label": "Трек B, шаг 1: название",
-                            "name": "b1_title",
-                            "type": "text",
-                            "placeholder": "Аналитика и прототип"
-                        },
-                        {
-                            "key": "field_gusli_fork_scheme_b1_sub",
-                            "label": "Трек B, шаг 1: пояснение",
-                            "name": "b1_sub",
-                            "type": "text",
-                            "placeholder": "цена появляется здесь"
-                        },
-                        {
-                            "key": "field_gusli_fork_scheme_b2_title",
-                            "label": "Трек B, шаг 2: название",
-                            "name": "b2_title",
-                            "type": "text",
-                            "placeholder": "Этапы по смете"
-                        },
-                        {
-                            "key": "field_gusli_fork_scheme_b2_sub",
-                            "label": "Трек B, шаг 2: пояснение",
-                            "name": "b2_sub",
-                            "type": "text",
-                            "placeholder": "от 10 недель"
-                        },
-                        {
-                            "key": "field_gusli_fork_scheme_launch_title",
-                            "label": "Запуск: название",
-                            "name": "launch_title",
-                            "type": "text",
-                            "placeholder": "Запуск"
-                        },
-                        {
-                            "key": "field_gusli_fork_scheme_launch_sub",
-                            "label": "Запуск: пояснение",
-                            "name": "launch_sub",
-                            "type": "text",
-                            "placeholder": "код и доступы ваши"
-                        }
-                    ]
-                },
-                {
-                    "key": "field_gusli_fork_track_a",
-                    "label": "Блок: Трек A",
-                    "name": "track_a",
-                    "type": "group",
-                    "layout": "block",
-                    "sub_fields": [
-                        {
-                            "key": "field_gusli_fork_track_a_tag",
-                            "label": "Метка",
-                            "name": "tag",
-                            "type": "text",
-                            "placeholder": "Трек A · пакет"
-                        },
-                        {
-                            "key": "field_gusli_fork_track_a_title",
-                            "label": "Заголовок",
-                            "name": "title",
-                            "type": "text",
-                            "placeholder": "Готовое решение с фиксированной ценой"
-                        },
-                        {
-                            "key": "field_gusli_fork_track_a_lead",
-                            "label": "Подзаголовок",
-                            "name": "lead",
-                            "type": "textarea",
-                            "rows": 2,
-                            "new_lines": "",
-                            "placeholder": "Когда бюджет ограничен и нужен предсказуемый результат в понятный срок."
-                        },
-                        {
-                            "key": "field_gusli_fork_track_a_items",
-                            "label": "Список условий",
-                            "name": "items",
-                            "type": "repeater",
-                            "layout": "table",
-                            "button_label": "Добавить пункт",
-                            "instructions": "Если пусто, выводятся пункты по умолчанию.",
-                            "sub_fields": [
-                                {
-                                    "key": "field_gusli_fork_track_a_item_text",
-                                    "label": "Текст",
-                                    "name": "text",
-                                    "type": "text"
-                                }
-                            ]
-                        },
-                        {
-                            "key": "field_gusli_fork_track_a_price",
-                            "label": "Цена («от …»)",
-                            "name": "price",
-                            "type": "text",
-                            "placeholder": "от 59 000 ₽"
-                        },
-                        {
-                            "key": "field_gusli_fork_track_a_button_text",
-                            "label": "Кнопка: текст",
-                            "name": "button_text",
-                            "type": "text",
-                            "placeholder": "Смотреть пакеты",
-                            "wrapper": {
-                                "width": "50"
-                            }
-                        },
-                        {
-                            "key": "field_gusli_fork_track_a_button_link",
-                            "label": "Кнопка: ссылка",
-                            "name": "button_link",
-                            "type": "text",
-                            "placeholder": "#packages",
-                            "instructions": "Якорь (#packages) или полный адрес.",
-                            "wrapper": {
-                                "width": "50"
-                            }
-                        }
-                    ]
-                },
-                {
-                    "key": "field_gusli_fork_track_b",
-                    "label": "Блок: Трек B",
-                    "name": "track_b",
-                    "type": "group",
-                    "layout": "block",
-                    "sub_fields": [
-                        {
-                            "key": "field_gusli_fork_track_b_tag",
-                            "label": "Метка",
-                            "name": "tag",
-                            "type": "text",
-                            "placeholder": "Трек B · кастом"
-                        },
-                        {
-                            "key": "field_gusli_fork_track_b_title",
-                            "label": "Заголовок",
-                            "name": "title",
-                            "type": "text",
-                            "placeholder": "Проект под задачу, со сметой по этапам"
-                        },
-                        {
-                            "key": "field_gusli_fork_track_b_lead",
-                            "label": "Подзаголовок",
-                            "name": "lead",
-                            "type": "textarea",
-                            "rows": 2,
-                            "new_lines": "",
-                            "placeholder": "Когда решения «из коробки» не существует и цену честно назвать до анализа нельзя."
-                        },
-                        {
-                            "key": "field_gusli_fork_track_b_items",
-                            "label": "Список условий",
-                            "name": "items",
-                            "type": "repeater",
-                            "layout": "table",
-                            "button_label": "Добавить пункт",
-                            "instructions": "Если пусто, выводятся пункты по умолчанию.",
-                            "sub_fields": [
-                                {
-                                    "key": "field_gusli_fork_track_b_item_text",
-                                    "label": "Текст",
-                                    "name": "text",
-                                    "type": "text"
-                                }
-                            ]
-                        },
-                        {
-                            "key": "field_gusli_fork_track_b_price",
-                            "label": "Цена («от …»)",
-                            "name": "price",
-                            "type": "text",
-                            "placeholder": "от 450 000 ₽"
-                        },
-                        {
-                            "key": "field_gusli_fork_track_b_button_text",
-                            "label": "Кнопка: текст",
-                            "name": "button_text",
-                            "type": "text",
-                            "placeholder": "Как считаем кастом",
-                            "wrapper": {
-                                "width": "50"
-                            }
-                        },
-                        {
-                            "key": "field_gusli_fork_track_b_button_link",
-                            "label": "Кнопка: ссылка",
-                            "name": "button_link",
-                            "type": "text",
-                            "placeholder": "#custom",
-                            "instructions": "Якорь (#packages) или полный адрес.",
-                            "wrapper": {
-                                "width": "50"
-                            }
-                        }
-                    ]
-                }
-            ]
-        },
-        {
             "key": "field_gusli_accordion_bundle",
             "label": "Четвёртая секция (Пакеты)",
             "name": "",
@@ -842,7 +488,7 @@
             ]
         },
         {
-            "key": "field_gusli_accordion_custom",
+            "key": "field_gusli_accordion_custom_v2",
             "label": "Пятая секция (Кастом)",
             "name": "",
             "type": "accordion",
@@ -851,131 +497,86 @@
             "endpoint": 0
         },
         {
-            "key": "field_gusli_custom",
+            "key": "field_gusli_custom_v2",
             "label": "Поля секции (Кастом)",
-            "name": "custom",
+            "name": "custom_v2",
             "type": "group",
             "layout": "block",
+            "instructions": "Блок «Сложнее пакета» на главной v3 (карточки перед формой заявки). Если поля пустые, показываются значения по умолчанию.",
             "sub_fields": [
                 {
-                    "key": "field_gusli_custom_eyebrow",
+                    "key": "field_gusli_custom_v2_eyebrow",
                     "label": "Надпись над заголовком",
                     "name": "eyebrow",
                     "type": "text",
-                    "placeholder": "Трек B ·",
-                    "wrapper": {
-                        "width": "50"
-                    }
+                    "placeholder": "Сложнее пакета"
                 },
                 {
-                    "key": "field_gusli_custom_eyebrow_bold",
-                    "label": "Надпись: жирная часть",
-                    "name": "eyebrow_bold",
-                    "type": "text",
-                    "placeholder": "кастом",
-                    "wrapper": {
-                        "width": "50"
-                    }
-                },
-                {
-                    "key": "field_gusli_custom_title",
+                    "key": "field_gusli_custom_v2_title",
                     "label": "Заголовок",
                     "name": "title",
                     "type": "text",
-                    "placeholder": "Сложный проект: сначала считаем, потом называем цену"
+                    "placeholder": "Каталог, магазин или своя логика"
                 },
                 {
-                    "key": "field_gusli_custom_lead",
+                    "key": "field_gusli_custom_v2_lead",
                     "label": "Описание",
                     "name": "lead",
                     "type": "textarea",
-                    "rows": 3,
-                    "new_lines": "",
-                    "placeholder": "Если оставить пустым, выводится текст по умолчанию."
-                },
-                {
-                    "key": "field_gusli_custom_crit_title",
-                    "label": "Левый блок: заголовок",
-                    "name": "crit_title",
-                    "type": "text",
-                    "placeholder": "Берём в кастом, если"
-                },
-                {
-                    "key": "field_gusli_custom_crit_items",
-                    "label": "Левый блок: условия",
-                    "name": "crit_items",
-                    "type": "repeater",
-                    "layout": "table",
-                    "button_label": "Добавить условие",
-                    "instructions": "Если пусто, выводятся пять условий по умолчанию.",
-                    "sub_fields": [
-                        {
-                            "key": "field_gusli_custom_crit_item_text",
-                            "label": "Текст",
-                            "name": "text",
-                            "type": "text"
-                        }
-                    ]
-                },
-                {
-                    "key": "field_gusli_custom_crit_note",
-                    "label": "Левый блок: примечание",
-                    "name": "crit_note",
-                    "type": "textarea",
                     "rows": 2,
                     "new_lines": "",
-                    "placeholder": "Если оставить пустым, выводится текст по умолчанию."
+                    "placeholder": "Необязательно. Если пусто, не выводится."
                 },
                 {
-                    "key": "field_gusli_custom_phases",
-                    "label": "Этапы",
-                    "name": "phases",
+                    "key": "field_gusli_custom_v2_items",
+                    "label": "Карточки",
+                    "name": "items",
                     "type": "repeater",
                     "layout": "block",
-                    "button_label": "Добавить этап",
-                    "instructions": "Номер «ЭТАП N» ставится автоматически. Если пусто, выводятся шесть этапов по умолчанию.",
+                    "button_label": "Добавить карточку",
+                    "instructions": "Если пусто, выводятся две карточки по умолчанию (СЕРВИС и КАСТОМ).",
                     "sub_fields": [
                         {
-                            "key": "field_gusli_custom_phase_title",
-                            "label": "Название",
-                            "name": "title",
-                            "type": "text"
+                            "key": "field_gusli_custom_v2_item_mono",
+                            "label": "Метка",
+                            "name": "mono",
+                            "type": "text",
+                            "placeholder": "СЕРВИС",
+                            "wrapper": {
+                                "width": "25"
+                            }
                         },
                         {
-                            "key": "field_gusli_custom_phase_text",
-                            "label": "Описание",
+                            "key": "field_gusli_custom_v2_item_title",
+                            "label": "Заголовок",
+                            "name": "title",
+                            "type": "text",
+                            "wrapper": {
+                                "width": "75"
+                            }
+                        },
+                        {
+                            "key": "field_gusli_custom_v2_item_text",
+                            "label": "Текст",
                             "name": "text",
                             "type": "textarea",
                             "rows": 3,
-                            "new_lines": "",
-                            "placeholder": ""
+                            "new_lines": ""
                         },
                         {
-                            "key": "field_gusli_custom_phase_price",
+                            "key": "field_gusli_custom_v2_item_price",
                             "label": "Цена",
                             "name": "price",
                             "type": "text",
-                            "placeholder": "от 60 000 ₽",
-                            "wrapper": {
-                                "width": "50"
-                            }
-                        },
-                        {
-                            "key": "field_gusli_custom_phase_term",
-                            "label": "Срок",
-                            "name": "term",
-                            "type": "text",
-                            "placeholder": "1–2 недели",
-                            "wrapper": {
-                                "width": "50"
-                            }
+                            "placeholder": "290 000 ₽ фикс",
+                            "instructions": "Если пусто, не выводится."
                         }
                     ]
                 },
                 {
-                    "key": "field_gusli_custom_button_text",
+                    "key": "field_gusli_custom_v2_cta_text",
                     "label": "Кнопка: текст",
-                    "name": "button_text",
+                    "name": "cta_text",
                     "type": "text",
                     "placeholder": "Запросить диагностику",
                     "wrapper": {
@@ -983,24 +584,22 @@
                     }
                 },
                 {
-                    "key": "field_gusli_custom_button_link",
+                    "key": "field_gusli_custom_v2_cta_link",
                     "label": "Кнопка: ссылка",
-                    "name": "button_link",
+                    "name": "cta_link",
                     "type": "text",
                     "placeholder": "#brief",
+                    "instructions": "Якорь (#brief) или полный адрес.",
                     "wrapper": {
                         "width": "50"
-                    },
-                    "instructions": "Якорь (#brief) или полный адрес."
+                    }
                 },
                 {
-                    "key": "field_gusli_custom_footer_note",
-                    "label": "Подпись рядом с кнопкой",
-                    "name": "footer_note",
-                    "type": "textarea",
-                    "rows": 2,
-                    "new_lines": "",
-                    "placeholder": "Бесплатно и ни к чему не обязывает — после неё у вас на руках резюме задачи."
+                    "key": "field_gusli_custom_v2_note",
+                    "label": "Примечание под кнопкой",
+                    "name": "note",
+                    "type": "text",
+                    "placeholder": "Бесплатно и ни к чему не обязывает."
                 }
             ]
         },
@@ -1942,5 +1541,5 @@
     "description": "Все секции главной страницы. Каждая секция — сворачиваемый блок с её полями.",
     "show_in_rest": 0,
     "instruction_placement": "label",
-    "modified": 1797353000
+    "modified": 1797374280
 }

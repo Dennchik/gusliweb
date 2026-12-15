@@ -14,17 +14,7 @@
 	<?php get_template_part('template-parts/front-page/v3-cases'); // один блок кейсов ?>
 	<?php get_template_part('template-parts/front-page/process'); ?>
 	<?php get_template_part('template-parts/front-page/faq-section'); ?>
-	<?php get_template_part('template-parts/front-page/v2-cards', null, [
-		'id' => 'custom', 'mod' => 'custom',
-		'eyebrow' => 'Сложнее пакета',
-		'title' => 'Каталог, магазин или своя логика',
-		'items' => [
-			['mono' => 'СЕРВИС', 'title' => 'Каталог, магазин или запись', 'text' => 'Всё из пакета «Сайт» плюс каталог с фильтрами, корзина и онлайн-оплата или запись, CRM, базовый личный кабинет. 5–7 недель.', 'price' => '290 000 ₽ фикс'],
-			['mono' => 'КАСТОМ', 'title' => 'Проект под задачу, со сметой по этапам', 'text' => 'Личный кабинет, 1С, внешние API, несколько ролей. Сначала бесплатная диагностика, затем аналитика (от 60 000 ₽) и прототип со сметой (от 90 000 ₽).', 'price' => 'от 450 000 ₽'],
-		],
-		'cta' => ['text' => 'Запросить диагностику', 'link' => '#brief'],
-		'note' => 'Бесплатно и ни к чему не обязывает.',
-	]); ?>
+	<?php get_template_part('template-parts/front-page/v2-cards', null, gusli_custom_v2_args()); // Кастом: поля ACF custom_v2, иначе дефолты ?>
 	<?php get_template_part('template-parts/front-page/brief'); ?>
 	<?php get_template_part('template-parts/front-page/v2-chat-placeholder'); ?>
 <?php else : ?>
