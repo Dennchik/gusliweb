@@ -29,7 +29,7 @@
 	$hero_note         = $hero_text('note', $defaults['note']);
 
 	// Абзацы описания: каждая непустая строка — отдельный абзац.
-	$hero_paragraphs = preg_split('/\R+/', $hero_text('description', $defaults['description']), -1, PREG_SPLIT_NO_EMPTY);
+	$hero_paragraphs = preg_split('/\R+/u', $hero_text('description', $defaults['description']), -1, PREG_SPLIT_NO_EMPTY);
 
 	// Плашки и цифры берём из повторителей, а если они пустые — значения по умолчанию.
 	$hero_badges = [];
@@ -65,8 +65,20 @@
 					<?php endforeach; ?>
 				</div>
 				<div class="hero__actions">
-					<button class="button button--primary" data-modal-open><?php echo esc_html($hero_button_main); ?></button>
-					<a class="button button--secondary<?php echo esc_attr($hero_link_cls); ?>" href="<?php echo esc_url($hero_button_link); ?>"><?php echo esc_html($hero_button_text); ?></a>
+					<?php if (defined('GW_V2_MAX_URL')) : // v2: главная кнопка ведёт на бриф, вторая — в мессенджеры ?>
+						<a class="button button--primary anchor-link" href="#brief"><?php echo esc_html($hero_button_main); ?></a>
+						<span class="gw-v3-msgs">
+							<a class="gw-v3-btn gw-v3-btn--ghost gw-v3-btn--sm" href="<?php echo esc_url(GW_V2_MAX_URL); ?>" target="_blank" rel="noopener">
+								<svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3.5c-4.7 0-8.5 3.4-8.5 7.7 0 1.9.8 3.7 2.1 5L5 20.5l4.1-1.6c.9.3 1.9.4 2.9.4 4.7 0 8.5-3.4 8.5-7.7S16.7 3.5 12 3.5z"/><path d="M8.5 11.5h7"/></svg>
+								<span>Max</span></a>
+							<a class="gw-v3-btn gw-v3-btn--ghost gw-v3-btn--sm" href="<?php echo esc_url(GW_V2_TG_URL); ?>" target="_blank" rel="noopener">
+								<svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 4 3 11l6 2.2L11.5 20l3.2-4.3L19 19z"/><path d="m9 13.2 7.5-5.7"/></svg>
+								<span>Telegram</span></a>
+						</span>
+					<?php else : ?>
+						<button class="button button--primary" data-modal-open><?php echo esc_html($hero_button_main); ?></button>
+						<a class="button button--secondary<?php echo esc_attr($hero_link_cls); ?>" href="<?php echo esc_url($hero_button_link); ?>"><?php echo esc_html($hero_button_text); ?></a>
+					<?php endif; ?>
 				</div>
 				<ul class="hero__badges">
 					<?php foreach ($hero_badges as $badge) : ?>
@@ -79,10 +91,8 @@
 				<?php if ($hero_image_id) : ?>
 					<?php echo wp_get_attachment_image($hero_image_id, 'large', false, ['loading' => 'eager', 'fetchpriority' => 'high']); ?>
 				<?php else : ?>
-					<picture>
-						<source srcset="<?php echo esc_url(get_template_directory_uri()); ?>/img/hero-mockup.webp" type="image/webp">
-						<img src="<?php echo esc_url(get_template_directory_uri()); ?>/img/hero-mockup.png" alt="<?php echo esc_attr($defaults['image_alt']); ?>">
-					</picture>
+					<?php get_template_part( 'template-parts/front-page/hero-scene' ); ?>
+					<span class="gw-hero-scene-alt"><?php echo esc_html( $defaults['image_alt'] ); ?></span>
 				<?php endif; ?>
 			</div>
 		</div>

@@ -30,7 +30,7 @@
 		return $list ?: $default;
 	};
 
-	$fork_paragraphs = preg_split('/\R+/', $fork_text($fork, 'lead', $defaults['lead']), -1, PREG_SPLIT_NO_EMPTY);
+	$fork_paragraphs = preg_split('/\R+/u', $fork_text($fork, 'lead', $defaults['lead']), -1, PREG_SPLIT_NO_EMPTY);
 
 	$scheme = [];
 	foreach ($defaults['scheme'] as $key => $default) {

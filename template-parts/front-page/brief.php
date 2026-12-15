@@ -90,7 +90,8 @@
 					<p class="section-brief__lead"><?php echo wp_kses_post($brief_text('lead')); ?></p>
 					<div class="section-brief__chan chan in" data-rv="">
 						<?php foreach ($channels as $channel) : ?>
-							<a href="<?php echo esc_url($channel['link']); ?>"><?php echo esc_html($channel['label']); ?>
+							<?php $ch_link = trim((string) $channel['link']); if (is_email($ch_link)) { $ch_link = 'mailto:' . $ch_link; } // v2: почта без mailto: давала ссылку http://почта ?>
+							<a href="<?php echo esc_url($ch_link); ?>"><?php echo esc_html($channel['label']); ?>
 								<span><?php echo esc_html($channel['value']); ?></span></a>
 						<?php endforeach; ?>
 					</div>

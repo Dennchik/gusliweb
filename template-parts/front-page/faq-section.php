@@ -46,8 +46,8 @@
 				</div>
 
 				<div class="section-questions__fag faq in" data-rv="">
-					<?php foreach ($faq_items as $item) : ?>
-						<div class="details" data-question>
+					<?php $gw_faq_visible = 5; foreach ($faq_items as $faq_i => $item) : ?>
+						<div class="details<?php echo $faq_i >= $gw_faq_visible ? ' gw-v3-faq-more' : ''; ?>" data-question>
 							<summary data-trigger>
 								<?php echo esc_html($item['question']); ?>
 							</summary>
@@ -71,6 +71,9 @@
 						</div>
 					<?php endforeach; ?>
 				</div>
+				<?php if (count($faq_items) > $gw_faq_visible) : ?>
+					<button type="button" class="gw-v3-btn gw-v3-btn--ghost gw-v3-faq-toggle" aria-expanded="false" data-gw-faq-more>Ещё вопросы (<?php echo (int) (count($faq_items) - $gw_faq_visible); ?>)</button>
+				<?php endif; ?>
 			</div>
 		</div>
 	</div>

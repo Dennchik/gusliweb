@@ -69,6 +69,12 @@
 	require_once get_template_directory() . '/inc/acf-cases-page.php';
 	require_once get_template_directory() . '/inc/acf-case-item.php';
 
+//* Главная v2 (staging): контент, пакеты, редиректы 404 - '/inc/v2-content.php'
+	require_once get_template_directory() . '/inc/v2-content.php';
+
+//* Дизайн v3: светлая тема, стекло, анимации - '/inc/v3-design.php'
+	require_once get_template_directory() . '/inc/v3-design.php';
+
 //* Адреса юридических страниц для подвала - '/inc/legal.php'
 	require_once get_template_directory() . '/inc/legal.php';
 
@@ -120,3 +126,31 @@ require_once get_template_directory() . '/inc/post-types.php';
 	}
 
 	add_action('wp_enqueue_scripts', 'theme_enqueue_forms');
+
+/**
+ * Load the decorative hero assets on the front page.
+ */
+function gusliweb_enqueue_hero_scene() {
+	if ( ! is_front_page() ) {
+		return;
+	}
+
+	$css = 'assets/hero-scene.css';
+	$js  = 'assets/hero-scene.js';
+
+	wp_enqueue_style(
+		'gusliweb-hero-scene',
+		get_theme_file_uri( $css ),
+		array(),
+		(string) filemtime( get_theme_file_path( $css ) )
+	);
+
+	wp_enqueue_script(
+		'gusliweb-hero-scene',
+		get_theme_file_uri( $js ),
+		array(),
+		(string) filemtime( get_theme_file_path( $js ) ),
+		array( 'strategy' => 'defer', 'in_footer' => true )
+	);
+}
+add_action( 'wp_enqueue_scripts', 'gusliweb_enqueue_hero_scene', 30 );

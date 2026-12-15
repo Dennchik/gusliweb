@@ -110,7 +110,7 @@
 					</div>
 				</div>
 				<a class="header__button button button--primary<?php echo $anchor_class; ?>"
-						href="<?php echo esc_url($home_anchor . '#brief'); ?>">Оставить заявку</a>
+						href="<?php echo esc_url($home_anchor . '#brief'); ?>"><span class="gw-v3-long">Оставить заявку</span><span class="gw-v3-short" aria-hidden="true">Заявка</span></a>
 			</div>
 
 		</header>

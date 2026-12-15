@@ -1,0 +1,926 @@
+/* ==========================================================================
+   v3.css — дизайн главной Gusli Web v3 (staging, 10.12.2026)
+   Светлая тема + один тёмный акцент (пакеты). Все правила главной — под body.gw-v3.
+   Карточки: два варианта — --gw-r (16px, крупные) и --gw-r-sm (12px, мелкие).
+   ========================================================================== */
+
+/* Шапка: короткая кнопка «Заявка» на мобиле (на всех страницах) */
+.header__button .gw-v3-short {
+	display: none
+}
+
+@media (max-width: 620px) {
+	.header__button .gw-v3-long {
+		display: none
+	}
+
+	.header__button .gw-v3-short {
+		display: inline
+	}
+
+	.header__button {
+		padding: .9rem 1.4rem;
+		font-size: 1.4rem
+	}
+}
+
+.gw-v3 {
+	--gw-r: 16px;
+	--gw-r-sm: 12px;
+	--gw-pad: 24px;
+	--gw-shadow: 0 1px 2px rgba(16, 22, 29, .04), 0 10px 28px -16px rgba(16, 22, 29, .22);
+	--gw-ink: #10161d;
+	--gw-ink-2: #3d4754;
+	--gw-ink-3: #56616e;
+	--gw-line: #e3e7ec;
+	--gw-surface: #fff;
+	--gw-bg-soft: #f5f6fa;
+	--gw-violet: #55f;
+	--gw-space: clamp(6rem, 8.5vw, 11rem);
+}
+
+/* ---- Светлые токены для всех секций, кроме акцента ---- */
+.gw-v3 #content {
+	--muted: var(--gw-ink-3);
+	--night-muted: var(--gw-ink-3);
+	--color-text-light: var(--gw-ink);
+	--color-text-accent: var(--gw-ink);
+	--night-text: var(--gw-ink);
+	--pulse-soft: var(--gw-surface);
+	--night-line: var(--gw-line);
+	--night-line-dark: var(--gw-line);
+	--line: var(--gw-line);
+	--line-strong: var(--gw-ink);
+	--color-text-muted: var(--gw-ink-3);
+	--signal-soft: #8a4b16;
+}
+
+/* ---- Тёмный акцент: пакеты + сравнение ---- */
+.gw-v3 .gw-v3-accent {
+	--muted: #c3cbd6;
+	--night-muted: #aab4c0;
+	--color-text-light: #f2f5f8;
+	--color-text-accent: #f2f5f8;
+	--night-text: #f2f5f8;
+	--pulse-soft: rgba(255, 255, 255, .05);
+	--night-line: rgba(255, 255, 255, .14);
+	--night-line-dark: rgba(255, 255, 255, .10);
+	--line: rgba(255, 255, 255, .14);
+	--line-strong: #e6f0f1;
+	--color-text-muted: #aab4c0;
+	--signal-soft: #f2a65a;
+	position: relative;
+	margin-block: var(--gw-space);
+	padding-block: clamp(2rem, 3vw, 4rem);
+	background: radial-gradient(120% 80% at 10% 0%, #2b2f6b 0%, transparent 55%), linear-gradient(160deg, #141a22, #232a35 60%, #1a1f28);
+	color: #f2f5f8;
+}
+
+.gw-v3 .gw-v3-accent h2 {
+	color: #f5f7fa
+}
+
+.gw-v3 .gw-v3-accent .sec-head p, .gw-v3 .gw-v3-accent .gw-v2-pick-hint {
+	color: #c3cbd6
+}
+
+/* ---- Отступы между секциями ---- */
+.gw-v3 .section-reasons__body, .gw-v3 .cases__body, .gw-v3 .section-work__body, .gw-v3 .section-questions__body, .gw-v3 .section-brief__body, .gw-v3 .section-bundle__body, .gw-v3 .section-compare__body {
+	padding-block: calc(var(--gw-space) / 2)
+}
+
+.gw-v3 .sec-head h2, .gw-v3 .cases__header h2 {
+	letter-spacing: -.02em
+}
+
+.gw-v3 .sec-head p {
+	font-size: 1.6rem;
+	line-height: 1.5;
+	max-width: 62ch
+}
+
+.gw-v3 .eye-brow, .gw-v3 [class*="__eye-brow"] {
+	font-size: 1.3rem
+}
+
+/* ---- Кнопки: один primary (бриф), остальное — контур/ссылка ---- */
+.gw-v3 .button, .gw-v3-btn {
+	transition: transform 180ms var(--gw-ease-out, ease-out), box-shadow 180ms ease-out, background-color 180ms ease-out, border-color 180ms ease-out, color 180ms ease-out
+}
+
+.gw-v3 .button:hover, .gw-v3-btn:hover {
+	transform: translateY(-1px)
+}
+
+.gw-v3-btn {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	gap: .8rem;
+	padding: 1.15rem 1.9rem;
+	border-radius: 12px;
+	font: inherit;
+	font-size: 1.5rem;
+	font-weight: 500;
+	line-height: 1.2;
+	text-decoration: none;
+	cursor: pointer;
+	white-space: nowrap
+}
+
+.gw-v3-btn--ghost {
+	background: transparent;
+	color: var(--gw-ink);
+	border: 1px solid #c9cfe0
+}
+
+.gw-v3-btn--ghost:hover {
+	border-color: var(--gw-violet);
+	color: var(--gw-violet);
+	box-shadow: 0 6px 16px -10px rgba(85, 85, 255, .6)
+}
+
+.gw-v3-btn--sm {
+	padding: .95rem 1.4rem;
+	font-size: 1.4rem
+}
+
+.gw-v3-btn--on-dark {
+	color: #f2f5f8;
+	border-color: rgba(255, 255, 255, .28)
+}
+
+.gw-v3-btn--on-dark:hover {
+	color: #fff;
+	border-color: #a9b0ff
+}
+
+.gw-v3 .button--secondary {
+	border-radius: 12px
+}
+
+.gw-v3 .button--primary {
+	border-radius: 12px
+}
+
+.gw-v3 #content .button--accent {
+	background: transparent;
+	color: var(--gw-ink);
+	border: 1px solid #c9cfe0
+}
+
+.gw-v3 .hero__actions {
+	align-items: center;
+	flex-wrap: wrap;
+	border-bottom-color: var(--gw-line)
+}
+
+.gw-v3-msgs {
+	display: inline-flex;
+	gap: .8rem;
+	flex-wrap: wrap
+}
+
+.gw-v3-msgs svg {
+	flex: none
+}
+
+/* ---- Hero: плашки → простой светлый список ---- */
+.gw-v3 .hero__badges {
+	flex-wrap: wrap;
+	gap: .6rem 2.4rem;
+	padding: 0;
+	margin-top: 2.4rem
+}
+
+.gw-v3 .hero__badge {
+	background: none !important;
+	box-shadow: none !important;
+	padding: 0;
+	color: var(--gw-ink-2);
+	font-size: 1.5rem
+}
+
+.gw-v3 .hero__badge:before {
+	background: none !important;
+	color: var(--gw-violet);
+	width: auto;
+	min-width: 0;
+	height: auto;
+	margin-right: .7rem
+}
+
+.gw-v3 .hero__note {
+	color: var(--gw-ink-3)
+}
+
+/* полоса цифр — светлая */
+.gw-v3 .section-strip__body {
+	background: var(--gw-surface);
+	border-color: var(--gw-line)
+}
+
+.gw-v3 .section-strip__stat {
+	color: var(--gw-ink)
+}
+
+.gw-v3 .section-strip__stat span {
+	color: var(--gw-ink-3);
+	font-size: 1.4rem
+}
+
+.gw-v3 .section-strip__stat:not(:last-child) {
+	border-right-color: var(--gw-line)
+}
+
+.gw-v3 .section-strip__stat:nth-child(-n+2):before {
+	background-color: var(--gw-line)
+}
+
+/* ---- Полоса доверия ---- */
+.gw-v3 .gw-v2-trust {
+	background: var(--gw-bg-soft);
+	border-bottom: 1px solid var(--gw-line)
+}
+
+.gw-v3 .gw-v2-trust__label {
+	color: var(--gw-ink-3)
+}
+
+.gw-v3 .gw-v2-trust__list a {
+	color: var(--gw-ink);
+	border-color: var(--gw-line);
+	background: var(--gw-surface);
+	border-radius: 999px
+}
+
+.gw-v3 .gw-v2-trust__all {
+	color: var(--gw-ink)
+}
+
+/* ---- Карточки: единые радиус, отступ, тень ---- */
+.gw-v3 .section-reasons__pains, .gw-v3 .section-work__steps {
+	background: none !important;
+	border: 0 !important;
+	gap: 16px;
+	overflow: visible
+}
+
+.gw-v3 .section-reasons__pain, .gw-v3 .step {
+	background: var(--gw-surface) !important;
+	border: 1px solid var(--gw-line);
+	border-radius: var(--gw-r);
+	padding: var(--gw-pad);
+	box-shadow: var(--gw-shadow)
+}
+
+.gw-v3 .section-reasons__pain h3 {
+	color: var(--gw-ink)
+}
+
+.gw-v3 .section-reasons__pain p, .gw-v3 .step p {
+	color: var(--gw-ink-2);
+	font-size: 1.5rem;
+	line-height: 1.5
+}
+
+.gw-v3 .section-reasons__mono {
+	font-size: 1.2rem;
+	color: var(--gw-violet)
+}
+
+.gw-v3 .gw-v2-cards__price b {
+	color: #b4530f
+}
+
+.gw-v3 .gw-v2-cards__foot {
+	color: var(--gw-ink-3)
+}
+
+/* ---- Процесс ---- */
+.gw-v3 .section-work__body {
+	background: none !important;
+	border: 0
+}
+
+.gw-v3 .step__n {
+	color: var(--gw-violet);
+	font-weight: 600
+}
+
+.gw-v3 .step__t {
+	color: var(--gw-ink-3);
+	font-size: 1.4rem
+}
+
+.gw-v3 .you-need {
+	background: var(--gw-bg-soft);
+	border: 1px solid var(--gw-line);
+	border-left: 3px solid var(--gw-violet);
+	border-radius: var(--gw-r-sm);
+	color: var(--gw-ink-2);
+	font-size: 1.5rem
+}
+
+/* ---- Пакеты в тёмном акценте: стеклянные карточки ---- */
+.gw-v3 .gw-v3-accent .section-bundle__tier {
+	background: rgba(255, 255, 255, .06);
+	-webkit-backdrop-filter: blur(16px) saturate(140%);
+	backdrop-filter: blur(16px) saturate(140%);
+	border: 1px solid rgba(255, 255, 255, .14);
+	border-radius: var(--gw-r);
+	padding: 28px 24px;
+	box-shadow: 0 20px 40px -28px #000
+}
+
+.gw-v3 .gw-v3-accent .section-bundle__tier.tier--hot {
+	border-color: rgba(140, 140, 255, .65);
+	background: rgba(85, 85, 255, .10)
+}
+
+.gw-v3 .gw-v3-accent .section-bundle__tier.selected {
+	border-color: #8c8cff;
+	box-shadow: 0 0 0 3px rgba(140, 140, 255, .25)
+}
+
+.gw-v3 .gw-v3-accent .tier li {
+	color: #d5dbe3;
+	font-size: 1.5rem
+}
+
+.gw-v3 .gw-v3-accent .tier li.no {
+	color: #9aa4b1
+}
+
+.gw-v3 .gw-v3-accent .tier li:before {
+	color: #a9b0ff
+}
+
+.gw-v3 .gw-v3-accent .tier__who {
+	color: #c3cbd6;
+	font-size: 1.5rem
+}
+
+.gw-v3 .gw-v3-accent .tier__flag {
+	font-size: 1.15rem;
+	border-radius: 999px;
+	padding: 4px 10px
+}
+
+.gw-v3 .gw-v3-accent .section-bundle__tier .button {
+	color: #e6ebf1 !important;
+	border-color: rgba(255, 255, 255, .28)
+}
+
+.gw-v3 .gw-v3-accent .section-bundle__tier .button:hover {
+	color: #fff !important;
+	border-color: #a9b0ff
+}
+
+.gw-v3 .gw-v3-accent .gw-v2-level {
+	border-radius: var(--gw-r-sm);
+	border-color: rgba(255, 255, 255, .14);
+	background: rgba(255, 255, 255, .05)
+}
+
+.gw-v3 .gw-v3-accent .gw-v2-level p {
+	color: #c3cbd6
+}
+
+.gw-v3 .gw-v3-accent .gw-v2-level__num {
+	color: #a9b0ff
+}
+
+.gw-v3 .gw-v3-accent .gw-v2-try {
+	border-color: rgba(255, 255, 255, .28) !important
+}
+
+.gw-v3 .gw-v3-accent .gw-v2-link {
+	color: #a9b0ff
+}
+
+.gw-v3 .gw-v3-accent .section-bundle__addons, .gw-v3 .gw-v3-accent .section-bundle__addons.in {
+	background: rgba(255, 255, 255, .05);
+	border: 1px solid rgba(255, 255, 255, .14);
+	border-radius: var(--gw-r);
+	box-shadow: none
+}
+
+.gw-v3 .gw-v3-accent .addons__item small {
+	color: #c3cbd6;
+	font-size: 1.35rem;
+	text-transform: none;
+	letter-spacing: 0
+}
+
+.gw-v3 .gw-v3-accent .addons__item span {
+	font-size: 1.4rem
+}
+
+.gw-v3 .gw-v3-accent .section-compare__body {
+	padding-top: 0
+}
+
+.gw-v3 .gw-v3-accent .section-compare__container {
+	background: none !important;
+	border: 0;
+	padding-block: 0 !important
+}
+
+.gw-v3 .gw-v3-accent .section-compare__sec-head {
+	display: none
+}
+
+.gw-v3 .gw-v3-accent .section-compare__table-wrap {
+	border-radius: var(--gw-r);
+	border-color: rgba(255, 255, 255, .14);
+	margin-top: 1.6rem
+}
+
+.gw-v3 .gw-v3-accent .section-compare__table-wrap table {
+	background: rgba(255, 255, 255, .03);
+	font-size: 1.4rem
+}
+
+.gw-v3 .gw-v3-accent .section-compare__table-wrap table td {
+	font-size: 1.4rem
+}
+
+.gw-v3 .gw-v3-accent .section-compare__table-wrap tbody th {
+	color: #c3cbd6
+}
+
+.gw-v3 .gw-v3-accent .section-compare__y {
+	color: #ffb27a !important
+}
+
+/* «Сравнить подробно» — плавное раскрытие */
+.gw-v3-toggle svg {
+	transition: transform 240ms ease-out
+}
+
+.gw-v3-toggle[aria-expanded="true"] svg {
+	transform: rotate(180deg)
+}
+
+.gw-v3-collapse {
+	display: grid;
+	grid-template-rows:0fr;
+	transition: grid-template-rows 280ms ease-out, opacity 280ms ease-out;
+	opacity: 0
+}
+
+.gw-v3-collapse.is-open {
+	grid-template-rows:1fr;
+	opacity: 1
+}
+
+.gw-v3-collapse__inner {
+	min-height: 0;
+	overflow: hidden
+}
+
+/* ---- «Поиск и поддержка после запуска» ---- */
+.gw-v3-after {
+	padding-block: calc(var(--gw-space) / 2)
+}
+
+.gw-v3-after__head {
+	margin-bottom: 3.2rem
+}
+
+.gw-v3-after__head h2 {
+	font-size: clamp(2.4rem, 3.3vw, 4rem);
+	line-height: 105%
+}
+
+.gw-v3-after__grid {
+	display: grid;
+	grid-template-columns:1fr 1fr;
+	gap: 16px
+}
+
+.gw-v3-card {
+	display: flex;
+	flex-direction: column;
+	gap: 1.2rem;
+	background: var(--gw-surface);
+	border: 1px solid var(--gw-line);
+	border-radius: var(--gw-r);
+	padding: var(--gw-pad);
+	box-shadow: var(--gw-shadow);
+	scroll-margin-top: 100px
+}
+
+.gw-v3-card__mono {
+	color: var(--gw-violet);
+	font-size: 1.2rem;
+	letter-spacing: .12em;
+	text-transform: uppercase
+}
+
+.gw-v3-card h3 {
+	font-size: 2.2rem;
+	color: var(--gw-ink)
+}
+
+.gw-v3-list {
+	list-style: none;
+	margin: 0;
+	padding: 0;
+	display: grid;
+	gap: .8rem
+}
+
+.gw-v3-list li {
+	position: relative;
+	padding-left: 2.4rem;
+	color: var(--gw-ink-2);
+	font-size: 1.5rem;
+	line-height: 1.45
+}
+
+.gw-v3-list li:before {
+	content: "✓";
+	position: absolute;
+	left: 0;
+	color: var(--gw-violet);
+	font-weight: 700
+}
+
+.gw-v3-card__foot {
+	margin-top: auto;
+	padding-top: 1.6rem;
+	border-top: 1px solid var(--gw-line);
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	gap: 1.2rem;
+	flex-wrap: wrap
+}
+
+.gw-v3-card__foot b {
+	font-size: 1.8rem;
+	color: var(--gw-ink)
+}
+
+/* ---- Кейсы: один блок ---- */
+.gw-v3 .cases__header {
+	display: flex;
+	justify-content: space-between;
+	align-items: flex-end;
+	gap: 2rem;
+	margin-bottom: 3.2rem
+}
+
+.gw-v3-cases__grid {
+	display: grid;
+	grid-template-columns:repeat(4, 1fr);
+	gap: 16px
+}
+
+.gw-v3-case {
+	background: var(--gw-surface);
+	border: 1px solid var(--gw-line);
+	border-radius: var(--gw-r);
+	box-shadow: var(--gw-shadow);
+	overflow: hidden;
+	transition: transform 200ms ease-out, box-shadow 200ms ease-out
+}
+
+.gw-v3-case:hover {
+	transform: translateY(-2px);
+	box-shadow: 0 18px 36px -20px rgba(16, 22, 29, .35)
+}
+
+.gw-v3-case__link {
+	display: flex;
+	flex-direction: column;
+	height: 100%;
+	color: inherit;
+	text-decoration: none
+}
+
+.gw-v3-case__img {
+	aspect-ratio: 15/8;
+	overflow: hidden;
+	background: var(--gw-bg-soft)
+}
+
+.gw-v3-case__img img {
+	width: 100%;
+	height: 100%;
+	object-fit: cover;
+	display: block
+}
+
+.gw-v3-case__body {
+	display: flex;
+	flex-direction: column;
+	gap: 1rem;
+	padding: 2rem;
+	flex: 1
+}
+
+.gw-v3-case__tag {
+	color: var(--gw-violet);
+	font-size: 1.3rem;
+	font-weight: 500
+}
+
+.gw-v3-case h3 {
+	font-size: 1.8rem;
+	line-height: 1.25;
+	color: var(--gw-ink)
+}
+
+.gw-v3-case dl {
+	margin: 0;
+	display: grid;
+	gap: .4rem
+}
+
+.gw-v3-case dt {
+	color: var(--gw-ink-3);
+	font-size: 1.3rem;
+	text-transform: uppercase;
+	letter-spacing: .08em;
+	margin-top: .6rem
+}
+
+.gw-v3-case dd {
+	margin: 0;
+	color: var(--gw-ink-2);
+	font-size: 1.45rem;
+	line-height: 1.45
+}
+
+.gw-v3-case__more {
+	margin-top: auto;
+	padding-top: 1rem;
+	color: var(--gw-violet);
+	font-weight: 500;
+	font-size: 1.45rem
+}
+
+.gw-v3-cases__note {
+	margin-top: 2.4rem;
+	color: var(--gw-ink-3);
+	font-size: 1.5rem
+}
+
+.gw-v3-cases__note a {
+	color: var(--gw-violet)
+}
+
+/* ---- FAQ ---- */
+.gw-v3 .section-questions {
+	background: none !important
+}
+
+.gw-v3 .section-questions__fag {
+	background: var(--gw-surface) !important;
+	border: 1px solid var(--gw-line);
+	border-radius: var(--gw-r);
+	box-shadow: var(--gw-shadow)
+}
+
+.gw-v3 .faq .details {
+	border-bottom-color: var(--gw-line)
+}
+
+.gw-v3 .faq .details:last-child {
+	border-bottom: 0
+}
+
+.gw-v3 .faq summary {
+	color: var(--gw-ink);
+	font-size: 1.6rem;
+	padding: 1.8rem 2.2rem
+}
+
+.gw-v3 .faq summary:after {
+	color: var(--gw-violet)
+}
+
+.gw-v3 .faq .details.is-active summary {
+	color: var(--gw-violet)
+}
+
+.gw-v3 .section-questions__text {
+	background: var(--gw-bg-soft) !important;
+	border: 0 !important;
+	border-radius: var(--gw-r-sm);
+	margin: 0 1.6rem;
+	color: var(--gw-ink-2);
+	font-size: 1.5rem;
+	line-height: 1.55
+}
+
+.gw-v3 .faq .details.gw-v3-faq-more {
+	display: none
+}
+
+.gw-v3 .faq.gw-v3-faq--all .details.gw-v3-faq-more {
+	display: block;
+	animation: gwV3In 260ms ease-out
+}
+
+.gw-v3-faq-toggle {
+	margin-top: 1.6rem
+}
+
+/* ---- Бриф: светлый, форма — белая карточка ---- */
+.gw-v3 .section-brief.cta, .gw-v3 .section-brief__body {
+	background: var(--gw-bg-soft) !important
+}
+
+.gw-v3 .section-brief__form {
+	background: var(--gw-surface);
+	border: 1px solid var(--gw-line);
+	border-radius: var(--gw-r);
+	box-shadow: var(--gw-shadow)
+}
+
+.gw-v3 .section-brief__form label {
+	color: var(--gw-ink-3)
+}
+
+.gw-v3 .section-brief__form input:not([type=checkbox]), .gw-v3 .section-brief__form select, .gw-v3 .section-brief__form textarea {
+	background: #fff;
+	color: var(--gw-ink);
+	border: 1px solid #d5dae2;
+	border-radius: 10px;
+	font-size: 1.4rem;
+}
+
+.gw-v3 .section-brief__form ::placeholder {
+	color: #8a93a0
+}
+
+.gw-v3 .section-brief__chan a {
+	background: var(--gw-surface);
+	border-color: var(--gw-line);
+	border-radius: var(--gw-r-sm);
+	color: var(--gw-ink)
+}
+
+.gw-v3 .section-brief__chan a span {
+	color: var(--gw-ink-3)
+}
+
+.gw-v3 .section-brief__note, .gw-v3 .section-brief__consent {
+	font-size: 1.35rem;
+	color: var(--gw-ink-3)
+}
+
+
+.gw-v3 .page__header.with-shadow .burger-button {
+	border-color: var(--color-primary)
+}
+
+/* ---- Плавающие элементы: на мобиле оставляем только кнопку чата ---- */
+.gw-v3 .return-button i {
+	-webkit-backdrop-filter: blur(12px);
+	backdrop-filter: blur(12px)
+}
+
+@media (max-width: 620px) {
+	/* global: hide orange «наверх» on all pages (not only .gw-v3 home) */
+	.return-button {
+		display: none !important
+	}
+}
+
+/* ---- Появление секций (v3.js ставит классы; без JS всё видно) ---- */
+.gw-v3-reveal .gw-v3-rv {
+	opacity: 0;
+	transform: translateY(12px);
+	transition: opacity 520ms ease-out, transform 520ms ease-out
+}
+
+.gw-v3-reveal .gw-v3-rv.is-in {
+	opacity: 1;
+	transform: none
+}
+
+@keyframes gwV3In {
+	from {
+		opacity: 0;
+		transform: translateY(8px)
+	}
+	to {
+		opacity: 1;
+		transform: none
+	}
+}
+
+/* ---- Адаптив ---- */
+@media (max-width: 1100px) {
+	.gw-v3-cases__grid {
+		grid-template-columns:repeat(2, 1fr)
+	}
+}
+
+@media (max-width: 760px) {
+	.gw-v3-after__grid {
+		grid-template-columns:1fr
+	}
+}
+
+@media (max-width: 620px) {
+	.gw-v3-cases__grid {
+		grid-template-columns:1fr
+	}
+
+	.gw-v3 .cases__header {
+		flex-direction: column;
+		align-items: flex-start
+	}
+
+	.gw-v3 .hero__actions .button--primary {
+		width: 100%
+	}
+
+	.gw-v3-msgs {
+		width: 100%
+	}
+
+	.gw-v3-msgs .gw-v3-btn {
+		flex: 1
+	}
+
+	.gw-v3 .section-reasons__pains, .gw-v3 .section-work__steps {
+		gap: 12px
+	}
+}
+
+@media (prefers-reduced-motion: reduce) {
+	.gw-v3 .button, .gw-v3-btn, .gw-v3-case, .gw-v3-collapse, .gw-v3-toggle svg {
+		transition: none !important
+	}
+
+	.gw-v3 .button:hover, .gw-v3-btn:hover, .gw-v3-case:hover {
+		transform: none
+	}
+
+	.gw-v3-reveal .gw-v3-rv {
+		opacity: 1;
+		transform: none;
+		transition: none
+	}
+
+	.gw-v3 .faq.gw-v3-faq--all .details.gw-v3-faq-more {
+		animation: none
+	}
+}
+
+/* v3: custom select (theme widget) in the light brief form */
+.section-brief__form .select__button {
+	background: #fff !important;
+	color: var(--gw-ink) !important;
+	border: 1px solid #d5dae2 !important;
+	border-radius: 10px
+}
+
+.gw-v3 .section-brief__form .select__caption {
+	color: var(--gw-ink) !important
+}
+
+.gw-v3 .section-brief__form .select__button svg, .gw-v3 .section-brief__form .select__button path {
+	stroke: var(--gw-ink-3);
+	fill: none
+}
+
+.gw-v3 .section-brief__form .select__list {
+	background: rgba(255, 255, 255, .88) !important;
+	-webkit-backdrop-filter: blur(18px) saturate(140%);
+	backdrop-filter: blur(18px) saturate(140%);
+	border: 1px solid rgba(20, 24, 40, .08);
+	border-radius: 14px;
+	box-shadow: 0 12px 32px rgba(20, 24, 40, .12)
+}
+
+.gw-v3 .section-brief__form .select__list-item {
+	color: var(--gw-ink) !important;
+	background: transparent
+}
+
+.gw-v3 .section-brief__form .select__list-item:hover, .gw-v3 .section-brief__form .select__list-item._selected {
+	background: rgba(91, 77, 240, .08) !important
+}
+
+@supports not ((-webkit-backdrop-filter:blur(1px)) or (backdrop-filter:blur(1px))) {
+	.gw-v3 .section-brief__form .select__list {
+		background: #fff !important
+	}
+}
+
+/* v3: chat bubbles step aside while a modal/quiz is open */
+html:has(.modal._show) .gw-v2-chat__bubble,
+html:has(.modal._show) .gwc-bubble,
+html:has(.modal._show) .gwc {
+	opacity: 0;
+	pointer-events: none;
+	visibility: hidden
+}

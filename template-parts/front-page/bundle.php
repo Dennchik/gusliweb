@@ -43,6 +43,9 @@
 		];
 	}
 	$tiers = $tiers ?: $defaults['tiers'];
+	if (function_exists('gw_v2_tiers')) {
+		$tiers = gw_v2_tiers();
+	}
 
 	// Дополнения: цена хранится числом и уходит в data-price.
 	$addons = [];
@@ -52,6 +55,9 @@
 		}
 	}
 	$addons = $addons ?: $defaults['addons'];
+	if (function_exists('gw_v2_addons')) {
+		$addons = gw_v2_addons();
+	}
 
 	$hot_flag = $bundle_text($bundle, 'hot_flag', $defaults['hot_flag']);
 
@@ -66,6 +72,9 @@
 					<div class="section-bundle__eye-brow"><?php echo esc_html($bundle_text($bundle, 'eyebrow', $defaults['eyebrow'])); ?><b><?php echo esc_html($bundle_text($bundle, 'eyebrow_bold', $defaults['eyebrow_bold'])); ?></b></div>
 					<h2><?php echo wp_kses_post($bundle_text($bundle, 'title', $defaults['title'])); ?></h2>
 					<p><?php echo wp_kses_post($bundle_text($bundle, 'lead', $defaults['lead'])); ?></p>
+					<?php if (function_exists('gw_v2_tiers')) : ?>
+						<p class="gw-v2-pick-hint">Не знаете, что выбрать? <button type="button" class="gw-v2-link" data-modal-open>Подберём пакет за 2 минуты</button></p>
+					<?php endif; ?>
 				</div>
 				<div class="section-bundle__tiers tiers in">
 					<?php foreach ($tiers as $tier) : ?>
@@ -75,14 +84,28 @@
 							<?php endif; ?>
 							<h3 class="tier__name"><?php echo esc_html($tier['name']); ?></h3>
 							<p class="tier__who"><?php echo wp_kses_post($tier['who']); ?></p>
-							<div class="tier__price"><b><?php echo esc_html($tier['price']); ?></b><span><?php echo esc_html($tier['note']); ?></span></div>
+							<div class="tier__price<?php echo preg_match('/\d/', (string) $tier['price']) ? '' : ' tier__price--ask'; ?>"><b><?php echo esc_html($tier['price']); ?></b><span><?php echo esc_html($tier['note']); ?></span></div>
 							<div class="tier__meta"><?php echo esc_html($tier['meta']); ?></div>
 							<ul>
 								<?php foreach ($tier['features'] as $feature) : ?>
 									<li<?php echo $feature['excluded'] ? ' class="no"' : ''; ?>><?php echo esc_html($feature['text']); ?></li>
 								<?php endforeach; ?>
 							</ul>
-							<a class="button <?php echo $tier['hot'] ? 'button--primary' : 'button--secondary'; ?>" data-pick="<?php echo esc_attr($tier['name']); ?>">Выбрать «<?php echo esc_html($tier['name']); ?>»</a>
+							<?php if (!empty($tier['levels'])) : ?>
+								<div class="gw-v2-levels">
+									<?php foreach ($tier['levels'] as $li => $level) : ?>
+										<div class="gw-v2-level"><span class="gw-v2-level__num">Уровень <?php echo (int) $li + 1; ?></span>
+											<b><?php echo esc_html($level['name']); ?></b>
+											<p><?php echo esc_html($level['text']); ?></p></div>
+									<?php endforeach; ?>
+								</div>
+							<?php endif; ?>
+							<?php if (!empty($tier['try'])) : ?>
+								<button type="button" class="button button--secondary gw-v2-try" data-gw-chat-open><?php echo esc_html($tier['try']); ?></button>
+								<a class="gw-v2-link anchor-link" href="#brief">Обсудить сценарий бота →</a>
+							<?php else : ?>
+								<a class="button button--secondary" data-pick="<?php echo esc_attr($tier['pick'] ?? $tier['name']); ?>">Выбрать «<?php echo esc_html($tier['name']); ?>»</a>
+							<?php endif; ?>
 						</article>
 					<?php endforeach; ?>
 				</div>
@@ -98,7 +121,7 @@
 							<?php foreach ($addons as $addon) : ?>
 								<label class="addons__item addon"><input type="checkbox" data-price="<?php echo esc_attr((string) $addon['price']); ?>">
 									<div><span><?php echo esc_html($addon['name']); ?></span><?php echo $addon['hint'] !== '' ? '<small> ' . esc_html($addon['hint']) . '</small>' : ''; ?></div>
-									<b>+<?php echo esc_html(number_format($addon['price'], 0, ',', ' ')); ?> ₽</b></label>
+									<b><?php echo $addon['price'] > 0 ? '+' . esc_html(number_format($addon['price'], 0, ',', ' ')) . ' ₽' : 'по запросу'; ?></b></label>
 							<?php endforeach; ?>
 						</div>
 					</div>

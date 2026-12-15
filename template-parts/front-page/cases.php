@@ -41,6 +41,13 @@
 		];
 	}
 
+	if (function_exists('gw_v2_cases')) {
+		$cards = [];
+		foreach (gw_v2_cases() as $case) {
+			$cards[] = ['title' => $case['title'], 'alt' => $case['title'], 'image_id' => (int) attachment_url_to_postid($case['img']), 'image_url' => $case['img'], 'image' => '', 'link' => $case['link'], 'tags' => $case['tags']];
+		}
+	}
+
 	if (!$cards) {
 		foreach ($defaults['cases'] as $case) {
 			$cards[] = $case + ['image_id' => 0];
@@ -71,7 +78,7 @@
 											<?php echo wp_get_attachment_image($card['image_id'], 'large', false, ['class' => 'case-card__image', 'alt' => $card['alt'] ?: $card['title']]); ?>
 										<?php else : ?>
 											<img class="case-card__image"
-													src="<?php echo esc_url(get_template_directory_uri() . $card['image']); ?>"
+													src="<?php echo esc_url(!empty($card['image_url']) ? $card['image_url'] : get_template_directory_uri() . $card['image']); ?>"
 													alt="<?php echo esc_attr($card['alt'] ?: $card['title']); ?>">
 										<?php endif; ?>
 									</div>

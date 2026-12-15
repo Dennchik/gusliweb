@@ -1,0 +1,117 @@
+/* ==========================================================================
+   v3-glass.css — стеклянные окна Gusli Web (staging v3, 10.12.2026)
+   Переиспользуемый набор: токены --gw-glass-*, классы .gw-glass, .gw-glass--dark,
+   .gw-sheet (полноэкранный лист на мобиле), .gw-glass__close, анимация data-state.
+   Применено к: заглушке чата «Гусли веб», модалке квиза (.modal), мобильному меню.
+   Для виджета плагина gusliweb-chat (.gwc) — готовый опциональный блок в конце файла (закомментирован).
+   ========================================================================== */
+:root{
+	--gw-glass-light:rgba(255,255,255,.62);
+	--gw-glass-dark:rgba(20,26,34,.66);
+	--gw-glass-solid-light:#ffffff;
+	--gw-glass-solid-dark:#171e26;
+	--gw-glass-border-light:rgba(255,255,255,.55);
+	--gw-glass-border-dark:rgba(255,255,255,.14);
+	--gw-glass-blur:blur(18px) saturate(140%);
+	--gw-glass-radius:22px;
+	--gw-glass-shadow:0 24px 60px -24px rgba(10,16,24,.45),0 2px 8px rgba(10,16,24,.08);
+	--gw-ease-out:cubic-bezier(.2,.7,.2,1);
+	--gw-dur:240ms;
+}
+
+/* Базовое стекло */
+.gw-glass{
+	background:var(--gw-glass-light);
+	-webkit-backdrop-filter:var(--gw-glass-blur);
+	backdrop-filter:var(--gw-glass-blur);
+	border:1px solid var(--gw-glass-border-light);
+	border-radius:var(--gw-glass-radius);
+	box-shadow:var(--gw-glass-shadow);
+	color:#10161d;
+}
+.gw-glass--dark{background:var(--gw-glass-dark);border-color:var(--gw-glass-border-dark);color:#e8eef0}
+
+/* Нет backdrop-filter — сплошной фон, чтобы текст оставался читаемым */
+@supports not ((-webkit-backdrop-filter:blur(1px)) or (backdrop-filter:blur(1px))){
+	.gw-glass{background:var(--gw-glass-solid-light)}
+	.gw-glass--dark,.modal .modal-container,.mobile-menu__body{background:var(--gw-glass-solid-dark)!important}
+}
+
+/* Кнопка закрытия — всегда в правом верхнем углу */
+.gw-glass__close{position:absolute;top:12px;right:12px;width:36px;height:36px;display:grid;place-items:center;border:0;border-radius:50%;background:rgba(255,255,255,.08);color:inherit;font-size:22px;line-height:1;cursor:pointer;transition:background var(--gw-dur) var(--gw-ease-out)}
+.gw-glass__close:hover{background:rgba(255,255,255,.18)}
+.gw-glass__close:focus-visible{outline:2px solid #7497f8;outline-offset:2px}
+
+/* Анимация открытия/закрытия: fade + translateY(10px) + scale(.98) → 1 */
+.gw-anim[data-state]{transition:opacity var(--gw-dur) var(--gw-ease-out),transform var(--gw-dur) var(--gw-ease-out)}
+.gw-anim[data-state="closed"]{opacity:0;transform:translateY(10px) scale(.98);pointer-events:none}
+.gw-anim[data-state="open"]{opacity:1;transform:none}
+
+/* ---------- Заглушка чата «Гусли веб» ---------- */
+.gw-v2-chat__panel{position:relative;width:min(360px,calc(100vw - 40px));overflow:hidden;transform-origin:bottom right}
+.gw-v2-chat__panel[hidden]{display:none}
+.gw-v2-chat__head{position:relative;padding:1.6rem 5.2rem 1.4rem 1.8rem;border-bottom:1px solid rgba(255,255,255,.12)}
+.gw-v2-chat__head b{font-size:1.6rem}
+.gw-v2-chat__head span{color:#b9c6cc;font-size:1.3rem}
+.gw-v2-chat__panel .gw-v2-chat__msg{background:rgba(255,255,255,.08)}
+.gw-v2-chat__panel .gw-v2-chat__msg--demo{background:none;border:1px dashed rgba(255,255,255,.22);color:#b9c6cc;font-size:1.3rem}
+.gw-v2-chat__panel .gw-v2-chat__foot{border-top:1px solid rgba(255,255,255,.12)}
+.gw-v2-chat__panel .gw-v2-chat__foot a{color:#a9bcff}
+.gw-v2-chat__bubble{
+	background:var(--gw-glass-dark)!important;
+	-webkit-backdrop-filter:var(--gw-glass-blur);backdrop-filter:var(--gw-glass-blur);
+	border:1px solid var(--gw-glass-border-dark)!important;
+	transition:transform 200ms var(--gw-ease-out),box-shadow 200ms var(--gw-ease-out);
+}
+.gw-v2-chat__bubble:hover{transform:translateY(-2px)}
+
+/* ---------- Модалка (квиз «Подобрать пакет») ---------- */
+.modal{background:rgba(10,16,24,.38)!important;transition:opacity var(--gw-dur) var(--gw-ease-out),visibility var(--gw-dur) var(--gw-ease-out)!important}
+.modal .modal-container{
+	background:var(--gw-glass-dark)!important;
+	-webkit-backdrop-filter:var(--gw-glass-blur);backdrop-filter:var(--gw-glass-blur);
+	border:1px solid var(--gw-glass-border-dark);
+	border-radius:var(--gw-glass-radius)!important;
+	box-shadow:var(--gw-glass-shadow)!important;
+	transform:translateY(10px) scale(.98)!important;
+	opacity:0;
+	transition:transform var(--gw-dur) var(--gw-ease-out),opacity var(--gw-dur) var(--gw-ease-out)!important;
+}
+.modal._show .modal-container{transform:none!important;opacity:1}
+.modal .modal-quiz__body{background:transparent!important;-webkit-backdrop-filter:none;backdrop-filter:none}
+.modal .quiz{background:rgba(255,255,255,.05);border-color:rgba(255,255,255,.12);border-radius:16px}
+.modal .quiz__opts .opt{background:rgba(255,255,255,.05);border-color:rgba(255,255,255,.14);border-radius:12px}
+.modal__close{border-radius:50%!important}
+
+/* ---------- Мобильное меню (выезжающая панель) ---------- */
+.mobile-menu{background:transparent!important}
+.mobile-menu__body{
+	background:var(--gw-glass-dark)!important;
+	-webkit-backdrop-filter:var(--gw-glass-blur);backdrop-filter:var(--gw-glass-blur);
+	border-left:1px solid var(--gw-glass-border-dark);
+	border-radius:var(--gw-glass-radius) 0 0 var(--gw-glass-radius);
+}
+
+/* ---------- Мобильный лист: окна на весь экран ---------- */
+@media (max-width:620px){
+	.gw-sheet{position:fixed!important;inset:0!important;width:100%!important;max-width:none!important;height:100%;border-radius:0!important;display:flex;flex-direction:column;z-index:2147482000}
+	.gw-sheet .gw-v2-chat__msgs{flex:1;align-content:start}
+	.gw-sheet[data-state="closed"]{transform:translateY(16px)}
+	html.gw-sheet-open{overflow:hidden}
+	html.gw-sheet-open .gw-v2-chat__bubble{display:none}
+	.modal{padding:0!important}
+	.modal .modal-container{max-height:none!important;height:100%;border-radius:0!important;border:0}
+}
+
+@media (prefers-reduced-motion:reduce){
+	.gw-anim[data-state],.modal,.modal .modal-container,.gw-v2-chat__bubble{transition:none!important}
+	.gw-anim[data-state="closed"]{transform:none}
+	.modal .modal-container{transform:none!important}
+}
+
+/* ---------- Опционально для плагина gusliweb-chat (.gwc) ----------
+   Плагин уже задаёт свои цвета через переменные. Чтобы окно стало стеклянным, плагину достаточно
+   добавить класс .gw-glass .gw-glass--dark к .gwc или раскомментировать блок ниже (решает автор плагина).
+.gwc{background:var(--gw-glass-dark)!important;-webkit-backdrop-filter:var(--gw-glass-blur);backdrop-filter:var(--gw-glass-blur);border-color:var(--gw-glass-border-dark)!important;border-radius:var(--gw-glass-radius)!important;box-shadow:var(--gw-glass-shadow)!important}
+@media (max-width:620px){.gwc{inset:0!important;width:100%!important;height:100%!important;border-radius:0!important}}
+*/
