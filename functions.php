@@ -79,7 +79,7 @@
 	require_once get_template_directory() . '/inc/legal.php';
 
 //* Регистрация типов записей.
-require_once get_template_directory() . '/inc/post-types.php';
+//require_once get_template_directory() . '/inc/post-types.php';
 
 
 //* Регистрация меню:
