@@ -1,6 +1,6 @@
 <?php
 /**
- * Decorative hero scene used when no custom image is set.
+ * Декоративная сцена Hero, используемая при отсутствии заданного пользовательского изображения.
  */
 defined( 'ABSPATH' ) || exit;
 ?>
@@ -76,7 +76,7 @@ defined( 'ABSPATH' ) || exit;
 			<span class="gwh-icon gwh-icon--crm">
 				<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" focusable="false"><rect x="4" y="4" width="16" height="16" rx="3"/><path d="M12 4v16M7 9h2m6 0h2m-10 4h2"/></svg>
 			</span>
-			<div><b>Сделка в CRM</b><span>Воронка заявок</span></div>
+			<div><b>Сделка в CRM.</b><span> Воронка заявок</span></div>
 		</div>
 		<div class="gwh-crm-board">
 			<div><b>Новые</b></div><div><b>В работе</b></div>

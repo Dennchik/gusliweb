@@ -5,7 +5,7 @@
 	<div class="gw-v3-after">
 		<div class="gw-v3-after__container container">
 			<div class="sec-head gw-v3-after__head">
-				<div class="eye-brow">Чтобы заявки шли и дальше</div>
+				<div class="sec-head__eye-brow">Чтобы заявки шли и дальше</div>
 				<h2>Поиск и поддержка после запуска</h2>
 			</div>
 			<div class="gw-v3-after__grid">

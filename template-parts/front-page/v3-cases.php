@@ -26,7 +26,7 @@ foreach (gw_v2_cases() as $case) {
 			<div class="cases__container container">
 				<div class="cases__header">
 					<div>
-						<div class="eye-brow">Кейсы</div>
+						<div class="cases__eye-brow">Кейсы</div>
 						<h2>Что мы сделали для клиентов</h2>
 					</div>
 					<a class="cases__link link-underline-center" href="<?php echo esc_url(home_url('/cases/')); ?>"><span>Все кейсы →</span></a>

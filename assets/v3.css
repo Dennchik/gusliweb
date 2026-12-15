@@ -25,7 +25,7 @@
 }
 
 .gw-v3 {
-	--gw-r: 16px;
+	--gw-r: 6px;
 	--gw-r-sm: 12px;
 	--gw-pad: 24px;
 	--gw-shadow: 0 1px 2px rgba(16, 22, 29, .04), 0 10px 28px -16px rgba(16, 22, 29, .22);
@@ -37,22 +37,6 @@
 	--gw-bg-soft: #f5f6fa;
 	--gw-violet: #55f;
 	--gw-space: clamp(6rem, 8.5vw, 11rem);
-}
-
-/* ---- Светлые токены для всех секций, кроме акцента ---- */
-.gw-v3 #content {
-	--muted: var(--gw-ink-3);
-	--night-muted: var(--gw-ink-3);
-	--color-text-light: var(--gw-ink);
-	--color-text-accent: var(--gw-ink);
-	--night-text: var(--gw-ink);
-	--pulse-soft: var(--gw-surface);
-	--night-line: var(--gw-line);
-	--night-line-dark: var(--gw-line);
-	--line: var(--gw-line);
-	--line-strong: var(--gw-ink);
-	--color-text-muted: var(--gw-ink-3);
-	--signal-soft: #8a4b16;
 }
 
 /* ---- Тёмный акцент: пакеты + сравнение ---- */
@@ -84,11 +68,6 @@
 	color: #c3cbd6
 }
 
-/* ---- Отступы между секциями ---- */
-.gw-v3 .section-reasons__body, .gw-v3 .cases__body, .gw-v3 .section-work__body, .gw-v3 .section-questions__body, .gw-v3 .section-brief__body, .gw-v3 .section-bundle__body, .gw-v3 .section-compare__body {
-	padding-block: calc(var(--gw-space) / 2)
-}
-
 .gw-v3 .sec-head h2, .gw-v3 .cases__header h2 {
 	letter-spacing: -.02em
 }
@@ -97,10 +76,6 @@
 	font-size: 1.6rem;
 	line-height: 1.5;
 	max-width: 62ch
-}
-
-.gw-v3 .eye-brow, .gw-v3 [class*="__eye-brow"] {
-	font-size: 1.3rem
 }
 
 /* ---- Кнопки: один primary (бриф), остальное — контур/ссылка ---- */
@@ -267,27 +242,12 @@
 }
 
 .gw-v3 .section-reasons__pain, .gw-v3 .step {
-	background: var(--gw-surface) !important;
-	border: 1px solid var(--gw-line);
+	border: 1px solid rgb(97, 97, 97);
 	border-radius: var(--gw-r);
 	padding: var(--gw-pad);
 	box-shadow: var(--gw-shadow)
 }
 
-.gw-v3 .section-reasons__pain h3 {
-	color: var(--gw-ink)
-}
-
-.gw-v3 .section-reasons__pain p, .gw-v3 .step p {
-	color: var(--gw-ink-2);
-	font-size: 1.5rem;
-	line-height: 1.5
-}
-
-.gw-v3 .section-reasons__mono {
-	font-size: 1.2rem;
-	color: var(--gw-violet)
-}
 
 .gw-v3 .gw-v2-cards__price b {
 	color: #b4530f
@@ -295,12 +255,6 @@
 
 .gw-v3 .gw-v2-cards__foot {
 	color: var(--gw-ink-3)
-}
-
-/* ---- Процесс ---- */
-.gw-v3 .section-work__body {
-	background: none !important;
-	border: 0
 }
 
 .gw-v3 .step__n {
@@ -311,15 +265,6 @@
 .gw-v3 .step__t {
 	color: var(--gw-ink-3);
 	font-size: 1.4rem
-}
-
-.gw-v3 .you-need {
-	background: var(--gw-bg-soft);
-	border: 1px solid var(--gw-line);
-	border-left: 3px solid var(--gw-violet);
-	border-radius: var(--gw-r-sm);
-	color: var(--gw-ink-2);
-	font-size: 1.5rem
 }
 
 /* ---- Пакеты в тёмном акценте: стеклянные карточки ---- */
@@ -730,41 +675,6 @@
 	margin-top: 1.6rem
 }
 
-/* ---- Бриф: светлый, форма — белая карточка ---- */
-.gw-v3 .section-brief.cta, .gw-v3 .section-brief__body {
-	background: var(--gw-bg-soft) !important
-}
-
-.gw-v3 .section-brief__form {
-	background: var(--gw-surface);
-	border: 1px solid var(--gw-line);
-	border-radius: var(--gw-r);
-	box-shadow: var(--gw-shadow)
-}
-
-.gw-v3 .section-brief__form label {
-	color: var(--gw-ink-3)
-}
-
-.gw-v3 .section-brief__form input:not([type=checkbox]), .gw-v3 .section-brief__form select, .gw-v3 .section-brief__form textarea {
-	background: #fff;
-	color: var(--gw-ink);
-	border: 1px solid #d5dae2;
-	border-radius: 10px;
-	font-size: 1.4rem;
-}
-
-.gw-v3 .section-brief__form ::placeholder {
-	color: #8a93a0
-}
-
-.gw-v3 .section-brief__chan a {
-	background: var(--gw-surface);
-	border-color: var(--gw-line);
-	border-radius: var(--gw-r-sm);
-	color: var(--gw-ink)
-}
-
 .gw-v3 .section-brief__chan a span {
 	color: var(--gw-ink-3)
 }
@@ -873,18 +783,6 @@
 	.gw-v3 .faq.gw-v3-faq--all .details.gw-v3-faq-more {
 		animation: none
 	}
-}
-
-/* v3: custom select (theme widget) in the light brief form */
-.section-brief__form .select__button {
-	background: #fff !important;
-	color: var(--gw-ink) !important;
-	border: 1px solid #d5dae2 !important;
-	border-radius: 10px
-}
-
-.gw-v3 .section-brief__form .select__caption {
-	color: var(--gw-ink) !important
 }
 
 .gw-v3 .section-brief__form .select__button svg, .gw-v3 .section-brief__form .select__button path {
