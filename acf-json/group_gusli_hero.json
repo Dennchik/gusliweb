@@ -489,7 +489,7 @@
         },
         {
             "key": "field_gusli_accordion_custom_v2",
-            "label": "Пятая секция (Кастом)",
+            "label": "Пятая секция (Сложнее пакета)",
             "name": "",
             "type": "accordion",
             "open": 0,
@@ -498,7 +498,7 @@
         },
         {
             "key": "field_gusli_custom_v2",
-            "label": "Поля секции (Кастом)",
+            "label": "Поля секции (Сложнее пакета)",
             "name": "custom_v2",
             "type": "group",
             "layout": "block",
@@ -914,174 +914,6 @@
                             "instructions": "Каждый абзац с новой строки."
                         }
                     ]
-                }
-            ]
-        },
-        {
-            "key": "field_gusli_accordion_tasks",
-            "label": "Девятая секция (Задачи и результаты)",
-            "name": "",
-            "type": "accordion",
-            "open": 0,
-            "multi_expand": 1,
-            "endpoint": 0
-        },
-        {
-            "key": "field_gusli_tasks",
-            "label": "Поля секции (Задачи и результаты)",
-            "name": "tasks",
-            "type": "group",
-            "layout": "block",
-            "sub_fields": [
-                {
-                    "key": "field_gusli_tasks_eyebrow",
-                    "label": "Надпись над заголовком",
-                    "name": "eyebrow",
-                    "type": "text",
-                    "placeholder": "Кейсы"
-                },
-                {
-                    "key": "field_gusli_tasks_title",
-                    "label": "Заголовок",
-                    "name": "title",
-                    "type": "text",
-                    "placeholder": "Задача → решение → результат"
-                },
-                {
-                    "key": "field_gusli_tasks_lead",
-                    "label": "Описание",
-                    "name": "lead",
-                    "type": "textarea",
-                    "rows": 2,
-                    "new_lines": "",
-                    "placeholder": "Показываем не картинки, а что именно изменили и к чему это привело."
-                },
-                {
-                    "key": "field_gusli_tasks_items",
-                    "label": "Кейсы",
-                    "name": "items",
-                    "type": "repeater",
-                    "layout": "block",
-                    "button_label": "Добавить кейс",
-                    "instructions": "Если пусто, выводятся три кейса по умолчанию.",
-                    "sub_fields": [
-                        {
-                            "key": "field_gusli_tasks_item_tag",
-                            "label": "Метка",
-                            "name": "tag",
-                            "type": "text",
-                            "placeholder": "Пакет «Сайт» · услуги",
-                            "wrapper": {
-                                "width": "40"
-                            }
-                        },
-                        {
-                            "key": "field_gusli_tasks_item_title",
-                            "label": "Название",
-                            "name": "title",
-                            "type": "text",
-                            "wrapper": {
-                                "width": "60"
-                            }
-                        },
-                        {
-                            "key": "field_gusli_tasks_item_task",
-                            "label": "Задача",
-                            "name": "task",
-                            "type": "textarea",
-                            "rows": 2,
-                            "new_lines": "",
-                            "placeholder": ""
-                        },
-                        {
-                            "key": "field_gusli_tasks_item_solution",
-                            "label": "Решение",
-                            "name": "solution",
-                            "type": "textarea",
-                            "rows": 2,
-                            "new_lines": "",
-                            "placeholder": ""
-                        },
-                        {
-                            "key": "field_gusli_tasks_item_results",
-                            "label": "Результаты",
-                            "name": "results",
-                            "type": "repeater",
-                            "layout": "table",
-                            "button_label": "Добавить результат",
-                            "sub_fields": [
-                                {
-                                    "key": "field_gusli_tasks_result_value",
-                                    "label": "Цифра",
-                                    "name": "value",
-                                    "type": "text",
-                                    "placeholder": "+34%",
-                                    "wrapper": {
-                                        "width": "30"
-                                    }
-                                },
-                                {
-                                    "key": "field_gusli_tasks_result_label",
-                                    "label": "Подпись",
-                                    "name": "label",
-                                    "type": "text",
-                                    "placeholder": "заявок за 2 месяца",
-                                    "wrapper": {
-                                        "width": "70"
-                                    }
-                                }
-                            ]
-                        }
-                    ]
-                },
-                {
-                    "key": "field_gusli_tasks_related_mono",
-                    "label": "Смежная услуга: надпись",
-                    "name": "related_mono",
-                    "type": "text",
-                    "placeholder": "Смежная услуга",
-                    "wrapper": {
-                        "width": "50"
-                    }
-                },
-                {
-                    "key": "field_gusli_tasks_related_title",
-                    "label": "Смежная услуга: заголовок",
-                    "name": "related_title",
-                    "type": "text",
-                    "placeholder": "Нужны фото, видео и рилсы для сайта?",
-                    "wrapper": {
-                        "width": "50"
-                    }
-                },
-                {
-                    "key": "field_gusli_tasks_related_text",
-                    "label": "Смежная услуга: текст",
-                    "name": "related_text",
-                    "type": "textarea",
-                    "rows": 3,
-                    "new_lines": "",
-                    "placeholder": "Если оставить пустым, выводится текст по умолчанию."
-                },
-                {
-                    "key": "field_gusli_tasks_related_button",
-                    "label": "Смежная услуга: текст кнопки",
-                    "name": "related_button",
-                    "type": "text",
-                    "placeholder": "Перейти на Gusli Media",
-                    "wrapper": {
-                        "width": "50"
-                    }
-                },
-                {
-                    "key": "field_gusli_tasks_related_url",
-                    "label": "Смежная услуга: адрес кнопки",
-                    "name": "related_url",
-                    "type": "text",
-                    "placeholder": "https://gusli-studio.ru/",
-                    "wrapper": {
-                        "width": "50"
-                    }
                 }
             ]
         },
@@ -1541,5 +1373,5 @@
     "description": "Все секции главной страницы. Каждая секция — сворачиваемый блок с её полями.",
     "show_in_rest": 0,
     "instruction_placement": "label",
-    "modified": 1797374280
+    "modified": 1797376096
 }

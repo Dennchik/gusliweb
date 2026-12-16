@@ -2,7 +2,7 @@
 	/**
 	 * template-parts/front-page/compare.php
 	 * Выводит таблицу «Что входит в каждый формат». Обёртку <section> даёт front-page.php.
-	 * Поля ACF: acf-json/group_gusli_hero.json, значения по умолчанию: inc/acf-tasks.php.
+	 * Поля ACF: acf-json/group_gusli_hero.json, значения по умолчанию: inc/acf-compare.php.
 	 */
 
 	$defaults = gusli_compare_defaults();

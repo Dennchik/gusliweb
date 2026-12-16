@@ -63,7 +63,7 @@
 	require_once get_template_directory() . '/inc/acf-cases.php';
 	require_once get_template_directory() . '/inc/acf-process.php';
 	require_once get_template_directory() . '/inc/acf-faq.php';
-	require_once get_template_directory() . '/inc/acf-tasks.php';
+	require_once get_template_directory() . '/inc/acf-compare.php';
 	require_once get_template_directory() . '/inc/acf-brief.php';
 	require_once get_template_directory() . '/inc/acf-contacts.php';
 	require_once get_template_directory() . '/inc/acf-cases-page.php';

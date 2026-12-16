@@ -1,34 +1,173 @@
 /* v3-automation.css — блок «Автоматизация процессов» главной (10.12.2026). Подключается из template-parts/front-page/v2-automation.php.
    Токены и стекло — из v3.css / v3-glass.css. Всё под .gw-v3. */
-.gw-v3 .gw-auto{padding-block:calc(var(--gw-space,8rem) / 2)}
-.gw-v3 .gw-auto__head{margin-bottom:3.2rem}
-.gw-v3 .gw-auto__head h2{font-size:clamp(2.4rem,3.3vw,4rem);line-height:108%;max-width:22ch}
-.gw-v3 .gw-auto__head p{color:var(--gw-ink-2);margin-top:1.2rem}
-.gw-v3 .gw-auto__grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
-.gw-v3 .gw-auto__card{display:flex;flex-direction:column;gap:.9rem;background:var(--gw-surface);border:1px solid var(--gw-line);border-radius:var(--gw-r);padding:var(--gw-pad);box-shadow:var(--gw-shadow);transition:transform 200ms ease-out,box-shadow 200ms ease-out}
-.gw-v3 .gw-auto__card:hover{transform:translateY(-2px);box-shadow:0 18px 36px -20px rgba(16,22,29,.35)}
-.gw-v3 .gw-auto__ico{display:grid;place-items:center;width:48px;height:48px;border-radius:12px;background:#eef0ff;color:var(--gw-violet)}
-.gw-v3 .gw-auto__pain{margin:.4rem 0 0;font-size:1.3rem;font-weight:500;letter-spacing:.02em;color:var(--gw-ink-3)}
-.gw-v3 .gw-auto__pain:before{content:"Болит: ";color:#b4530f}
-.gw-v3 .gw-auto__sol{margin:0;font-size:1.6rem;line-height:1.45;color:var(--gw-ink)}
-.gw-v3 .gw-auto__note{margin:1.6rem 0 0;font-size:1.35rem;color:var(--gw-ink-3)}
+.gw-v3 .gw-auto {
+	padding-block: calc(var(--gw-space, 8rem) / 2)
+}
+
+.gw-v3 .gw-auto__head {
+	margin-bottom: 3.2rem
+}
+
+.gw-v3 .gw-auto__head h2 {
+	font-size: clamp(2.4rem, 3.3vw, 4rem);
+	line-height: 108%;
+	max-width: 22ch
+}
+
+.gw-v3 .gw-auto__head p {
+	color: var(--gw-ink-2);
+	margin-top: 1.2rem
+}
+
+.gw-v3 .gw-auto__grid {
+	display: grid;
+	grid-template-columns:repeat(3, 1fr);
+	gap: 16px
+}
+
+.gw-v3 .gw-auto__card {
+	display: flex;
+	flex-direction: column;
+	gap: .9rem;
+	background: var(--gw-surface);
+	border: 1px solid var(--gw-line);
+	border-radius: var(--gw-r);
+	padding: var(--gw-pad);
+	box-shadow: var(--gw-shadow);
+	transition: transform 200ms ease-out, box-shadow 200ms ease-out
+}
+
+.gw-v3 .gw-auto__card:hover {
+	transform: translateY(-2px);
+	box-shadow: 0 18px 36px -20px rgba(16, 22, 29, .35)
+}
+
+.gw-v3 .gw-auto__ico {
+	display: grid;
+	place-items: center;
+	width: 48px;
+	height: 48px;
+	border-radius: 12px;
+	background: #eef0ff;
+	color: var(--gw-violet)
+}
+
+.gw-v3 .gw-auto__pain {
+	margin: .4rem 0 0;
+	font-size: 1.3rem;
+	font-weight: 500;
+	letter-spacing: .02em;
+	color: var(--gw-ink-3)
+}
+
+.gw-v3 .gw-auto__sol {
+	margin: 0;
+	font-size: 1.6rem;
+	line-height: 1.45;
+	color: var(--gw-ink)
+}
+
+.gw-v3 .gw-auto__note {
+	margin: 1.6rem 0 0;
+	font-size: 1.35rem;
+	color: var(--gw-ink-3)
+}
 
 /* «Как работаем» — тёмная панель со стеклянными шагами */
-.gw-v3 .gw-auto__how{margin-top:3.2rem;padding:clamp(2rem,3vw,3.6rem);border-radius:var(--gw-r);color:#f2f5f8;
-	background:radial-gradient(120% 90% at 8% 0%,#2b2f6b 0%,transparent 55%),linear-gradient(160deg,#141a22,#232a35 60%,#1a1f28)}
-.gw-v3 .gw-auto__how h3{margin:0 0 2rem;font-size:2.2rem;color:#f5f7fa}
-.gw-v3 .gw-auto__steps{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
-.gw-v3 .gw-auto__step{display:flex;flex-direction:column;gap:.8rem;padding:2rem;border-radius:var(--gw-r-sm);font-size:1.5rem;line-height:1.45;color:#d5dbe3;box-shadow:none}
-.gw-v3 .gw-auto__step b{font-size:1.8rem;color:#fff}
-.gw-v3 .gw-auto__n{font-size:1.2rem;letter-spacing:.14em;color:#a9b0ff}
-.gw-v3 .gw-auto__cta{display:flex;align-items:center;flex-wrap:wrap;gap:1.2rem 1.6rem;margin-top:2.4rem}
-.gw-v3 .gw-auto__price{font-size:1.5rem;color:#c3cbd6}
-
-@media (max-width:1000px){.gw-v3 .gw-auto__grid{grid-template-columns:repeat(2,1fr)}}
-@media (max-width:760px){.gw-v3 .gw-auto__steps{grid-template-columns:1fr}}
-@media (max-width:620px){
-	.gw-v3 .gw-auto__grid{grid-template-columns:1fr;gap:12px}
-	.gw-v3 .gw-auto__cta .button,.gw-v3 .gw-auto__cta .gw-v3-btn{width:100%;justify-content:center;text-align:center}
-	.gw-v3 .gw-auto__price{width:100%}
+.gw-v3 .gw-auto__how {
+	margin-top: 3.2rem;
+	padding: clamp(2rem, 3vw, 3.6rem);
+	border-radius: var(--gw-r);
+	color: #f2f5f8;
+	background: radial-gradient(120% 90% at 8% 0%, #2b2f6b 0%, transparent 55%), linear-gradient(160deg, #141a22, #232a35 60%, #1a1f28)
 }
-@media (prefers-reduced-motion:reduce){.gw-v3 .gw-auto__card{transition:none}.gw-v3 .gw-auto__card:hover{transform:none}}
+
+.gw-v3 .gw-auto__how h3 {
+	margin: 0 0 2rem;
+	font-size: 2.2rem;
+	color: #f5f7fa
+}
+
+.gw-v3 .gw-auto__steps {
+	list-style: none;
+	margin: 0;
+	padding: 0;
+	display: grid;
+	grid-template-columns:repeat(3, 1fr);
+	gap: 14px
+}
+
+.gw-v3 .gw-auto__step {
+	display: flex;
+	flex-direction: column;
+	gap: .8rem;
+	padding: 2rem;
+	border-radius: var(--gw-r-sm);
+	font-size: 1.5rem;
+	line-height: 1.45;
+	color: #d5dbe3;
+	box-shadow: none
+}
+
+.gw-v3 .gw-auto__step b {
+	font-size: 1.8rem;
+	color: #fff
+}
+
+.gw-v3 .gw-auto__n {
+	font-size: 1.2rem;
+	letter-spacing: .14em;
+	color: #a9b0ff
+}
+
+.gw-v3 .gw-auto__cta {
+	display: flex;
+	align-items: center;
+	flex-wrap: wrap;
+	gap: 1.2rem 1.6rem;
+	margin-top: 2.4rem
+}
+
+.gw-v3 .gw-auto__price {
+	font-size: 1.5rem;
+	color: #c3cbd6
+}
+
+@media (max-width: 1000px) {
+	.gw-v3 .gw-auto__grid {
+		grid-template-columns:repeat(2, 1fr)
+	}
+}
+
+@media (max-width: 760px) {
+	.gw-v3 .gw-auto__steps {
+		grid-template-columns:1fr
+	}
+}
+
+@media (max-width: 620px) {
+	.gw-v3 .gw-auto__grid {
+		grid-template-columns:1fr;
+		gap: 12px
+	}
+
+	.gw-v3 .gw-auto__cta .button, .gw-v3 .gw-auto__cta .gw-v3-btn {
+		width: 100%;
+		justify-content: center;
+		text-align: center
+	}
+
+	.gw-v3 .gw-auto__price {
+		width: 100%
+	}
+}
+
+@media (prefers-reduced-motion: reduce) {
+	.gw-v3 .gw-auto__card {
+		transition: none
+	}
+
+	.gw-v3 .gw-auto__card:hover {
+		transform: none
+	}
+}

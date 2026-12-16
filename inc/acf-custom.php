@@ -66,7 +66,7 @@ function gusli_custom_defaults(): array
 }
 
 /**
- * Блок «Кастом» главной v3 (v2-cards, «Сложнее пакета» перед формой заявки).
+ * Блок «Сложнее пакета» главной v3 (v2-cards перед формой заявки; в админке — «Пятая секция (Сложнее пакета)»).
  * Поля ACF: custom_v2 в acf-json/group_gusli_hero.json. Дефолты = текущие тексты сайта.
  */
 function gusli_custom_v2_defaults(): array

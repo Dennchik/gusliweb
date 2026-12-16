@@ -83,10 +83,6 @@
 	transition: transform 180ms var(--gw-ease-out, ease-out), box-shadow 180ms ease-out, background-color 180ms ease-out, border-color 180ms ease-out, color 180ms ease-out
 }
 
-.gw-v3 .button:hover, .gw-v3-btn:hover {
-	transform: translateY(-1px)
-}
-
 .gw-v3-btn {
 	display: inline-flex;
 	align-items: center;
@@ -304,12 +300,6 @@
 .gw-v3 .gw-v3-accent .tier__who {
 	color: #c3cbd6;
 	font-size: 1.5rem
-}
-
-.gw-v3 .gw-v3-accent .tier__flag {
-	font-size: 1.15rem;
-	border-radius: 999px;
-	padding: 4px 10px
 }
 
 .gw-v3 .gw-v3-accent .section-bundle__tier .button {
@@ -623,13 +613,6 @@
 	background: none !important
 }
 
-.gw-v3 .section-questions__fag {
-	background: var(--gw-surface) !important;
-	border: 1px solid var(--gw-line);
-	border-radius: var(--gw-r);
-	box-shadow: var(--gw-shadow)
-}
-
 .gw-v3 .faq .details {
 	border-bottom-color: var(--gw-line)
 }
@@ -650,16 +633,6 @@
 
 .gw-v3 .faq .details.is-active summary {
 	color: var(--gw-violet)
-}
-
-.gw-v3 .section-questions__text {
-	background: var(--gw-bg-soft) !important;
-	border: 0 !important;
-	border-radius: var(--gw-r-sm);
-	margin: 0 1.6rem;
-	color: var(--gw-ink-2);
-	font-size: 1.5rem;
-	line-height: 1.55
 }
 
 .gw-v3 .faq .details.gw-v3-faq-more {

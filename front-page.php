@@ -14,7 +14,7 @@
 	<?php get_template_part('template-parts/front-page/v3-cases'); // один блок кейсов ?>
 	<?php get_template_part('template-parts/front-page/process'); ?>
 	<?php get_template_part('template-parts/front-page/faq-section'); ?>
-	<?php get_template_part('template-parts/front-page/v2-cards', null, gusli_custom_v2_args()); // Кастом: поля ACF custom_v2, иначе дефолты ?>
+	<?php get_template_part('template-parts/front-page/v2-cards', null, gusli_custom_v2_args()); // «Сложнее пакета»: поля ACF custom_v2, иначе дефолты ?>
 	<?php get_template_part('template-parts/front-page/brief'); ?>
 	<?php get_template_part('template-parts/front-page/v2-chat-placeholder'); ?>
 <?php else : ?>
@@ -26,7 +26,6 @@
 	<?php get_template_part('template-parts/front-page/cases'); ?>
 	<?php get_template_part('template-parts/front-page/process'); ?>
 	<?php get_template_part('template-parts/front-page/faq-section'); ?>
-	<?php get_template_part('template-parts/front-page/tasks'); ?>
 	<?php get_template_part('template-parts/front-page/compare'); ?>
 	<?php get_template_part('template-parts/front-page/brief'); ?>
 <?php endif; ?>
