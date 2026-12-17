@@ -6,7 +6,16 @@
             "key": "field_gusli_accordion_hero",
             "label": "Первая секция (Hero)",
             "name": "",
+            "aria-label": "",
             "type": "accordion",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": false,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
             "open": 0,
             "multi_expand": 1,
             "endpoint": 0
@@ -15,76 +24,179 @@
             "key": "field_gusli_hero",
             "label": "Поля секции (Hero)",
             "name": "hero",
+            "aria-label": "",
             "type": "group",
+            "instructions": "",
+            "required": false,
+            "conditional_logic": false,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
             "layout": "block",
             "sub_fields": [
                 {
                     "key": "field_gusli_hero_title",
                     "label": "Заголовок",
                     "name": "title",
+                    "aria-label": "",
                     "type": "text",
+                    "instructions": "Первая строка заголовка.",
+                    "required": false,
+                    "conditional_logic": false,
+                    "wrapper": {
+                        "width": "",
+                        "class": "",
+                        "id": ""
+                    },
                     "placeholder": "Сайт + контент, который приводит",
-                    "instructions": "Первая строка заголовка."
+                    "default_value": "",
+                    "maxlength": "",
+                    "prepend": "",
+                    "append": ""
                 },
                 {
                     "key": "field_gusli_hero_title_accent",
                     "label": "Выделенное слово в заголовке",
                     "name": "title_accent",
+                    "aria-label": "",
                     "type": "text",
+                    "instructions": "Вторая строка заголовка, выводится акцентным цветом.",
+                    "required": false,
+                    "conditional_logic": false,
+                    "wrapper": {
+                        "width": "",
+                        "class": "",
+                        "id": ""
+                    },
                     "placeholder": "клиентов",
-                    "instructions": "Вторая строка заголовка, выводится акцентным цветом."
+                    "default_value": "",
+                    "maxlength": "",
+                    "prepend": "",
+                    "append": ""
                 },
                 {
                     "key": "field_gusli_hero_description",
                     "label": "Описание",
                     "name": "description",
+                    "aria-label": "",
                     "type": "textarea",
+                    "instructions": "Каждый абзац с новой строки. Неразрывный пробел: &amp;nbsp;",
+                    "required": false,
+                    "conditional_logic": false,
+                    "wrapper": {
+                        "width": "",
+                        "class": "",
+                        "id": ""
+                    },
                     "rows": 6,
                     "new_lines": "",
-                    "instructions": "Каждый абзац с новой строки. Неразрывный пробел: &amp;nbsp;",
-                    "placeholder": "Если оставить пустым, выводится текст по умолчанию."
+                    "placeholder": "Если оставить пустым, выводится текст по умолчанию.",
+                    "default_value": "",
+                    "maxlength": ""
                 },
                 {
                     "key": "field_gusli_hero_button_primary",
                     "label": "Основная кнопка (открывает подбор решения)",
                     "name": "button_primary",
+                    "aria-label": "",
                     "type": "text",
-                    "placeholder": "Подобрать решение за 2 минуты"
+                    "instructions": "",
+                    "required": false,
+                    "conditional_logic": false,
+                    "wrapper": {
+                        "width": "",
+                        "class": "",
+                        "id": ""
+                    },
+                    "placeholder": "Подобрать решение за 2 минуты",
+                    "default_value": "",
+                    "maxlength": "",
+                    "prepend": "",
+                    "append": ""
                 },
                 {
                     "key": "field_gusli_hero_button_text",
                     "label": "Вторая кнопка: текст",
                     "name": "button_text",
+                    "aria-label": "",
                     "type": "text",
-                    "placeholder": "Смотреть кейсы",
+                    "instructions": "",
+                    "required": false,
+                    "conditional_logic": false,
                     "wrapper": {
-                        "width": "50"
-                    }
+                        "width": "50",
+                        "class": "",
+                        "id": ""
+                    },
+                    "placeholder": "Смотреть кейсы",
+                    "default_value": "",
+                    "maxlength": "",
+                    "prepend": "",
+                    "append": ""
                 },
                 {
                     "key": "field_gusli_hero_button_link",
                     "label": "Вторая кнопка: ссылка",
                     "name": "button_link",
+                    "aria-label": "",
                     "type": "text",
-                    "placeholder": "#cases",
                     "instructions": "Якорь (#cases) или полный адрес.",
+                    "required": false,
+                    "conditional_logic": false,
                     "wrapper": {
-                        "width": "50"
-                    }
+                        "width": "50",
+                        "class": "",
+                        "id": ""
+                    },
+                    "placeholder": "#cases",
+                    "default_value": "",
+                    "maxlength": "",
+                    "prepend": "",
+                    "append": ""
                 },
                 {
                     "key": "field_gusli_hero_badges",
                     "label": "Плашки под кнопками",
                     "name": "badges",
+                    "aria-label": "",
                     "type": "repeater",
+                    "instructions": "",
+                    "required": false,
+                    "conditional_logic": false,
+                    "wrapper": {
+                        "width": "",
+                        "class": "",
+                        "id": ""
+                    },
                     "layout": "table",
                     "button_label": "Добавить плашку",
+                    "min": 0,
+                    "max": 0,
+                    "rows_per_page": 20,
+                    "collapsed": "",
                     "sub_fields": [
                         {
                             "key": "field_gusli_hero_badge_text",
                             "label": "Текст",
                             "name": "text",
-                            "type": "text"
+                            "aria-label": "",
+                            "type": "text",
+                            "instructions": "",
+                            "required": false,
+                            "conditional_logic": false,
+                            "wrapper": {
+                                "width": "",
+                                "class": "",
+                                "id": ""
+                            },
+                            "default_value": "",
+                            "maxlength": "",
+                            "placeholder": "",
+                            "prepend": "",
+                            "append": "",
+                            "parent_repeater": "field_gusli_hero_badges"
                         }
                     ]
                 },
@@ -92,44 +204,109 @@
                     "key": "field_gusli_hero_note",
                     "label": "Заметка под плашками",
                     "name": "note",
+                    "aria-label": "",
                     "type": "text",
-                    "placeholder": "Свободны 2 слота на разработку · отвечаем в течение рабочего дня"
+                    "instructions": "",
+                    "required": false,
+                    "conditional_logic": false,
+                    "wrapper": {
+                        "width": "",
+                        "class": "",
+                        "id": ""
+                    },
+                    "placeholder": "Свободны 2 слота на разработку · отвечаем в течение рабочего дня",
+                    "default_value": "",
+                    "maxlength": "",
+                    "prepend": "",
+                    "append": ""
                 },
                 {
                     "key": "field_gusli_hero_image",
                     "label": "Картинка справа",
                     "name": "image",
+                    "aria-label": "",
                     "type": "image",
+                    "instructions": "Если не выбрана, показывается макет из темы.",
+                    "required": false,
+                    "conditional_logic": false,
+                    "wrapper": {
+                        "width": "",
+                        "class": "",
+                        "id": ""
+                    },
                     "return_format": "id",
                     "preview_size": "medium",
                     "library": "all",
-                    "instructions": "Если не выбрана, показывается макет из темы."
+                    "min_width": 0,
+                    "min_height": 0,
+                    "min_size": 0,
+                    "max_width": 0,
+                    "max_height": 0,
+                    "max_size": 0,
+                    "mime_types": ""
                 },
                 {
                     "key": "field_gusli_hero_stats",
                     "label": "Полоса с цифрами",
                     "name": "stats",
+                    "aria-label": "",
                     "type": "repeater",
+                    "instructions": "",
+                    "required": false,
+                    "conditional_logic": false,
+                    "wrapper": {
+                        "width": "",
+                        "class": "",
+                        "id": ""
+                    },
                     "layout": "table",
                     "button_label": "Добавить цифру",
+                    "min": 0,
+                    "max": 0,
+                    "rows_per_page": 20,
+                    "collapsed": "",
                     "sub_fields": [
                         {
                             "key": "field_gusli_hero_stat_value",
                             "label": "Цифра",
                             "name": "value",
+                            "aria-label": "",
                             "type": "text",
+                            "instructions": "",
+                            "required": false,
+                            "conditional_logic": false,
                             "wrapper": {
-                                "width": "30"
-                            }
+                                "width": "30",
+                                "class": "",
+                                "id": ""
+                            },
+                            "default_value": "",
+                            "maxlength": "",
+                            "placeholder": "",
+                            "prepend": "",
+                            "append": "",
+                            "parent_repeater": "field_gusli_hero_stats"
                         },
                         {
                             "key": "field_gusli_hero_stat_label",
                             "label": "Подпись",
                             "name": "label",
+                            "aria-label": "",
                             "type": "text",
+                            "instructions": "",
+                            "required": false,
+                            "conditional_logic": false,
                             "wrapper": {
-                                "width": "70"
-                            }
+                                "width": "70",
+                                "class": "",
+                                "id": ""
+                            },
+                            "default_value": "",
+                            "maxlength": "",
+                            "placeholder": "",
+                            "prepend": "",
+                            "append": "",
+                            "parent_repeater": "field_gusli_hero_stats"
                         }
                     ]
                 }
@@ -139,7 +316,16 @@
             "key": "field_gusli_accordion_reasons",
             "label": "Вторая секция (Причины)",
             "name": "",
+            "aria-label": "",
             "type": "accordion",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": false,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
             "open": 0,
             "multi_expand": 1,
             "endpoint": 0
@@ -148,54 +334,140 @@
             "key": "field_gusli_reasons",
             "label": "Поля секции (Причины)",
             "name": "reasons",
+            "aria-label": "",
             "type": "group",
+            "instructions": "",
+            "required": false,
+            "conditional_logic": false,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
             "layout": "block",
             "sub_fields": [
                 {
                     "key": "field_gusli_reasons_eyebrow",
                     "label": "Надпись над заголовком",
                     "name": "eyebrow",
+                    "aria-label": "",
                     "type": "text",
-                    "placeholder": "С чем приходят"
+                    "instructions": "",
+                    "required": false,
+                    "conditional_logic": false,
+                    "wrapper": {
+                        "width": "",
+                        "class": "",
+                        "id": ""
+                    },
+                    "placeholder": "С чем приходят",
+                    "default_value": "",
+                    "maxlength": "",
+                    "prepend": "",
+                    "append": ""
                 },
                 {
                     "key": "field_gusli_reasons_title",
                     "label": "Заголовок",
                     "name": "title",
+                    "aria-label": "",
                     "type": "text",
-                    "placeholder": "Три причины, по которым сайт не работает"
+                    "instructions": "",
+                    "required": false,
+                    "conditional_logic": false,
+                    "wrapper": {
+                        "width": "",
+                        "class": "",
+                        "id": ""
+                    },
+                    "placeholder": "Три причины, по которым сайт не работает",
+                    "default_value": "",
+                    "maxlength": "",
+                    "prepend": "",
+                    "append": ""
                 },
                 {
                     "key": "field_gusli_reasons_lead",
                     "label": "Подзаголовок",
                     "name": "lead",
+                    "aria-label": "",
                     "type": "textarea",
+                    "instructions": "",
+                    "required": false,
+                    "conditional_logic": false,
+                    "wrapper": {
+                        "width": "",
+                        "class": "",
+                        "id": ""
+                    },
                     "rows": 3,
                     "new_lines": "",
-                    "placeholder": "Если оставить пустым, выводится текст по умолчанию."
+                    "placeholder": "Если оставить пустым, выводится текст по умолчанию.",
+                    "default_value": "",
+                    "maxlength": ""
                 },
                 {
                     "key": "field_gusli_reasons_items",
                     "label": "Причины",
                     "name": "items",
+                    "aria-label": "",
                     "type": "repeater",
                     "instructions": "Если не добавить ни одной причины, выводятся три причины по умолчанию. Подпись «ПРИЧИНА 01» ставится автоматически.",
+                    "required": false,
+                    "conditional_logic": false,
+                    "wrapper": {
+                        "width": "",
+                        "class": "",
+                        "id": ""
+                    },
                     "layout": "block",
                     "button_label": "Добавить причину",
+                    "min": 0,
+                    "max": 0,
+                    "rows_per_page": 20,
+                    "collapsed": "",
                     "sub_fields": [
                         {
                             "key": "field_gusli_reason_title",
                             "label": "Название",
                             "name": "title",
-                            "type": "text"
+                            "aria-label": "",
+                            "type": "text",
+                            "instructions": "",
+                            "required": false,
+                            "conditional_logic": false,
+                            "wrapper": {
+                                "width": "",
+                                "class": "",
+                                "id": ""
+                            },
+                            "default_value": "",
+                            "maxlength": "",
+                            "placeholder": "",
+                            "prepend": "",
+                            "append": "",
+                            "parent_repeater": "field_gusli_reasons_items"
                         },
                         {
                             "key": "field_gusli_reason_text",
                             "label": "Описание",
                             "name": "text",
+                            "aria-label": "",
                             "type": "textarea",
+                            "instructions": "",
+                            "required": false,
+                            "conditional_logic": false,
+                            "wrapper": {
+                                "width": "",
+                                "class": "",
+                                "id": ""
+                            },
                             "rows": 3,
-                            "new_lines": ""
+                            "new_lines": "",
+                            "default_value": "",
+                            "maxlength": "",
+                            "placeholder": "",
+                            "parent_repeater": "field_gusli_reasons_items"
                         }
                     ]
                 }
@@ -205,7 +477,16 @@
             "key": "field_gusli_accordion_bundle",
             "label": "Четвёртая секция (Пакеты)",
             "name": "",
+            "aria-label": "",
             "type": "accordion",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": false,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
             "open": 0,
             "multi_expand": 1,
             "endpoint": 0
@@ -214,181 +495,438 @@
             "key": "field_gusli_bundle",
             "label": "Поля секции (Пакеты)",
             "name": "bundle_v2",
+            "aria-label": "",
             "type": "group",
+            "instructions": "",
+            "required": false,
+            "conditional_logic": false,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
             "layout": "block",
             "sub_fields": [
                 {
                     "key": "field_gusli_bundle_eyebrow",
                     "label": "Надпись над заголовком",
                     "name": "eyebrow",
+                    "aria-label": "",
                     "type": "text",
-                    "placeholder": "Пакеты ·",
+                    "instructions": "",
+                    "required": false,
+                    "conditional_logic": false,
                     "wrapper": {
-                        "width": "50"
-                    }
+                        "width": "50",
+                        "class": "",
+                        "id": ""
+                    },
+                    "placeholder": "Пакеты ·",
+                    "default_value": "",
+                    "maxlength": "",
+                    "prepend": "",
+                    "append": ""
                 },
                 {
                     "key": "field_gusli_bundle_eyebrow_bold",
                     "label": "Надпись: жирная часть",
                     "name": "eyebrow_bold",
+                    "aria-label": "",
                     "type": "text",
-                    "placeholder": "фиксированная цена",
+                    "instructions": "",
+                    "required": false,
+                    "conditional_logic": false,
                     "wrapper": {
-                        "width": "50"
-                    }
+                        "width": "50",
+                        "class": "",
+                        "id": ""
+                    },
+                    "placeholder": "фиксированная цена",
+                    "default_value": "",
+                    "maxlength": "",
+                    "prepend": "",
+                    "append": ""
                 },
                 {
                     "key": "field_gusli_bundle_title",
                     "label": "Заголовок",
                     "name": "title",
+                    "aria-label": "",
                     "type": "text",
-                    "placeholder": "Три пакета для малого бизнеса"
+                    "instructions": "",
+                    "required": false,
+                    "conditional_logic": false,
+                    "wrapper": {
+                        "width": "",
+                        "class": "",
+                        "id": ""
+                    },
+                    "placeholder": "Три пакета для малого бизнеса",
+                    "default_value": "",
+                    "maxlength": "",
+                    "prepend": "",
+                    "append": ""
                 },
                 {
                     "key": "field_gusli_bundle_lead",
                     "label": "Описание",
                     "name": "lead",
+                    "aria-label": "",
                     "type": "textarea",
+                    "instructions": "",
+                    "required": false,
+                    "conditional_logic": false,
+                    "wrapper": {
+                        "width": "",
+                        "class": "",
+                        "id": ""
+                    },
                     "rows": 3,
                     "new_lines": "",
-                    "placeholder": "Если оставить пустым, выводится текст по умолчанию."
+                    "placeholder": "Если оставить пустым, выводится текст по умолчанию.",
+                    "default_value": "",
+                    "maxlength": ""
                 },
                 {
                     "key": "field_gusli_bundle_hot_flag",
                     "label": "Флажок у выделенного пакета",
                     "name": "hot_flag",
+                    "aria-label": "",
                     "type": "text",
-                    "placeholder": "ЧАЩЕ ВСЕГО БЕРУТ"
+                    "instructions": "",
+                    "required": false,
+                    "conditional_logic": false,
+                    "wrapper": {
+                        "width": "",
+                        "class": "",
+                        "id": ""
+                    },
+                    "placeholder": "ЧАЩЕ ВСЕГО БЕРУТ",
+                    "default_value": "",
+                    "maxlength": "",
+                    "prepend": "",
+                    "append": ""
                 },
                 {
                     "key": "field_gusli_bundle_tiers",
                     "label": "Пакеты",
                     "name": "tiers",
+                    "aria-label": "",
                     "type": "repeater",
+                    "instructions": "Если не добавить ни одного пакета, выводятся три пакета по умолчанию. Сумма в калькуляторе считается по цифрам в поле «Цена». Квиз подсвечивает пакеты по полю «Имя для квиза».",
+                    "required": false,
+                    "conditional_logic": false,
+                    "wrapper": {
+                        "width": "",
+                        "class": "",
+                        "id": ""
+                    },
                     "layout": "block",
                     "button_label": "Добавить пакет",
-                    "instructions": "Если не добавить ни одного пакета, выводятся три пакета по умолчанию. Сумма в калькуляторе считается по цифрам в поле «Цена». Квиз подсвечивает пакеты по полю «Имя для квиза».",
+                    "min": 0,
+                    "max": 0,
+                    "rows_per_page": 20,
+                    "collapsed": "",
                     "sub_fields": [
                         {
                             "key": "field_gusli_bundle_tier_name",
                             "label": "Название",
                             "name": "name",
+                            "aria-label": "",
                             "type": "text",
+                            "instructions": "",
+                            "required": false,
+                            "conditional_logic": false,
                             "wrapper": {
-                                "width": "40"
-                            }
+                                "width": "40",
+                                "class": "",
+                                "id": ""
+                            },
+                            "default_value": "",
+                            "maxlength": "",
+                            "placeholder": "",
+                            "prepend": "",
+                            "append": "",
+                            "parent_repeater": "field_gusli_bundle_tiers"
                         },
                         {
                             "key": "field_gusli_bundle_tier_hot",
                             "label": "Выделить («Чаще всего берут»)",
                             "name": "hot",
+                            "aria-label": "",
                             "type": "true_false",
-                            "ui": 1,
+                            "instructions": "",
+                            "required": false,
+                            "conditional_logic": false,
                             "wrapper": {
-                                "width": "60"
-                            }
+                                "width": "60",
+                                "class": "",
+                                "id": ""
+                            },
+                            "ui": 1,
+                            "default_value": 0,
+                            "message": "",
+                            "ui_on_text": "",
+                            "ui_off_text": "",
+                            "parent_repeater": "field_gusli_bundle_tiers"
                         },
                         {
                             "key": "field_gusli_bundle_tier_who",
                             "label": "Для кого",
                             "name": "who",
-                            "type": "text"
+                            "aria-label": "",
+                            "type": "text",
+                            "instructions": "",
+                            "required": false,
+                            "conditional_logic": false,
+                            "wrapper": {
+                                "width": "",
+                                "class": "",
+                                "id": ""
+                            },
+                            "default_value": "",
+                            "maxlength": "",
+                            "placeholder": "",
+                            "prepend": "",
+                            "append": "",
+                            "parent_repeater": "field_gusli_bundle_tiers"
                         },
                         {
                             "key": "field_gusli_bundle_tier_price",
                             "label": "Цена",
                             "name": "price",
+                            "aria-label": "",
                             "type": "text",
-                            "placeholder": "59 000 ₽",
+                            "instructions": "",
+                            "required": false,
+                            "conditional_logic": false,
                             "wrapper": {
-                                "width": "40"
-                            }
+                                "width": "40",
+                                "class": "",
+                                "id": ""
+                            },
+                            "placeholder": "59 000 ₽",
+                            "default_value": "",
+                            "maxlength": "",
+                            "prepend": "",
+                            "append": "",
+                            "parent_repeater": "field_gusli_bundle_tiers"
                         },
                         {
                             "key": "field_gusli_bundle_tier_note",
                             "label": "Пояснение к цене",
                             "name": "note",
+                            "aria-label": "",
                             "type": "text",
-                            "placeholder": "фикс, предоплата 50%",
+                            "instructions": "",
+                            "required": false,
+                            "conditional_logic": false,
                             "wrapper": {
-                                "width": "60"
-                            }
+                                "width": "60",
+                                "class": "",
+                                "id": ""
+                            },
+                            "placeholder": "фикс, предоплата 50%",
+                            "default_value": "",
+                            "maxlength": "",
+                            "prepend": "",
+                            "append": "",
+                            "parent_repeater": "field_gusli_bundle_tiers"
                         },
                         {
                             "key": "field_gusli_bundle_tier_meta",
                             "label": "Сроки и правки",
                             "name": "meta",
+                            "aria-label": "",
                             "type": "text",
-                            "placeholder": "срок 7–10 дней правок 2 круга"
+                            "instructions": "",
+                            "required": false,
+                            "conditional_logic": false,
+                            "wrapper": {
+                                "width": "",
+                                "class": "",
+                                "id": ""
+                            },
+                            "placeholder": "срок 7–10 дней правок 2 круга",
+                            "default_value": "",
+                            "maxlength": "",
+                            "prepend": "",
+                            "append": "",
+                            "parent_repeater": "field_gusli_bundle_tiers"
                         },
                         {
                             "key": "field_gusli_bundle_tier_features",
                             "label": "Что входит",
                             "name": "features",
+                            "aria-label": "",
                             "type": "repeater",
+                            "instructions": "",
+                            "required": false,
+                            "conditional_logic": false,
+                            "wrapper": {
+                                "width": "",
+                                "class": "",
+                                "id": ""
+                            },
                             "layout": "table",
                             "button_label": "Добавить пункт",
+                            "min": 0,
+                            "max": 0,
+                            "rows_per_page": 20,
+                            "collapsed": "",
                             "sub_fields": [
                                 {
                                     "key": "field_gusli_bundle_feature_text",
                                     "label": "Пункт",
                                     "name": "text",
+                                    "aria-label": "",
                                     "type": "text",
+                                    "instructions": "",
+                                    "required": false,
+                                    "conditional_logic": false,
                                     "wrapper": {
-                                        "width": "75"
-                                    }
+                                        "width": "75",
+                                        "class": "",
+                                        "id": ""
+                                    },
+                                    "default_value": "",
+                                    "maxlength": "",
+                                    "placeholder": "",
+                                    "prepend": "",
+                                    "append": "",
+                                    "parent_repeater": "field_gusli_bundle_tier_features"
                                 },
                                 {
                                     "key": "field_gusli_bundle_feature_excluded",
                                     "label": "Не входит",
                                     "name": "excluded",
+                                    "aria-label": "",
                                     "type": "true_false",
-                                    "ui": 1,
+                                    "instructions": "",
+                                    "required": false,
+                                    "conditional_logic": false,
                                     "wrapper": {
-                                        "width": "25"
-                                    }
+                                        "width": "25",
+                                        "class": "",
+                                        "id": ""
+                                    },
+                                    "ui": 1,
+                                    "default_value": 0,
+                                    "message": "",
+                                    "ui_on_text": "",
+                                    "ui_off_text": "",
+                                    "parent_repeater": "field_gusli_bundle_tier_features"
                                 }
-                            ]
+                            ],
+                            "parent_repeater": "field_gusli_bundle_tiers"
                         },
                         {
                             "key": "field_gusli_bundle_tier_pick",
                             "label": "Имя для квиза",
                             "name": "pick",
+                            "aria-label": "",
                             "type": "text",
-                            "instructions": "По этому имени квиз подсвечивает пакет («Лендинг», «Сайт», «Заявки в мессенджер»). Если пусто, используется название пакета."
+                            "instructions": "По этому имени квиз подсвечивает пакет («Лендинг», «Сайт», «Заявки в мессенджер»). Если пусто, используется название пакета.",
+                            "required": false,
+                            "conditional_logic": false,
+                            "wrapper": {
+                                "width": "",
+                                "class": "",
+                                "id": ""
+                            },
+                            "default_value": "",
+                            "maxlength": "",
+                            "placeholder": "",
+                            "prepend": "",
+                            "append": "",
+                            "parent_repeater": "field_gusli_bundle_tiers"
                         },
                         {
                             "key": "field_gusli_bundle_tier_levels",
                             "label": "Уровни пакета",
                             "name": "levels",
+                            "aria-label": "",
                             "type": "repeater",
+                            "instructions": "Например, два уровня пакета «Заявки в мессенджер»: бот и ИИ-консультант. Если уровни добавлены, вместо кнопки «Выбрать» выводятся уровни и кнопка «Попробовать».",
+                            "required": false,
+                            "conditional_logic": false,
+                            "wrapper": {
+                                "width": "",
+                                "class": "",
+                                "id": ""
+                            },
                             "layout": "block",
                             "button_label": "Добавить уровень",
-                            "instructions": "Например, два уровня пакета «Заявки в мессенджер»: бот и ИИ-консультант. Если уровни добавлены, вместо кнопки «Выбрать» выводятся уровни и кнопка «Попробовать».",
+                            "min": 0,
+                            "max": 0,
+                            "rows_per_page": 20,
+                            "collapsed": "",
                             "sub_fields": [
                                 {
                                     "key": "field_gusli_bundle_level_name",
                                     "label": "Название уровня",
                                     "name": "name",
-                                    "type": "text"
+                                    "aria-label": "",
+                                    "type": "text",
+                                    "instructions": "",
+                                    "required": false,
+                                    "conditional_logic": false,
+                                    "wrapper": {
+                                        "width": "",
+                                        "class": "",
+                                        "id": ""
+                                    },
+                                    "default_value": "",
+                                    "maxlength": "",
+                                    "placeholder": "",
+                                    "prepend": "",
+                                    "append": "",
+                                    "parent_repeater": "field_gusli_bundle_tier_levels"
                                 },
                                 {
                                     "key": "field_gusli_bundle_level_text",
                                     "label": "Описание уровня",
                                     "name": "text",
+                                    "aria-label": "",
                                     "type": "textarea",
+                                    "instructions": "",
+                                    "required": false,
+                                    "conditional_logic": false,
+                                    "wrapper": {
+                                        "width": "",
+                                        "class": "",
+                                        "id": ""
+                                    },
                                     "rows": 3,
-                                    "new_lines": ""
+                                    "new_lines": "",
+                                    "default_value": "",
+                                    "maxlength": "",
+                                    "placeholder": "",
+                                    "parent_repeater": "field_gusli_bundle_tier_levels"
                                 }
-                            ]
+                            ],
+                            "parent_repeater": "field_gusli_bundle_tiers"
                         },
                         {
                             "key": "field_gusli_bundle_tier_try",
                             "label": "Кнопка «Попробовать»",
                             "name": "try",
+                            "aria-label": "",
                             "type": "text",
+                            "instructions": "Текст кнопки у пакета с уровнями. Если пусто, кнопка не выводится.",
+                            "required": false,
+                            "conditional_logic": false,
+                            "wrapper": {
+                                "width": "",
+                                "class": "",
+                                "id": ""
+                            },
                             "placeholder": "Попробуйте на нашем сайте",
-                            "instructions": "Текст кнопки у пакета с уровнями. Если пусто, кнопка не выводится."
+                            "default_value": "",
+                            "maxlength": "",
+                            "prepend": "",
+                            "append": "",
+                            "parent_repeater": "field_gusli_bundle_tiers"
                         }
                     ]
                 },
@@ -396,75 +934,167 @@
                     "key": "field_gusli_bundle_addons_title",
                     "label": "Дополнения: заголовок",
                     "name": "addons_title",
+                    "aria-label": "",
                     "type": "text",
-                    "placeholder": "Достроить пакет"
+                    "instructions": "",
+                    "required": false,
+                    "conditional_logic": false,
+                    "wrapper": {
+                        "width": "",
+                        "class": "",
+                        "id": ""
+                    },
+                    "placeholder": "Достроить пакет",
+                    "default_value": "",
+                    "maxlength": "",
+                    "prepend": "",
+                    "append": ""
                 },
                 {
                     "key": "field_gusli_bundle_addons_lead",
                     "label": "Дополнения: описание",
                     "name": "addons_lead",
+                    "aria-label": "",
                     "type": "textarea",
+                    "instructions": "",
+                    "required": false,
+                    "conditional_logic": false,
+                    "wrapper": {
+                        "width": "",
+                        "class": "",
+                        "id": ""
+                    },
                     "rows": 2,
                     "new_lines": "",
-                    "placeholder": "Отметьте, что нужно дополнительно — увидите итоговую вилку до разговора."
+                    "placeholder": "Отметьте, что нужно дополнительно — увидите итоговую вилку до разговора.",
+                    "default_value": "",
+                    "maxlength": ""
                 },
                 {
                     "key": "field_gusli_bundle_base_label",
                     "label": "Подпись «БАЗА:»",
                     "name": "base_label",
+                    "aria-label": "",
                     "type": "text",
-                    "placeholder": "БАЗА:",
+                    "instructions": "",
+                    "required": false,
+                    "conditional_logic": false,
                     "wrapper": {
-                        "width": "50"
-                    }
+                        "width": "50",
+                        "class": "",
+                        "id": ""
+                    },
+                    "placeholder": "БАЗА:",
+                    "default_value": "",
+                    "maxlength": "",
+                    "prepend": "",
+                    "append": ""
                 },
                 {
                     "key": "field_gusli_bundle_sum_label",
                     "label": "Подпись суммы",
                     "name": "sum_label",
+                    "aria-label": "",
                     "type": "text",
-                    "placeholder": "Ориентировочная стоимость сборки",
+                    "instructions": "",
+                    "required": false,
+                    "conditional_logic": false,
                     "wrapper": {
-                        "width": "50"
-                    }
+                        "width": "50",
+                        "class": "",
+                        "id": ""
+                    },
+                    "placeholder": "Ориентировочная стоимость сборки",
+                    "default_value": "",
+                    "maxlength": "",
+                    "prepend": "",
+                    "append": ""
                 },
                 {
                     "key": "field_gusli_bundle_addons",
                     "label": "Дополнения",
                     "name": "addons",
+                    "aria-label": "",
                     "type": "repeater",
+                    "instructions": "Если пусто, выводятся шесть дополнений по умолчанию.",
+                    "required": false,
+                    "conditional_logic": false,
+                    "wrapper": {
+                        "width": "",
+                        "class": "",
+                        "id": ""
+                    },
                     "layout": "table",
                     "button_label": "Добавить дополнение",
-                    "instructions": "Если пусто, выводятся шесть дополнений по умолчанию.",
+                    "min": 0,
+                    "max": 0,
+                    "rows_per_page": 20,
+                    "collapsed": "",
                     "sub_fields": [
                         {
                             "key": "field_gusli_bundle_addon_name",
                             "label": "Название",
                             "name": "name",
+                            "aria-label": "",
                             "type": "text",
+                            "instructions": "",
+                            "required": false,
+                            "conditional_logic": false,
                             "wrapper": {
-                                "width": "35"
-                            }
+                                "width": "35",
+                                "class": "",
+                                "id": ""
+                            },
+                            "default_value": "",
+                            "maxlength": "",
+                            "placeholder": "",
+                            "prepend": "",
+                            "append": "",
+                            "parent_repeater": "field_gusli_bundle_addons"
                         },
                         {
                             "key": "field_gusli_bundle_addon_hint",
                             "label": "Пояснение",
                             "name": "hint",
+                            "aria-label": "",
                             "type": "text",
+                            "instructions": "",
+                            "required": false,
+                            "conditional_logic": false,
                             "wrapper": {
-                                "width": "40"
-                            }
+                                "width": "40",
+                                "class": "",
+                                "id": ""
+                            },
+                            "default_value": "",
+                            "maxlength": "",
+                            "placeholder": "",
+                            "prepend": "",
+                            "append": "",
+                            "parent_repeater": "field_gusli_bundle_addons"
                         },
                         {
                             "key": "field_gusli_bundle_addon_price",
                             "label": "Цена, ₽",
                             "name": "price",
+                            "aria-label": "",
                             "type": "number",
+                            "instructions": "",
+                            "required": false,
+                            "conditional_logic": false,
+                            "wrapper": {
+                                "width": "25",
+                                "class": "",
+                                "id": ""
+                            },
                             "min": 0,
                             "step": 1,
-                            "wrapper": {
-                                "width": "25"
-                            }
+                            "default_value": "",
+                            "max": "",
+                            "placeholder": "",
+                            "prepend": "",
+                            "append": "",
+                            "parent_repeater": "field_gusli_bundle_addons"
                         }
                     ]
                 },
@@ -472,134 +1102,41 @@
                     "key": "field_gusli_bundle_disclaimer",
                     "label": "Примечание под калькулятором",
                     "name": "disclaimer",
+                    "aria-label": "",
                     "type": "textarea",
+                    "instructions": "",
+                    "required": false,
+                    "conditional_logic": false,
+                    "wrapper": {
+                        "width": "",
+                        "class": "",
+                        "id": ""
+                    },
                     "rows": 3,
                     "new_lines": "",
-                    "placeholder": "Если оставить пустым, примечание не выводится."
+                    "placeholder": "Если оставить пустым, примечание не выводится.",
+                    "default_value": "",
+                    "maxlength": ""
                 },
                 {
                     "key": "field_gusli_bundle_hide_disclaimer",
                     "label": "Скрыть примечание",
                     "name": "hide_disclaimer",
+                    "aria-label": "",
                     "type": "true_false",
+                    "instructions": "Включите, чтобы скрыть примечание под калькулятором, даже если оно заполнено.",
+                    "required": false,
+                    "conditional_logic": false,
+                    "wrapper": {
+                        "width": "",
+                        "class": "",
+                        "id": ""
+                    },
                     "ui": 1,
-                    "instructions": "Включите, чтобы скрыть примечание под калькулятором, даже если оно заполнено."
-                }
-            ]
-        },
-        {
-            "key": "field_gusli_accordion_custom_v2",
-            "label": "Пятая секция (Сложнее пакета)",
-            "name": "",
-            "type": "accordion",
-            "open": 0,
-            "multi_expand": 1,
-            "endpoint": 0
-        },
-        {
-            "key": "field_gusli_custom_v2",
-            "label": "Поля секции (Сложнее пакета)",
-            "name": "custom_v2",
-            "type": "group",
-            "layout": "block",
-            "instructions": "Блок «Сложнее пакета» на главной v3 (карточки перед формой заявки). Если поля пустые, показываются значения по умолчанию.",
-            "sub_fields": [
-                {
-                    "key": "field_gusli_custom_v2_eyebrow",
-                    "label": "Надпись над заголовком",
-                    "name": "eyebrow",
-                    "type": "text",
-                    "placeholder": "Сложнее пакета"
-                },
-                {
-                    "key": "field_gusli_custom_v2_title",
-                    "label": "Заголовок",
-                    "name": "title",
-                    "type": "text",
-                    "placeholder": "Каталог, магазин или своя логика"
-                },
-                {
-                    "key": "field_gusli_custom_v2_lead",
-                    "label": "Описание",
-                    "name": "lead",
-                    "type": "textarea",
-                    "rows": 2,
-                    "new_lines": "",
-                    "placeholder": "Необязательно. Если пусто, не выводится."
-                },
-                {
-                    "key": "field_gusli_custom_v2_items",
-                    "label": "Карточки",
-                    "name": "items",
-                    "type": "repeater",
-                    "layout": "block",
-                    "button_label": "Добавить карточку",
-                    "instructions": "Если пусто, выводятся две карточки по умолчанию (СЕРВИС и КАСТОМ).",
-                    "sub_fields": [
-                        {
-                            "key": "field_gusli_custom_v2_item_mono",
-                            "label": "Метка",
-                            "name": "mono",
-                            "type": "text",
-                            "placeholder": "СЕРВИС",
-                            "wrapper": {
-                                "width": "25"
-                            }
-                        },
-                        {
-                            "key": "field_gusli_custom_v2_item_title",
-                            "label": "Заголовок",
-                            "name": "title",
-                            "type": "text",
-                            "wrapper": {
-                                "width": "75"
-                            }
-                        },
-                        {
-                            "key": "field_gusli_custom_v2_item_text",
-                            "label": "Текст",
-                            "name": "text",
-                            "type": "textarea",
-                            "rows": 3,
-                            "new_lines": ""
-                        },
-                        {
-                            "key": "field_gusli_custom_v2_item_price",
-                            "label": "Цена",
-                            "name": "price",
-                            "type": "text",
-                            "placeholder": "290 000 ₽ фикс",
-                            "instructions": "Если пусто, не выводится."
-                        }
-                    ]
-                },
-                {
-                    "key": "field_gusli_custom_v2_cta_text",
-                    "label": "Кнопка: текст",
-                    "name": "cta_text",
-                    "type": "text",
-                    "placeholder": "Запросить диагностику",
-                    "wrapper": {
-                        "width": "50"
-                    }
-                },
-                {
-                    "key": "field_gusli_custom_v2_cta_link",
-                    "label": "Кнопка: ссылка",
-                    "name": "cta_link",
-                    "type": "text",
-                    "placeholder": "#brief",
-                    "instructions": "Якорь (#brief) или полный адрес.",
-                    "wrapper": {
-                        "width": "50"
-                    }
-                },
-                {
-                    "key": "field_gusli_custom_v2_note",
-                    "label": "Примечание под кнопкой",
-                    "name": "note",
-                    "type": "text",
-                    "placeholder": "Бесплатно и ни к чему не обязывает."
+                    "default_value": 0,
+                    "message": "",
+                    "ui_on_text": "",
+                    "ui_off_text": ""
                 }
             ]
         },
@@ -607,7 +1144,16 @@
             "key": "field_gusli_accordion_cases",
             "label": "Шестая секция (Кейсы)",
             "name": "",
+            "aria-label": "",
             "type": "accordion",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": false,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
             "open": 0,
             "multi_expand": 1,
             "endpoint": 0
@@ -616,143 +1162,337 @@
             "key": "field_gusli_cases",
             "label": "Поля секции (Кейсы)",
             "name": "cases",
+            "aria-label": "",
             "type": "group",
+            "instructions": "",
+            "required": false,
+            "conditional_logic": false,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
             "layout": "block",
             "sub_fields": [
                 {
                     "key": "field_gusli_cases_title",
                     "label": "Заголовок",
                     "name": "title",
+                    "aria-label": "",
                     "type": "text",
-                    "placeholder": "Примеры решений"
+                    "instructions": "",
+                    "required": false,
+                    "conditional_logic": false,
+                    "wrapper": {
+                        "width": "",
+                        "class": "",
+                        "id": ""
+                    },
+                    "placeholder": "Примеры решений",
+                    "default_value": "",
+                    "maxlength": "",
+                    "prepend": "",
+                    "append": ""
                 },
                 {
                     "key": "field_gusli_cases_link_text",
                     "label": "Ссылка справа: текст",
                     "name": "link_text",
+                    "aria-label": "",
                     "type": "text",
-                    "placeholder": "Смотреть все кейсы →",
+                    "instructions": "",
+                    "required": false,
+                    "conditional_logic": false,
                     "wrapper": {
-                        "width": "50"
-                    }
+                        "width": "50",
+                        "class": "",
+                        "id": ""
+                    },
+                    "placeholder": "Смотреть все кейсы →",
+                    "default_value": "",
+                    "maxlength": "",
+                    "prepend": "",
+                    "append": ""
                 },
                 {
                     "key": "field_gusli_cases_link_url",
                     "label": "Ссылка справа: адрес",
                     "name": "link_url",
+                    "aria-label": "",
                     "type": "text",
-                    "placeholder": "./cases",
+                    "instructions": "",
+                    "required": false,
+                    "conditional_logic": false,
                     "wrapper": {
-                        "width": "50"
-                    }
+                        "width": "50",
+                        "class": "",
+                        "id": ""
+                    },
+                    "placeholder": ".\/cases",
+                    "default_value": "",
+                    "maxlength": "",
+                    "prepend": "",
+                    "append": ""
                 },
                 {
                     "key": "field_gusli_cases_items",
                     "label": "Кейсы",
                     "name": "items",
+                    "aria-label": "",
                     "type": "repeater",
+                    "instructions": "Если не добавить ни одного кейса, выводятся пять кейсов по умолчанию. «Короткое название» идёт в полосу доверия под первой секцией. «Метка», «Задача» и «Сделали» — в блок кейсов на главной v3; кейс без заполненных «Задачи» и «Сделали» в этот блок не попадает.",
+                    "required": false,
+                    "conditional_logic": false,
+                    "wrapper": {
+                        "width": "",
+                        "class": "",
+                        "id": ""
+                    },
                     "layout": "block",
                     "button_label": "Добавить кейс",
-                    "instructions": "Если не добавить ни одного кейса, выводятся пять кейсов по умолчанию. «Короткое название» идёт в полосу доверия под первой секцией. «Метка», «Задача» и «Сделали» — в блок кейсов на главной v3; кейс без заполненных «Задачи» и «Сделали» в этот блок не попадает.",
+                    "min": 0,
+                    "max": 0,
+                    "rows_per_page": 20,
+                    "collapsed": "",
                     "sub_fields": [
                         {
                             "key": "field_gusli_cases_item_title",
                             "label": "Название",
                             "name": "title",
+                            "aria-label": "",
                             "type": "text",
+                            "instructions": "",
+                            "required": false,
+                            "conditional_logic": false,
                             "wrapper": {
-                                "width": "50"
-                            }
+                                "width": "50",
+                                "class": "",
+                                "id": ""
+                            },
+                            "default_value": "",
+                            "maxlength": "",
+                            "placeholder": "",
+                            "prepend": "",
+                            "append": "",
+                            "parent_repeater": "field_gusli_cases_items"
                         },
                         {
                             "key": "field_gusli_cases_item_link",
                             "label": "Ссылка на кейс",
                             "name": "link",
+                            "aria-label": "",
                             "type": "text",
-                            "placeholder": "https://",
+                            "instructions": "",
+                            "required": false,
+                            "conditional_logic": false,
                             "wrapper": {
-                                "width": "50"
-                            }
+                                "width": "50",
+                                "class": "",
+                                "id": ""
+                            },
+                            "placeholder": "https:\/\/",
+                            "default_value": "",
+                            "maxlength": "",
+                            "prepend": "",
+                            "append": "",
+                            "parent_repeater": "field_gusli_cases_items"
                         },
                         {
                             "key": "field_gusli_cases_item_image",
                             "label": "Картинка",
                             "name": "image",
+                            "aria-label": "",
                             "type": "image",
+                            "instructions": "",
+                            "required": false,
+                            "conditional_logic": false,
+                            "wrapper": {
+                                "width": "50",
+                                "class": "",
+                                "id": ""
+                            },
                             "return_format": "id",
                             "preview_size": "medium",
                             "library": "all",
-                            "wrapper": {
-                                "width": "50"
-                            }
+                            "min_width": 0,
+                            "min_height": 0,
+                            "min_size": 0,
+                            "max_width": 0,
+                            "max_height": 0,
+                            "max_size": 0,
+                            "mime_types": "",
+                            "parent_repeater": "field_gusli_cases_items"
                         },
                         {
                             "key": "field_gusli_cases_item_alt",
                             "label": "Описание картинки (alt)",
                             "name": "alt",
+                            "aria-label": "",
                             "type": "text",
+                            "instructions": "",
+                            "required": false,
+                            "conditional_logic": false,
                             "wrapper": {
-                                "width": "50"
-                            }
+                                "width": "50",
+                                "class": "",
+                                "id": ""
+                            },
+                            "default_value": "",
+                            "maxlength": "",
+                            "placeholder": "",
+                            "prepend": "",
+                            "append": "",
+                            "parent_repeater": "field_gusli_cases_items"
                         },
                         {
                             "key": "field_gusli_cases_item_tags",
                             "label": "Метки",
                             "name": "tags",
+                            "aria-label": "",
                             "type": "repeater",
+                            "instructions": "",
+                            "required": false,
+                            "conditional_logic": false,
+                            "wrapper": {
+                                "width": "",
+                                "class": "",
+                                "id": ""
+                            },
                             "layout": "table",
                             "button_label": "Добавить метку",
+                            "min": 0,
+                            "max": 0,
+                            "rows_per_page": 20,
+                            "collapsed": "",
                             "sub_fields": [
                                 {
                                     "key": "field_gusli_cases_tag_text",
                                     "label": "Текст",
                                     "name": "text",
+                                    "aria-label": "",
                                     "type": "text",
+                                    "instructions": "",
+                                    "required": false,
+                                    "conditional_logic": false,
                                     "wrapper": {
-                                        "width": "75"
-                                    }
+                                        "width": "75",
+                                        "class": "",
+                                        "id": ""
+                                    },
+                                    "default_value": "",
+                                    "maxlength": "",
+                                    "placeholder": "",
+                                    "prepend": "",
+                                    "append": "",
+                                    "parent_repeater": "field_gusli_cases_item_tags"
                                 },
                                 {
                                     "key": "field_gusli_cases_tag_accent",
                                     "label": "Акцентная",
                                     "name": "accent",
+                                    "aria-label": "",
                                     "type": "true_false",
-                                    "ui": 1,
+                                    "instructions": "",
+                                    "required": false,
+                                    "conditional_logic": false,
                                     "wrapper": {
-                                        "width": "25"
-                                    }
+                                        "width": "25",
+                                        "class": "",
+                                        "id": ""
+                                    },
+                                    "ui": 1,
+                                    "default_value": 0,
+                                    "message": "",
+                                    "ui_on_text": "",
+                                    "ui_off_text": "",
+                                    "parent_repeater": "field_gusli_cases_item_tags"
                                 }
-                            ]
+                            ],
+                            "parent_repeater": "field_gusli_cases_items"
                         },
                         {
                             "key": "field_gusli_cases_item_short",
                             "label": "Короткое название (полоса доверия)",
                             "name": "short",
+                            "aria-label": "",
                             "type": "text",
-                            "placeholder": "«Букет Ракета», Оренбург"
+                            "instructions": "",
+                            "required": false,
+                            "conditional_logic": false,
+                            "wrapper": {
+                                "width": "",
+                                "class": "",
+                                "id": ""
+                            },
+                            "placeholder": "«Букет Ракета», Оренбург",
+                            "default_value": "",
+                            "maxlength": "",
+                            "prepend": "",
+                            "append": "",
+                            "parent_repeater": "field_gusli_cases_items"
                         },
                         {
                             "key": "field_gusli_cases_item_tag",
                             "label": "Метка (блок кейсов v3)",
                             "name": "tag",
+                            "aria-label": "",
                             "type": "text",
-                            "placeholder": "Интернет-витрина · Оренбург"
+                            "instructions": "",
+                            "required": false,
+                            "conditional_logic": false,
+                            "wrapper": {
+                                "width": "",
+                                "class": "",
+                                "id": ""
+                            },
+                            "placeholder": "Интернет-витрина · Оренбург",
+                            "default_value": "",
+                            "maxlength": "",
+                            "prepend": "",
+                            "append": "",
+                            "parent_repeater": "field_gusli_cases_items"
                         },
                         {
                             "key": "field_gusli_cases_item_task",
                             "label": "Задача (блок кейсов v3)",
                             "name": "task",
+                            "aria-label": "",
                             "type": "textarea",
+                            "instructions": "",
+                            "required": false,
+                            "conditional_logic": false,
+                            "wrapper": {
+                                "width": "",
+                                "class": "",
+                                "id": ""
+                            },
                             "rows": 2,
-                            "new_lines": ""
+                            "new_lines": "",
+                            "default_value": "",
+                            "maxlength": "",
+                            "placeholder": "",
+                            "parent_repeater": "field_gusli_cases_items"
                         },
                         {
                             "key": "field_gusli_cases_item_done",
                             "label": "Сделали (блок кейсов v3)",
                             "name": "done",
+                            "aria-label": "",
                             "type": "textarea",
+                            "instructions": "",
+                            "required": false,
+                            "conditional_logic": false,
+                            "wrapper": {
+                                "width": "",
+                                "class": "",
+                                "id": ""
+                            },
                             "rows": 2,
-                            "new_lines": ""
+                            "new_lines": "",
+                            "default_value": "",
+                            "maxlength": "",
+                            "placeholder": "",
+                            "parent_repeater": "field_gusli_cases_items"
                         }
                     ]
                 }
@@ -762,7 +1502,16 @@
             "key": "field_gusli_accordion_process",
             "label": "Седьмая секция (Процесс)",
             "name": "",
+            "aria-label": "",
             "type": "accordion",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": false,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
             "open": 0,
             "multi_expand": 1,
             "endpoint": 0
@@ -771,67 +1520,161 @@
             "key": "field_gusli_process",
             "label": "Поля секции (Процесс)",
             "name": "process",
+            "aria-label": "",
             "type": "group",
+            "instructions": "",
+            "required": false,
+            "conditional_logic": false,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
             "layout": "block",
             "sub_fields": [
                 {
                     "key": "field_gusli_process_eyebrow",
                     "label": "Надпись над заголовком",
                     "name": "eyebrow",
+                    "aria-label": "",
                     "type": "text",
-                    "placeholder": "Процесс"
+                    "instructions": "",
+                    "required": false,
+                    "conditional_logic": false,
+                    "wrapper": {
+                        "width": "",
+                        "class": "",
+                        "id": ""
+                    },
+                    "placeholder": "Процесс",
+                    "default_value": "",
+                    "maxlength": "",
+                    "prepend": "",
+                    "append": ""
                 },
                 {
                     "key": "field_gusli_process_title",
                     "label": "Заголовок",
                     "name": "title",
+                    "aria-label": "",
                     "type": "text",
-                    "placeholder": "Как проходит работа по пакету"
+                    "instructions": "",
+                    "required": false,
+                    "conditional_logic": false,
+                    "wrapper": {
+                        "width": "",
+                        "class": "",
+                        "id": ""
+                    },
+                    "placeholder": "Как проходит работа по пакету",
+                    "default_value": "",
+                    "maxlength": "",
+                    "prepend": "",
+                    "append": ""
                 },
                 {
                     "key": "field_gusli_process_lead",
                     "label": "Описание",
                     "name": "lead",
+                    "aria-label": "",
                     "type": "textarea",
+                    "instructions": "",
+                    "required": false,
+                    "conditional_logic": false,
+                    "wrapper": {
+                        "width": "",
+                        "class": "",
+                        "id": ""
+                    },
                     "rows": 3,
                     "new_lines": "",
-                    "placeholder": "Если оставить пустым, выводится текст по умолчанию."
+                    "placeholder": "Если оставить пустым, выводится текст по умолчанию.",
+                    "default_value": "",
+                    "maxlength": ""
                 },
                 {
                     "key": "field_gusli_process_steps",
                     "label": "Шаги",
                     "name": "steps",
+                    "aria-label": "",
                     "type": "repeater",
+                    "instructions": "Номер «01, 02…» ставится автоматически. Если пусто, выводятся шесть шагов по умолчанию.",
+                    "required": false,
+                    "conditional_logic": false,
+                    "wrapper": {
+                        "width": "",
+                        "class": "",
+                        "id": ""
+                    },
                     "layout": "block",
                     "button_label": "Добавить шаг",
-                    "instructions": "Номер «01, 02…» ставится автоматически. Если пусто, выводятся шесть шагов по умолчанию.",
+                    "min": 0,
+                    "max": 0,
+                    "rows_per_page": 20,
+                    "collapsed": "",
                     "sub_fields": [
                         {
                             "key": "field_gusli_process_step_title",
                             "label": "Название",
                             "name": "title",
+                            "aria-label": "",
                             "type": "text",
+                            "instructions": "",
+                            "required": false,
+                            "conditional_logic": false,
                             "wrapper": {
-                                "width": "60"
-                            }
+                                "width": "60",
+                                "class": "",
+                                "id": ""
+                            },
+                            "default_value": "",
+                            "maxlength": "",
+                            "placeholder": "",
+                            "prepend": "",
+                            "append": "",
+                            "parent_repeater": "field_gusli_process_steps"
                         },
                         {
                             "key": "field_gusli_process_step_time",
                             "label": "Срок",
                             "name": "time",
+                            "aria-label": "",
                             "type": "text",
-                            "placeholder": "1–2 дня",
+                            "instructions": "",
+                            "required": false,
+                            "conditional_logic": false,
                             "wrapper": {
-                                "width": "40"
-                            }
+                                "width": "40",
+                                "class": "",
+                                "id": ""
+                            },
+                            "placeholder": "1–2 дня",
+                            "default_value": "",
+                            "maxlength": "",
+                            "prepend": "",
+                            "append": "",
+                            "parent_repeater": "field_gusli_process_steps"
                         },
                         {
                             "key": "field_gusli_process_step_text",
                             "label": "Описание",
                             "name": "text",
+                            "aria-label": "",
                             "type": "textarea",
+                            "instructions": "",
+                            "required": false,
+                            "conditional_logic": false,
+                            "wrapper": {
+                                "width": "",
+                                "class": "",
+                                "id": ""
+                            },
                             "rows": 2,
-                            "new_lines": ""
+                            "new_lines": "",
+                            "default_value": "",
+                            "maxlength": "",
+                            "placeholder": "",
+                            "parent_repeater": "field_gusli_process_steps"
                         }
                     ]
                 },
@@ -839,23 +1682,41 @@
                     "key": "field_gusli_process_need_label",
                     "label": "Блок внизу: жирное начало",
                     "name": "need_label",
+                    "aria-label": "",
                     "type": "text",
-                    "placeholder": "Что нужно от вас:",
+                    "instructions": "",
+                    "required": false,
+                    "conditional_logic": false,
                     "wrapper": {
-                        "width": "40"
-                    }
+                        "width": "40",
+                        "class": "",
+                        "id": ""
+                    },
+                    "placeholder": "Что нужно от вас:",
+                    "default_value": "",
+                    "maxlength": "",
+                    "prepend": "",
+                    "append": ""
                 },
                 {
                     "key": "field_gusli_process_need_text",
                     "label": "Блок внизу: текст",
                     "name": "need_text",
+                    "aria-label": "",
                     "type": "textarea",
+                    "instructions": "",
+                    "required": false,
+                    "conditional_logic": false,
+                    "wrapper": {
+                        "width": "60",
+                        "class": "",
+                        "id": ""
+                    },
                     "rows": 3,
                     "new_lines": "",
                     "placeholder": "Если оставить пустым, выводится текст по умолчанию.",
-                    "wrapper": {
-                        "width": "60"
-                    }
+                    "default_value": "",
+                    "maxlength": ""
                 }
             ]
         },
@@ -863,7 +1724,16 @@
             "key": "field_gusli_accordion_faq",
             "label": "Восьмая секция (Вопросы)",
             "name": "",
+            "aria-label": "",
             "type": "accordion",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": false,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
             "open": 0,
             "multi_expand": 1,
             "endpoint": 0
@@ -872,46 +1742,120 @@
             "key": "field_gusli_faq",
             "label": "Поля секции (Вопросы)",
             "name": "faq",
+            "aria-label": "",
             "type": "group",
+            "instructions": "",
+            "required": false,
+            "conditional_logic": false,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
             "layout": "block",
             "sub_fields": [
                 {
                     "key": "field_gusli_faq_eyebrow",
                     "label": "Надпись над заголовком",
                     "name": "eyebrow",
+                    "aria-label": "",
                     "type": "text",
-                    "placeholder": "Вопросы"
+                    "instructions": "",
+                    "required": false,
+                    "conditional_logic": false,
+                    "wrapper": {
+                        "width": "",
+                        "class": "",
+                        "id": ""
+                    },
+                    "placeholder": "Вопросы",
+                    "default_value": "",
+                    "maxlength": "",
+                    "prepend": "",
+                    "append": ""
                 },
                 {
                     "key": "field_gusli_faq_title",
                     "label": "Заголовок",
                     "name": "title",
+                    "aria-label": "",
                     "type": "text",
-                    "placeholder": "Что обычно спрашивают до заявки"
+                    "instructions": "",
+                    "required": false,
+                    "conditional_logic": false,
+                    "wrapper": {
+                        "width": "",
+                        "class": "",
+                        "id": ""
+                    },
+                    "placeholder": "Что обычно спрашивают до заявки",
+                    "default_value": "",
+                    "maxlength": "",
+                    "prepend": "",
+                    "append": ""
                 },
                 {
                     "key": "field_gusli_faq_items",
                     "label": "Вопросы и ответы",
                     "name": "items",
+                    "aria-label": "",
                     "type": "repeater",
+                    "instructions": "Если пусто, выводятся семь вопросов по умолчанию. Вопрос без ответа не показывается.",
+                    "required": false,
+                    "conditional_logic": false,
+                    "wrapper": {
+                        "width": "",
+                        "class": "",
+                        "id": ""
+                    },
                     "layout": "block",
                     "button_label": "Добавить вопрос",
-                    "instructions": "Если пусто, выводятся семь вопросов по умолчанию. Вопрос без ответа не показывается.",
+                    "min": 0,
+                    "max": 0,
+                    "rows_per_page": 20,
+                    "collapsed": "",
                     "sub_fields": [
                         {
                             "key": "field_gusli_faq_question",
                             "label": "Вопрос",
                             "name": "question",
-                            "type": "text"
+                            "aria-label": "",
+                            "type": "text",
+                            "instructions": "",
+                            "required": false,
+                            "conditional_logic": false,
+                            "wrapper": {
+                                "width": "",
+                                "class": "",
+                                "id": ""
+                            },
+                            "default_value": "",
+                            "maxlength": "",
+                            "placeholder": "",
+                            "prepend": "",
+                            "append": "",
+                            "parent_repeater": "field_gusli_faq_items"
                         },
                         {
                             "key": "field_gusli_faq_answer",
                             "label": "Ответ",
                             "name": "answer",
+                            "aria-label": "",
                             "type": "textarea",
+                            "instructions": "Каждый абзац с новой строки.",
+                            "required": false,
+                            "conditional_logic": false,
+                            "wrapper": {
+                                "width": "",
+                                "class": "",
+                                "id": ""
+                            },
                             "rows": 4,
                             "new_lines": "",
-                            "instructions": "Каждый абзац с новой строки."
+                            "default_value": "",
+                            "maxlength": "",
+                            "placeholder": "",
+                            "parent_repeater": "field_gusli_faq_items"
                         }
                     ]
                 }
@@ -921,7 +1865,16 @@
             "key": "field_gusli_accordion_compare",
             "label": "Десятая секция (Сравнение форматов)",
             "name": "",
+            "aria-label": "",
             "type": "accordion",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": false,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
             "open": 0,
             "multi_expand": 1,
             "endpoint": 0
@@ -930,50 +1883,119 @@
             "key": "field_gusli_compare",
             "label": "Поля секции (Сравнение форматов)",
             "name": "compare",
+            "aria-label": "",
             "type": "group",
+            "instructions": "",
+            "required": false,
+            "conditional_logic": false,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
             "layout": "block",
             "sub_fields": [
                 {
                     "key": "field_gusli_compare_eyebrow",
                     "label": "Надпись над заголовком",
                     "name": "eyebrow",
+                    "aria-label": "",
                     "type": "text",
-                    "placeholder": "Сравнение",
+                    "instructions": "",
+                    "required": false,
+                    "conditional_logic": false,
                     "wrapper": {
-                        "width": "50"
-                    }
+                        "width": "50",
+                        "class": "",
+                        "id": ""
+                    },
+                    "placeholder": "Сравнение",
+                    "default_value": "",
+                    "maxlength": "",
+                    "prepend": "",
+                    "append": ""
                 },
                 {
                     "key": "field_gusli_compare_param_label",
                     "label": "Подпись первого столбца",
                     "name": "param_label",
+                    "aria-label": "",
                     "type": "text",
-                    "placeholder": "Параметр",
+                    "instructions": "",
+                    "required": false,
+                    "conditional_logic": false,
                     "wrapper": {
-                        "width": "50"
-                    }
+                        "width": "50",
+                        "class": "",
+                        "id": ""
+                    },
+                    "placeholder": "Параметр",
+                    "default_value": "",
+                    "maxlength": "",
+                    "prepend": "",
+                    "append": ""
                 },
                 {
                     "key": "field_gusli_compare_title",
                     "label": "Заголовок",
                     "name": "title",
+                    "aria-label": "",
                     "type": "text",
-                    "placeholder": "Что входит в каждый формат"
+                    "instructions": "",
+                    "required": false,
+                    "conditional_logic": false,
+                    "wrapper": {
+                        "width": "",
+                        "class": "",
+                        "id": ""
+                    },
+                    "placeholder": "Что входит в каждый формат",
+                    "default_value": "",
+                    "maxlength": "",
+                    "prepend": "",
+                    "append": ""
                 },
                 {
                     "key": "field_gusli_compare_columns",
                     "label": "Столбцы таблицы",
                     "name": "columns",
+                    "aria-label": "",
                     "type": "repeater",
+                    "instructions": "Названия пакетов в шапке. Если пусто, выводятся «Лендинг под рекламу», «Сайт», «Заявки в мессенджер». Число ячеек в каждой строке должно совпадать с числом столбцов.",
+                    "required": false,
+                    "conditional_logic": false,
+                    "wrapper": {
+                        "width": "",
+                        "class": "",
+                        "id": ""
+                    },
                     "layout": "table",
                     "button_label": "Добавить столбец",
-                    "instructions": "Названия пакетов в шапке. Если пусто, выводятся «Лендинг под рекламу», «Сайт», «Заявки в мессенджер». Число ячеек в каждой строке должно совпадать с числом столбцов.",
+                    "min": 0,
+                    "max": 0,
+                    "rows_per_page": 20,
+                    "collapsed": "",
                     "sub_fields": [
                         {
                             "key": "field_gusli_compare_column_text",
                             "label": "Название",
                             "name": "text",
-                            "type": "text"
+                            "aria-label": "",
+                            "type": "text",
+                            "instructions": "",
+                            "required": false,
+                            "conditional_logic": false,
+                            "wrapper": {
+                                "width": "",
+                                "class": "",
+                                "id": ""
+                            },
+                            "default_value": "",
+                            "maxlength": "",
+                            "placeholder": "",
+                            "prepend": "",
+                            "append": "",
+                            "parent_repeater": "field_gusli_compare_columns"
                         }
                     ]
                 },
@@ -981,53 +2003,381 @@
                     "key": "field_gusli_compare_rows",
                     "label": "Строки таблицы",
                     "name": "rows",
+                    "aria-label": "",
                     "type": "repeater",
+                    "instructions": "Если пусто, выводятся одиннадцать строк по умолчанию (стоимость, срок и так далее).",
+                    "required": false,
+                    "conditional_logic": false,
+                    "wrapper": {
+                        "width": "",
+                        "class": "",
+                        "id": ""
+                    },
                     "layout": "block",
                     "button_label": "Добавить строку",
-                    "instructions": "Если пусто, выводятся одиннадцать строк по умолчанию (стоимость, срок и так далее).",
+                    "min": 0,
+                    "max": 0,
+                    "rows_per_page": 20,
+                    "collapsed": "",
                     "sub_fields": [
                         {
                             "key": "field_gusli_compare_row_label",
                             "label": "Параметр",
                             "name": "label",
-                            "type": "text"
+                            "aria-label": "",
+                            "type": "text",
+                            "instructions": "",
+                            "required": false,
+                            "conditional_logic": false,
+                            "wrapper": {
+                                "width": "",
+                                "class": "",
+                                "id": ""
+                            },
+                            "default_value": "",
+                            "maxlength": "",
+                            "placeholder": "",
+                            "prepend": "",
+                            "append": "",
+                            "parent_repeater": "field_gusli_compare_rows"
                         },
                         {
                             "key": "field_gusli_compare_row_cells",
                             "label": "Ячейки (по порядку столбцов)",
                             "name": "cells",
+                            "aria-label": "",
                             "type": "repeater",
+                            "instructions": "",
+                            "required": false,
+                            "conditional_logic": false,
+                            "wrapper": {
+                                "width": "",
+                                "class": "",
+                                "id": ""
+                            },
                             "layout": "table",
                             "button_label": "Добавить ячейку",
+                            "min": 0,
+                            "max": 0,
+                            "rows_per_page": 20,
+                            "collapsed": "",
                             "sub_fields": [
                                 {
                                     "key": "field_gusli_compare_cell_text",
                                     "label": "Текст",
                                     "name": "text",
+                                    "aria-label": "",
                                     "type": "text",
+                                    "instructions": "",
+                                    "required": false,
+                                    "conditional_logic": false,
                                     "wrapper": {
-                                        "width": "60"
-                                    }
+                                        "width": "60",
+                                        "class": "",
+                                        "id": ""
+                                    },
+                                    "default_value": "",
+                                    "maxlength": "",
+                                    "placeholder": "",
+                                    "prepend": "",
+                                    "append": "",
+                                    "parent_repeater": "field_gusli_compare_row_cells"
                                 },
                                 {
                                     "key": "field_gusli_compare_cell_mark",
                                     "label": "Отметка",
                                     "name": "mark",
+                                    "aria-label": "",
                                     "type": "select",
+                                    "instructions": "",
+                                    "required": false,
+                                    "conditional_logic": false,
+                                    "wrapper": {
+                                        "width": "40",
+                                        "class": "",
+                                        "id": ""
+                                    },
                                     "choices": {
                                         "": "Обычная",
                                         "y": "Да (выделена)",
                                         "n": "Нет (приглушена)"
                                     },
-                                    "default_value": "",
+                                    "default_value": false,
                                     "return_format": "value",
-                                    "wrapper": {
-                                        "width": "40"
-                                    }
+                                    "multiple": 0,
+                                    "allow_null": 0,
+                                    "ui": 0,
+                                    "ajax": 0,
+                                    "placeholder": "",
+                                    "parent_repeater": "field_gusli_compare_row_cells"
                                 }
-                            ]
+                            ],
+                            "parent_repeater": "field_gusli_compare_rows"
                         }
                     ]
+                }
+            ]
+        },
+        {
+            "key": "field_gusli_accordion_custom_v2",
+            "label": "Пятая секция (Сложнее пакета)",
+            "name": "",
+            "aria-label": "",
+            "type": "accordion",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": false,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "open": 0,
+            "multi_expand": 1,
+            "endpoint": 0
+        },
+        {
+            "key": "field_gusli_custom_v2",
+            "label": "Поля секции (Сложнее пакета)",
+            "name": "custom_v2",
+            "aria-label": "",
+            "type": "group",
+            "instructions": "Блок «Сложнее пакета» на главной v3 (карточки перед формой заявки). Если поля пустые, показываются значения по умолчанию.",
+            "required": false,
+            "conditional_logic": false,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "layout": "block",
+            "sub_fields": [
+                {
+                    "key": "field_gusli_custom_v2_eyebrow",
+                    "label": "Надпись над заголовком",
+                    "name": "eyebrow",
+                    "aria-label": "",
+                    "type": "text",
+                    "instructions": "",
+                    "required": false,
+                    "conditional_logic": false,
+                    "wrapper": {
+                        "width": "",
+                        "class": "",
+                        "id": ""
+                    },
+                    "placeholder": "Сложнее пакета",
+                    "default_value": "",
+                    "maxlength": "",
+                    "prepend": "",
+                    "append": ""
+                },
+                {
+                    "key": "field_gusli_custom_v2_title",
+                    "label": "Заголовок",
+                    "name": "title",
+                    "aria-label": "",
+                    "type": "text",
+                    "instructions": "",
+                    "required": false,
+                    "conditional_logic": false,
+                    "wrapper": {
+                        "width": "",
+                        "class": "",
+                        "id": ""
+                    },
+                    "placeholder": "Каталог, магазин или своя логика",
+                    "default_value": "",
+                    "maxlength": "",
+                    "prepend": "",
+                    "append": ""
+                },
+                {
+                    "key": "field_gusli_custom_v2_lead",
+                    "label": "Описание",
+                    "name": "lead",
+                    "aria-label": "",
+                    "type": "textarea",
+                    "instructions": "",
+                    "required": false,
+                    "conditional_logic": false,
+                    "wrapper": {
+                        "width": "",
+                        "class": "",
+                        "id": ""
+                    },
+                    "rows": 2,
+                    "new_lines": "",
+                    "placeholder": "Необязательно. Если пусто, не выводится.",
+                    "default_value": "",
+                    "maxlength": ""
+                },
+                {
+                    "key": "field_gusli_custom_v2_items",
+                    "label": "Карточки",
+                    "name": "items",
+                    "aria-label": "",
+                    "type": "repeater",
+                    "instructions": "Если пусто, выводятся две карточки по умолчанию (СЕРВИС и КАСТОМ).",
+                    "required": false,
+                    "conditional_logic": false,
+                    "wrapper": {
+                        "width": "",
+                        "class": "",
+                        "id": ""
+                    },
+                    "layout": "block",
+                    "button_label": "Добавить карточку",
+                    "min": 0,
+                    "max": 0,
+                    "rows_per_page": 20,
+                    "collapsed": "",
+                    "sub_fields": [
+                        {
+                            "key": "field_gusli_custom_v2_item_mono",
+                            "label": "Метка",
+                            "name": "mono",
+                            "aria-label": "",
+                            "type": "text",
+                            "instructions": "",
+                            "required": false,
+                            "conditional_logic": false,
+                            "wrapper": {
+                                "width": "25",
+                                "class": "",
+                                "id": ""
+                            },
+                            "placeholder": "СЕРВИС",
+                            "default_value": "",
+                            "maxlength": "",
+                            "prepend": "",
+                            "append": "",
+                            "parent_repeater": "field_gusli_custom_v2_items"
+                        },
+                        {
+                            "key": "field_gusli_custom_v2_item_title",
+                            "label": "Заголовок",
+                            "name": "title",
+                            "aria-label": "",
+                            "type": "text",
+                            "instructions": "",
+                            "required": false,
+                            "conditional_logic": false,
+                            "wrapper": {
+                                "width": "75",
+                                "class": "",
+                                "id": ""
+                            },
+                            "default_value": "",
+                            "maxlength": "",
+                            "placeholder": "",
+                            "prepend": "",
+                            "append": "",
+                            "parent_repeater": "field_gusli_custom_v2_items"
+                        },
+                        {
+                            "key": "field_gusli_custom_v2_item_text",
+                            "label": "Текст",
+                            "name": "text",
+                            "aria-label": "",
+                            "type": "textarea",
+                            "instructions": "",
+                            "required": false,
+                            "conditional_logic": false,
+                            "wrapper": {
+                                "width": "",
+                                "class": "",
+                                "id": ""
+                            },
+                            "rows": 3,
+                            "new_lines": "",
+                            "default_value": "",
+                            "maxlength": "",
+                            "placeholder": "",
+                            "parent_repeater": "field_gusli_custom_v2_items"
+                        },
+                        {
+                            "key": "field_gusli_custom_v2_item_price",
+                            "label": "Цена",
+                            "name": "price",
+                            "aria-label": "",
+                            "type": "text",
+                            "instructions": "Если пусто, не выводится.",
+                            "required": false,
+                            "conditional_logic": false,
+                            "wrapper": {
+                                "width": "",
+                                "class": "",
+                                "id": ""
+                            },
+                            "placeholder": "290 000 ₽ фикс",
+                            "default_value": "",
+                            "maxlength": "",
+                            "prepend": "",
+                            "append": "",
+                            "parent_repeater": "field_gusli_custom_v2_items"
+                        }
+                    ]
+                },
+                {
+                    "key": "field_gusli_custom_v2_cta_text",
+                    "label": "Кнопка: текст",
+                    "name": "cta_text",
+                    "aria-label": "",
+                    "type": "text",
+                    "instructions": "",
+                    "required": false,
+                    "conditional_logic": false,
+                    "wrapper": {
+                        "width": "50",
+                        "class": "",
+                        "id": ""
+                    },
+                    "placeholder": "Запросить диагностику",
+                    "default_value": "",
+                    "maxlength": "",
+                    "prepend": "",
+                    "append": ""
+                },
+                {
+                    "key": "field_gusli_custom_v2_cta_link",
+                    "label": "Кнопка: ссылка",
+                    "name": "cta_link",
+                    "aria-label": "",
+                    "type": "text",
+                    "instructions": "Якорь (#brief) или полный адрес.",
+                    "required": false,
+                    "conditional_logic": false,
+                    "wrapper": {
+                        "width": "50",
+                        "class": "",
+                        "id": ""
+                    },
+                    "placeholder": "#brief",
+                    "default_value": "",
+                    "maxlength": "",
+                    "prepend": "",
+                    "append": ""
+                },
+                {
+                    "key": "field_gusli_custom_v2_note",
+                    "label": "Примечание под кнопкой",
+                    "name": "note",
+                    "aria-label": "",
+                    "type": "text",
+                    "instructions": "",
+                    "required": false,
+                    "conditional_logic": false,
+                    "wrapper": {
+                        "width": "",
+                        "class": "",
+                        "id": ""
+                    },
+                    "placeholder": "Бесплатно и ни к чему не обязывает.",
+                    "default_value": "",
+                    "maxlength": "",
+                    "prepend": "",
+                    "append": ""
                 }
             ]
         },
@@ -1035,7 +2385,16 @@
             "key": "field_gusli_accordion_brief",
             "label": "Одиннадцатая секция (Заявка)",
             "name": "",
+            "aria-label": "",
             "type": "accordion",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": false,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
             "open": 0,
             "multi_expand": 1,
             "endpoint": 0
@@ -1044,68 +2403,161 @@
             "key": "field_gusli_brief",
             "label": "Поля секции (Заявка)",
             "name": "brief",
+            "aria-label": "",
             "type": "group",
+            "instructions": "",
+            "required": false,
+            "conditional_logic": false,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
             "layout": "block",
             "sub_fields": [
                 {
                     "key": "field_gusli_brief_eyebrow",
                     "label": "Надпись над заголовком",
                     "name": "eyebrow",
+                    "aria-label": "",
                     "type": "text",
-                    "placeholder": "Заявка"
+                    "instructions": "",
+                    "required": false,
+                    "conditional_logic": false,
+                    "wrapper": {
+                        "width": "",
+                        "class": "",
+                        "id": ""
+                    },
+                    "placeholder": "Заявка",
+                    "default_value": "",
+                    "maxlength": "",
+                    "prepend": "",
+                    "append": ""
                 },
                 {
                     "key": "field_gusli_brief_title",
                     "label": "Заголовок",
                     "name": "title",
+                    "aria-label": "",
                     "type": "text",
-                    "placeholder": "Начнём с диагностики — она бесплатная"
+                    "instructions": "",
+                    "required": false,
+                    "conditional_logic": false,
+                    "wrapper": {
+                        "width": "",
+                        "class": "",
+                        "id": ""
+                    },
+                    "placeholder": "Начнём с диагностики — она бесплатная",
+                    "default_value": "",
+                    "maxlength": "",
+                    "prepend": "",
+                    "append": ""
                 },
                 {
                     "key": "field_gusli_brief_lead",
                     "label": "Описание",
                     "name": "lead",
+                    "aria-label": "",
                     "type": "textarea",
+                    "instructions": "",
+                    "required": false,
+                    "conditional_logic": false,
+                    "wrapper": {
+                        "width": "",
+                        "class": "",
+                        "id": ""
+                    },
                     "rows": 3,
                     "new_lines": "",
-                    "placeholder": "Заполните бриф за минуту. На созвоне разберём задачу, назовём трек и вилку. Если поймём, что не наша история — подскажем, к кому идти."
+                    "placeholder": "Заполните бриф за минуту. На созвоне разберём задачу, назовём трек и вилку. Если поймём, что не наша история — подскажем, к кому идти.",
+                    "default_value": "",
+                    "maxlength": ""
                 },
                 {
                     "key": "field_gusli_brief_channels",
                     "label": "Каналы связи",
                     "name": "channels",
+                    "aria-label": "",
                     "type": "repeater",
+                    "instructions": "Если пусто, выводятся Telegram, WhatsApp и почта из шаблона. Сейчас там заглушки (@gusli_web, hello@gusli.web), замените их своими.",
+                    "required": false,
+                    "conditional_logic": false,
+                    "wrapper": {
+                        "width": "",
+                        "class": "",
+                        "id": ""
+                    },
                     "layout": "table",
                     "button_label": "Добавить канал",
-                    "instructions": "Если пусто, выводятся Telegram, WhatsApp и почта из шаблона. Сейчас там заглушки (@gusli_web, hello@gusli.web), замените их своими.",
+                    "min": 0,
+                    "max": 0,
+                    "rows_per_page": 20,
+                    "collapsed": "",
                     "sub_fields": [
                         {
                             "key": "field_gusli_brief_channel_label",
                             "label": "Название",
                             "name": "label",
+                            "aria-label": "",
                             "type": "text",
+                            "instructions": "",
+                            "required": false,
+                            "conditional_logic": false,
                             "wrapper": {
-                                "width": "35"
-                            }
+                                "width": "35",
+                                "class": "",
+                                "id": ""
+                            },
+                            "default_value": "",
+                            "maxlength": "",
+                            "placeholder": "",
+                            "prepend": "",
+                            "append": "",
+                            "parent_repeater": "field_gusli_brief_channels"
                         },
                         {
                             "key": "field_gusli_brief_channel_value",
                             "label": "Значение",
                             "name": "value",
+                            "aria-label": "",
                             "type": "text",
+                            "instructions": "",
+                            "required": false,
+                            "conditional_logic": false,
                             "wrapper": {
-                                "width": "35"
-                            }
+                                "width": "35",
+                                "class": "",
+                                "id": ""
+                            },
+                            "default_value": "",
+                            "maxlength": "",
+                            "placeholder": "",
+                            "prepend": "",
+                            "append": "",
+                            "parent_repeater": "field_gusli_brief_channels"
                         },
                         {
                             "key": "field_gusli_brief_channel_link",
                             "label": "Ссылка",
                             "name": "link",
+                            "aria-label": "",
                             "type": "text",
-                            "placeholder": "https://t.me/… или mailto:…",
+                            "instructions": "",
+                            "required": false,
+                            "conditional_logic": false,
                             "wrapper": {
-                                "width": "30"
-                            }
+                                "width": "30",
+                                "class": "",
+                                "id": ""
+                            },
+                            "placeholder": "https:\/\/t.me\/… или mailto:…",
+                            "default_value": "",
+                            "maxlength": "",
+                            "prepend": "",
+                            "append": "",
+                            "parent_repeater": "field_gusli_brief_channels"
                         }
                     ]
                 },
@@ -1113,88 +2565,185 @@
                     "key": "field_gusli_brief_note",
                     "label": "Примечание под каналами",
                     "name": "note",
+                    "aria-label": "",
                     "type": "textarea",
+                    "instructions": "",
+                    "required": false,
+                    "conditional_logic": false,
+                    "wrapper": {
+                        "width": "",
+                        "class": "",
+                        "id": ""
+                    },
                     "rows": 2,
                     "new_lines": "",
-                    "placeholder": "Не звоним без предупреждения и не добавляем в рассылки."
+                    "placeholder": "Не звоним без предупреждения и не добавляем в рассылки.",
+                    "default_value": "",
+                    "maxlength": ""
                 },
                 {
                     "key": "field_gusli_brief_name_label",
                     "label": "Поле «Имя»: подпись",
                     "name": "name_label",
+                    "aria-label": "",
                     "type": "text",
-                    "placeholder": "Имя",
+                    "instructions": "",
+                    "required": false,
+                    "conditional_logic": false,
                     "wrapper": {
-                        "width": "50"
-                    }
+                        "width": "50",
+                        "class": "",
+                        "id": ""
+                    },
+                    "placeholder": "Имя",
+                    "default_value": "",
+                    "maxlength": "",
+                    "prepend": "",
+                    "append": ""
                 },
                 {
                     "key": "field_gusli_brief_name_placeholder",
                     "label": "Поле «Имя»: подсказка",
                     "name": "name_placeholder",
+                    "aria-label": "",
                     "type": "text",
-                    "placeholder": "Как к вам обращаться",
+                    "instructions": "",
+                    "required": false,
+                    "conditional_logic": false,
                     "wrapper": {
-                        "width": "50"
-                    }
+                        "width": "50",
+                        "class": "",
+                        "id": ""
+                    },
+                    "placeholder": "Как к вам обращаться",
+                    "default_value": "",
+                    "maxlength": "",
+                    "prepend": "",
+                    "append": ""
                 },
                 {
                     "key": "field_gusli_brief_contact_label",
                     "label": "Поле «Контакт»: подпись",
                     "name": "contact_label",
+                    "aria-label": "",
                     "type": "text",
-                    "placeholder": "Телефон или Telegram",
+                    "instructions": "",
+                    "required": false,
+                    "conditional_logic": false,
                     "wrapper": {
-                        "width": "50"
-                    }
+                        "width": "50",
+                        "class": "",
+                        "id": ""
+                    },
+                    "placeholder": "Телефон или Telegram",
+                    "default_value": "",
+                    "maxlength": "",
+                    "prepend": "",
+                    "append": ""
                 },
                 {
                     "key": "field_gusli_brief_contact_placeholder",
                     "label": "Поле «Контакт»: подсказка",
                     "name": "contact_placeholder",
+                    "aria-label": "",
                     "type": "text",
-                    "placeholder": "+7 900 000-00-00 / @nick *",
+                    "instructions": "",
+                    "required": false,
+                    "conditional_logic": false,
                     "wrapper": {
-                        "width": "50"
-                    }
+                        "width": "50",
+                        "class": "",
+                        "id": ""
+                    },
+                    "placeholder": "+7 900 000-00-00 \/ @nick *",
+                    "default_value": "",
+                    "maxlength": "",
+                    "prepend": "",
+                    "append": ""
                 },
                 {
                     "key": "field_gusli_brief_task_caption",
                     "label": "Список «Задача»: подпись",
                     "name": "task_caption",
+                    "aria-label": "",
                     "type": "text",
-                    "placeholder": "Задача",
+                    "instructions": "",
+                    "required": false,
+                    "conditional_logic": false,
                     "wrapper": {
-                        "width": "50"
-                    }
+                        "width": "50",
+                        "class": "",
+                        "id": ""
+                    },
+                    "placeholder": "Задача",
+                    "default_value": "",
+                    "maxlength": "",
+                    "prepend": "",
+                    "append": ""
                 },
                 {
                     "key": "field_gusli_brief_task_default",
                     "label": "Список «Задача»: номер варианта по умолчанию",
                     "name": "task_default",
+                    "aria-label": "",
                     "type": "number",
+                    "instructions": "Считая сверху, с единицы. Если пусто или не подходит, берётся вариант по умолчанию.",
+                    "required": false,
+                    "conditional_logic": false,
+                    "wrapper": {
+                        "width": "50",
+                        "class": "",
+                        "id": ""
+                    },
                     "min": 1,
                     "step": 1,
-                    "placeholder": "2",
-                    "instructions": "Считая сверху, с единицы. Если пусто или не подходит, берётся вариант по умолчанию.",
-                    "wrapper": {
-                        "width": "50"
-                    }
+                    "placeholder": 2,
+                    "default_value": "",
+                    "max": "",
+                    "prepend": "",
+                    "append": ""
                 },
                 {
                     "key": "field_gusli_brief_task_options",
                     "label": "Список «Задача»: варианты",
                     "name": "task_options",
+                    "aria-label": "",
                     "type": "repeater",
+                    "instructions": "Если пусто, выводятся варианты по умолчанию. Тексты вариантов должны совпадать с ответами квиза, иначе результат квиза не подставится.",
+                    "required": false,
+                    "conditional_logic": false,
+                    "wrapper": {
+                        "width": "",
+                        "class": "",
+                        "id": ""
+                    },
                     "layout": "table",
                     "button_label": "Добавить вариант",
-                    "instructions": "Если пусто, выводятся варианты по умолчанию. Тексты вариантов должны совпадать с ответами квиза, иначе результат квиза не подставится.",
+                    "min": 0,
+                    "max": 0,
+                    "rows_per_page": 20,
+                    "collapsed": "",
                     "sub_fields": [
                         {
                             "key": "field_gusli_brief_task_option_text",
                             "label": "Вариант",
                             "name": "text",
-                            "type": "text"
+                            "aria-label": "",
+                            "type": "text",
+                            "instructions": "",
+                            "required": false,
+                            "conditional_logic": false,
+                            "wrapper": {
+                                "width": "",
+                                "class": "",
+                                "id": ""
+                            },
+                            "default_value": "",
+                            "maxlength": "",
+                            "placeholder": "",
+                            "prepend": "",
+                            "append": "",
+                            "parent_repeater": "field_gusli_brief_task_options"
                         }
                     ]
                 },
@@ -1202,39 +2751,85 @@
                     "key": "field_gusli_brief_budget_caption",
                     "label": "Список «Бюджет»: подпись",
                     "name": "budget_caption",
+                    "aria-label": "",
                     "type": "text",
-                    "placeholder": "Бюджет",
+                    "instructions": "",
+                    "required": false,
+                    "conditional_logic": false,
                     "wrapper": {
-                        "width": "50"
-                    }
+                        "width": "50",
+                        "class": "",
+                        "id": ""
+                    },
+                    "placeholder": "Бюджет",
+                    "default_value": "",
+                    "maxlength": "",
+                    "prepend": "",
+                    "append": ""
                 },
                 {
                     "key": "field_gusli_brief_budget_default",
                     "label": "Список «Бюджет»: номер варианта по умолчанию",
                     "name": "budget_default",
+                    "aria-label": "",
                     "type": "number",
+                    "instructions": "Считая сверху, с единицы. Если пусто или не подходит, берётся вариант по умолчанию.",
+                    "required": false,
+                    "conditional_logic": false,
+                    "wrapper": {
+                        "width": "50",
+                        "class": "",
+                        "id": ""
+                    },
                     "min": 1,
                     "step": 1,
-                    "placeholder": "2",
-                    "instructions": "Считая сверху, с единицы. Если пусто или не подходит, берётся вариант по умолчанию.",
-                    "wrapper": {
-                        "width": "50"
-                    }
+                    "placeholder": 2,
+                    "default_value": "",
+                    "max": "",
+                    "prepend": "",
+                    "append": ""
                 },
                 {
                     "key": "field_gusli_brief_budget_options",
                     "label": "Список «Бюджет»: варианты",
                     "name": "budget_options",
+                    "aria-label": "",
                     "type": "repeater",
+                    "instructions": "Если пусто, выводятся варианты по умолчанию. Тексты вариантов должны совпадать с ответами квиза, иначе результат квиза не подставится.",
+                    "required": false,
+                    "conditional_logic": false,
+                    "wrapper": {
+                        "width": "",
+                        "class": "",
+                        "id": ""
+                    },
                     "layout": "table",
                     "button_label": "Добавить вариант",
-                    "instructions": "Если пусто, выводятся варианты по умолчанию. Тексты вариантов должны совпадать с ответами квиза, иначе результат квиза не подставится.",
+                    "min": 0,
+                    "max": 0,
+                    "rows_per_page": 20,
+                    "collapsed": "",
                     "sub_fields": [
                         {
                             "key": "field_gusli_brief_budget_option_text",
                             "label": "Вариант",
                             "name": "text",
-                            "type": "text"
+                            "aria-label": "",
+                            "type": "text",
+                            "instructions": "",
+                            "required": false,
+                            "conditional_logic": false,
+                            "wrapper": {
+                                "width": "",
+                                "class": "",
+                                "id": ""
+                            },
+                            "default_value": "",
+                            "maxlength": "",
+                            "placeholder": "",
+                            "prepend": "",
+                            "append": "",
+                            "parent_repeater": "field_gusli_brief_budget_options"
                         }
                     ]
                 },
@@ -1242,39 +2837,85 @@
                     "key": "field_gusli_brief_term_caption",
                     "label": "Список «Срок»: подпись",
                     "name": "term_caption",
+                    "aria-label": "",
                     "type": "text",
-                    "placeholder": "Срок",
+                    "instructions": "",
+                    "required": false,
+                    "conditional_logic": false,
                     "wrapper": {
-                        "width": "50"
-                    }
+                        "width": "50",
+                        "class": "",
+                        "id": ""
+                    },
+                    "placeholder": "Срок",
+                    "default_value": "",
+                    "maxlength": "",
+                    "prepend": "",
+                    "append": ""
                 },
                 {
                     "key": "field_gusli_brief_term_default",
                     "label": "Список «Срок»: номер варианта по умолчанию",
                     "name": "term_default",
+                    "aria-label": "",
                     "type": "number",
+                    "instructions": "Считая сверху, с единицы. Если пусто или не подходит, берётся вариант по умолчанию.",
+                    "required": false,
+                    "conditional_logic": false,
+                    "wrapper": {
+                        "width": "50",
+                        "class": "",
+                        "id": ""
+                    },
                     "min": 1,
                     "step": 1,
-                    "placeholder": "2",
-                    "instructions": "Считая сверху, с единицы. Если пусто или не подходит, берётся вариант по умолчанию.",
-                    "wrapper": {
-                        "width": "50"
-                    }
+                    "placeholder": 2,
+                    "default_value": "",
+                    "max": "",
+                    "prepend": "",
+                    "append": ""
                 },
                 {
                     "key": "field_gusli_brief_term_options",
                     "label": "Список «Срок»: варианты",
                     "name": "term_options",
+                    "aria-label": "",
                     "type": "repeater",
+                    "instructions": "Если пусто, выводятся варианты по умолчанию. Тексты вариантов должны совпадать с ответами квиза, иначе результат квиза не подставится.",
+                    "required": false,
+                    "conditional_logic": false,
+                    "wrapper": {
+                        "width": "",
+                        "class": "",
+                        "id": ""
+                    },
                     "layout": "table",
                     "button_label": "Добавить вариант",
-                    "instructions": "Если пусто, выводятся варианты по умолчанию. Тексты вариантов должны совпадать с ответами квиза, иначе результат квиза не подставится.",
+                    "min": 0,
+                    "max": 0,
+                    "rows_per_page": 20,
+                    "collapsed": "",
                     "sub_fields": [
                         {
                             "key": "field_gusli_brief_term_option_text",
                             "label": "Вариант",
                             "name": "text",
-                            "type": "text"
+                            "aria-label": "",
+                            "type": "text",
+                            "instructions": "",
+                            "required": false,
+                            "conditional_logic": false,
+                            "wrapper": {
+                                "width": "",
+                                "class": "",
+                                "id": ""
+                            },
+                            "default_value": "",
+                            "maxlength": "",
+                            "placeholder": "",
+                            "prepend": "",
+                            "append": "",
+                            "parent_repeater": "field_gusli_brief_term_options"
                         }
                     ]
                 },
@@ -1282,75 +2923,161 @@
                     "key": "field_gusli_brief_about_label",
                     "label": "Поле «О проекте»: подпись",
                     "name": "about_label",
+                    "aria-label": "",
                     "type": "text",
-                    "placeholder": "Коротко о проекте",
+                    "instructions": "",
+                    "required": false,
+                    "conditional_logic": false,
                     "wrapper": {
-                        "width": "50"
-                    }
+                        "width": "50",
+                        "class": "",
+                        "id": ""
+                    },
+                    "placeholder": "Коротко о проекте",
+                    "default_value": "",
+                    "maxlength": "",
+                    "prepend": "",
+                    "append": ""
                 },
                 {
                     "key": "field_gusli_brief_about_placeholder",
                     "label": "Поле «О проекте»: подсказка",
                     "name": "about_placeholder",
+                    "aria-label": "",
                     "type": "text",
-                    "placeholder": "Что за бизнес, есть ли сайт, какие системы используете",
+                    "instructions": "",
+                    "required": false,
+                    "conditional_logic": false,
                     "wrapper": {
-                        "width": "50"
-                    }
+                        "width": "50",
+                        "class": "",
+                        "id": ""
+                    },
+                    "placeholder": "Что за бизнес, есть ли сайт, какие системы используете",
+                    "default_value": "",
+                    "maxlength": "",
+                    "prepend": "",
+                    "append": ""
                 },
                 {
                     "key": "field_gusli_brief_consent",
                     "label": "Текст согласия",
                     "name": "consent",
+                    "aria-label": "",
                     "type": "text",
-                    "placeholder": "Согласен на обработку персональных данных и на ответ в мессенджере"
+                    "instructions": "",
+                    "required": false,
+                    "conditional_logic": false,
+                    "wrapper": {
+                        "width": "",
+                        "class": "",
+                        "id": ""
+                    },
+                    "placeholder": "Согласен на обработку персональных данных и на ответ в мессенджере",
+                    "default_value": "",
+                    "maxlength": "",
+                    "prepend": "",
+                    "append": ""
                 },
                 {
                     "key": "field_gusli_brief_submit",
                     "label": "Кнопка отправки",
                     "name": "submit",
+                    "aria-label": "",
                     "type": "text",
-                    "placeholder": "Отправить бриф",
+                    "instructions": "",
+                    "required": false,
+                    "conditional_logic": false,
                     "wrapper": {
-                        "width": "50"
-                    }
+                        "width": "50",
+                        "class": "",
+                        "id": ""
+                    },
+                    "placeholder": "Отправить бриф",
+                    "default_value": "",
+                    "maxlength": "",
+                    "prepend": "",
+                    "append": ""
                 },
                 {
                     "key": "field_gusli_brief_error",
                     "label": "Сообщение об ошибке",
                     "name": "error",
+                    "aria-label": "",
                     "type": "text",
-                    "placeholder": "Заполните имя, контакт и отметьте согласие.",
+                    "instructions": "",
+                    "required": false,
+                    "conditional_logic": false,
                     "wrapper": {
-                        "width": "50"
-                    }
+                        "width": "50",
+                        "class": "",
+                        "id": ""
+                    },
+                    "placeholder": "Заполните имя, контакт и отметьте согласие.",
+                    "default_value": "",
+                    "maxlength": "",
+                    "prepend": "",
+                    "append": ""
                 },
                 {
                     "key": "field_gusli_brief_foot",
                     "label": "Примечание под кнопкой",
                     "name": "foot",
+                    "aria-label": "",
                     "type": "text",
-                    "placeholder": "Ответим в течение рабочего дня. Диагностика — 40 минут, бесплатно."
+                    "instructions": "",
+                    "required": false,
+                    "conditional_logic": false,
+                    "wrapper": {
+                        "width": "",
+                        "class": "",
+                        "id": ""
+                    },
+                    "placeholder": "Ответим в течение рабочего дня. Диагностика — 40 минут, бесплатно.",
+                    "default_value": "",
+                    "maxlength": "",
+                    "prepend": "",
+                    "append": ""
                 },
                 {
                     "key": "field_gusli_brief_sent_title",
                     "label": "После отправки: заголовок",
                     "name": "sent_title",
+                    "aria-label": "",
                     "type": "text",
-                    "placeholder": "Заявка отправлена",
+                    "instructions": "",
+                    "required": false,
+                    "conditional_logic": false,
                     "wrapper": {
-                        "width": "50"
-                    }
+                        "width": "50",
+                        "class": "",
+                        "id": ""
+                    },
+                    "placeholder": "Заявка отправлена",
+                    "default_value": "",
+                    "maxlength": "",
+                    "prepend": "",
+                    "append": ""
                 },
                 {
                     "key": "field_gusli_brief_sent_text",
                     "label": "После отправки: текст",
                     "name": "sent_text",
+                    "aria-label": "",
                     "type": "text",
-                    "placeholder": "Спасибо! Ответим в течение рабочего дня. Вот что мы получили:",
+                    "instructions": "",
+                    "required": false,
+                    "conditional_logic": false,
                     "wrapper": {
-                        "width": "50"
-                    }
+                        "width": "50",
+                        "class": "",
+                        "id": ""
+                    },
+                    "placeholder": "Спасибо! Ответим в течение рабочего дня. Вот что мы получили:",
+                    "default_value": "",
+                    "maxlength": "",
+                    "prepend": "",
+                    "append": ""
                 }
             ]
         }
@@ -1364,14 +3091,14 @@
             }
         ]
     ],
+    "menu_order": 0,
     "position": "normal",
     "style": "default",
     "label_placement": "top",
-    "menu_order": 0,
+    "instruction_placement": "label",
     "hide_on_screen": "",
     "active": true,
     "description": "Все секции главной страницы. Каждая секция — сворачиваемый блок с её полями.",
     "show_in_rest": 0,
-    "instruction_placement": "label",
-    "modified": 1797376096
+    "modified": 1797374498
 }
