@@ -1,5 +1,4 @@
 /* Главная v2 (staging 2026-12-10): только новые элементы, существующие стили не меняются. */
-.gw-v2-anchor{position:relative;top:-90px;height:0}
 .gw-v2-msg{gap:.8rem;white-space:nowrap;cursor:default}
 .gw-v2-msg a{color:var(--color-text);text-decoration:none}
 .gw-v2-msg a:hover{color:var(--color-accent)}

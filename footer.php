@@ -210,7 +210,8 @@
 			</div>
 		</div>
 	</div>
-</div></div>
+</div>
+</div>
 <div class="return-button _rotate" id="scrollButton">
 	<i class="icon-angle-down _button"></i>
 </div>

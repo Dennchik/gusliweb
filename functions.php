@@ -57,7 +57,6 @@
 //* Поля ACF первой секции главной - '/inc/acf-hero.php'
 	require_once get_template_directory() . '/inc/acf-hero.php';
 	require_once get_template_directory() . '/inc/acf-reasons.php';
-	require_once get_template_directory() . '/inc/acf-fork.php';
 	require_once get_template_directory() . '/inc/acf-bundle.php';
 	require_once get_template_directory() . '/inc/acf-custom.php';
 	require_once get_template_directory() . '/inc/acf-cases.php';

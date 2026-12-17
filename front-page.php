@@ -4,7 +4,6 @@
 	<?php get_template_part('template-parts/front-page/hero'); // блок Hero ?>
 	<?php get_template_part('template-parts/front-page/v2-trust'); ?>
 	<?php get_template_part('template-parts/front-page/reasons'); ?>
-	<div id="fork" class="gw-v2-anchor" aria-hidden="true"></div>
 	<div class="gw-v3-accent">
 		<?php get_template_part('template-parts/front-page/bundle'); // пакеты + доп ?>
 		<?php get_template_part('template-parts/front-page/compare'); // под кнопкой «Сравнить подробно» ?>
@@ -20,9 +19,7 @@
 <?php else : ?>
 	<?php get_template_part('template-parts/front-page/hero'); ?>
 	<?php get_template_part('template-parts/front-page/reasons'); ?>
-	<?php get_template_part('template-parts/front-page/fork'); ?>
 	<?php get_template_part('template-parts/front-page/bundle'); ?>
-	<?php get_template_part('template-parts/front-page/custom'); ?>
 	<?php get_template_part('template-parts/front-page/cases'); ?>
 	<?php get_template_part('template-parts/front-page/process'); ?>
 	<?php get_template_part('template-parts/front-page/faq-section'); ?>
